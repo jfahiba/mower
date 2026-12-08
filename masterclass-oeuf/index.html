@@ -212,12 +212,14 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:var(--sans);co
 .scene.active .egg-safe{animation:bob 2.4s ease-in-out infinite alternate}
 @keyframes bob{from{transform:translateY(-8px) rotate(-3deg)}to{transform:translateY(8px) rotate(3deg)}}
 .prot{position:absolute;left:50%;top:330px;transform:translateX(-50%);background:var(--mint);color:#0f2b1f;font:900 30px var(--mono);letter-spacing:5px;padding:8px 22px;border-radius:30px;white-space:nowrap}
-.cta-lines{position:absolute;left:70px;right:70px;top:880px;text-align:center}
+.cta-lines{position:absolute;left:70px;right:70px;top:850px;text-align:center}
 .cta-lines .l1{font:700 44px var(--sans);color:var(--muted)}
 .cta-lines .l2{font:italic 800 62px var(--serif);color:var(--gold2);margin-top:10px}
 .btn{display:inline-block;margin-top:40px;background:var(--gold);color:#24160b;font:900 46px var(--sans);padding:24px 50px;border-radius:60px;box-shadow:0 0 50px rgba(232,194,107,.5)}
 .scene.active .btn{animation:pop .55s 1.4s cubic-bezier(.2,1.6,.4,1) both, pulse 1.2s 2s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 80px rgba(232,194,107,.8)}}
+.contact{position:absolute;left:70px;right:150px;top:1440px;z-index:6;text-align:center;font:700 44px/1.45 var(--sans);color:var(--cream);background:rgba(232,194,107,.1);border:2px solid var(--line);border-radius:28px;padding:26px 20px}
+.contact b{font:900 40px var(--sans);letter-spacing:4px;color:var(--gold)}
 .disc{position:absolute;left:60px;right:60px;bottom:40px;text-align:center;font:500 22px var(--sans);color:rgba(246,235,217,.45);z-index:5}
 
 /* ---------- UI (hidden in REC mode) ---------- */
@@ -355,6 +357,7 @@ body.rec #ui{display:none}
       <div class="l2 in" style="--d:.9s">Ta tranquillité d'esprit, oui.</div>
       <div class="btn">Commente « PROTÈGE »</div>
     </div>
+    <div class="contact in" style="--d:2s"><b>LEXIA NOTAIRES</b><br>📞 514-303-3272<br>info@lexianotaires.ca</div>
   </section>
 
   <!-- persistent chrome -->
@@ -363,7 +366,7 @@ body.rec #ui{display:none}
     <div>
       <div class="btitle">NOTAIRE CARENNE AHIBA</div>
       <div class="bsub">Masterclass · Protection &amp; Succession</div>
-      <div class="bmeta">Série La vie est fragile #01</div>
+      <div class="bmeta">Lexia Notaires · 514-303-3272</div>
     </div>
   </div>
   <div id="bars" class="hide"></div>

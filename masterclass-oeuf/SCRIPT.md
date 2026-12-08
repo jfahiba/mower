@@ -14,14 +14,16 @@ Reel / TikTok 9:16, environ 56 s. Animation : `index.html` (ouvrir, puis « Lanc
 | 27–35 s | Les 4 étapes du mandat | « En cas de pépin, si tu deviens inapte, ton inaptitude est évaluée, ton mandat est homologué, et ta personne de confiance prend le relais, selon tes instructions. » |
 | 35–43 s | Testament : liquidateur, partage, tuteur, notarié | « Et si le pire arrive, ton testament nomme ton liquidateur, dit qui reçoit quoi et protège tes enfants. Notarié, il évite la vérification au tribunal. » |
 | 43–49 s | Pour ton rendez-vous | « Pour le préparer, apporte ta pièce d'identité, la liste de tes biens, et les noms de tes personnes de confiance. On fait le reste ensemble. » |
-| 49–56 s | Œuf protégé + CTA | « Un œuf cassé, ça ne se répare pas. Ta tranquillité d'esprit, oui. Commente PROTÈGE et je t'explique tout. » |
+| 49–56 s | Œuf protégé + CTA | « Un œuf cassé, ça ne se répare pas. Ta tranquillité d'esprit, oui. Commente PROTÈGE ou appelle Lexia Notaires au 514-303-3272. » |
 
 ## Légende de la publication
 Un œuf. 2 secondes. 🥚💥
 La vie est fragile, et ta famille mérite mieux qu'un « on verra ».
 ✅ Mandat de protection : si tu deviens inapte, une personne de confiance prend le relais (après homologation).
 ✅ Testament : si le pire arrive, tes biens sont administrés et partagés selon TA volonté.
-Commente **PROTÈGE** pour prendre rendez-vous.
+Commente **PROTÈGE** ou prends rendez-vous :
+📞 514-303-3272 · ✉️ info@lexianotaires.ca
+Lexia Notaires
 *Information générale (droit québécois), ne remplace pas une consultation.*
 
 #notaire #testament #mandatdeprotection #quebec #montreal #successions #planificationsuccessorale #famille #immigration #canada_life
