@@ -1,0 +1,9 @@
+{
+  "nom": "Voix de Carenne (voix off officielle des reels)",
+  "fournisseur": "ElevenLabs",
+  "voice_id": "2mKBTbY0l488i1XZBHuM",
+  "nom_bibliotheque": "Sandra Madie - Calm Warm Narrator",
+  "modele": "eleven_v4",
+  "langue": "fr",
+  "note": "Voix de synthèse de la bibliothèque ElevenLabs choisie pour se rapprocher du timbre de Carenne Ahiba. Ce n'est PAS un clone de sa vraie voix."
+}

@@ -1,0 +1,3 @@
+__pycache__/
+vo/*/seg*.wav
+vo/*/silent.mp4
