@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La vie est fragile — Masterclass Notaire Carenne Ahiba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Playfair+Display:ital,wght@1,700;1,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#170f0a; --bg2:#2b1b10; --card:rgba(78,50,30,.55); --line:rgba(232,194,107,.35);
+  --gold:#E8C26B; --gold2:#F7DA93; --cream:#F6EBD9; --muted:#C9B79C; --coral:#FF7A59; --mint:#7FE3B5;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;overflow:hidden;font-family:var(--sans);color:var(--cream)}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:1080px;height:1920px;flex:none;overflow:hidden;transform-origin:center center;
+  background:radial-gradient(900px 700px at 50% 38%,#4a2c17 0%,#2a190e 45%,var(--bg) 100%)}
+#stage::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(232,194,107,.16) 1.6px,transparent 1.8px);background-size:44px 44px;
+  -webkit-mask-image:linear-gradient(#000 0,#000 55%,transparent 80%);mask-image:linear-gradient(#000 0,#000 55%,transparent 80%)}
+
+/* ---------- generic scene ---------- */
+.scene{position:absolute;inset:0;visibility:hidden}
+.scene.active{visibility:visible}
+.scene.active .in{animation:rise .7s cubic-bezier(.2,.9,.25,1.15) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(60px) scale(.96)}to{opacity:1;transform:none}}
+.scene.active .pop{animation:pop .55s cubic-bezier(.2,1.6,.4,1) both;animation-delay:var(--d,0s)}
+@keyframes pop{from{opacity:0;transform:scale(.3) rotate(-14deg)}to{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+
+/* ---------- header (brand) ---------- */
+#brand{position:absolute;left:150px;right:150px;top:150px;height:160px;border-radius:26px;
+  background:linear-gradient(180deg,rgba(60,38,22,.9),rgba(36,23,14,.9));border:2px solid var(--line);
+  box-shadow:0 0 50px rgba(232,194,107,.18),inset 0 0 0 1px rgba(255,255,255,.03);
+  display:flex;align-items:center;gap:30px;padding:0 36px;transition:opacity .5s, transform .5s}
+#brand.hide{opacity:0;transform:translateY(-40px)}
+.mono{width:100px;height:100px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;
+  font:italic 800 44px var(--serif);color:var(--gold);flex:none;box-shadow:0 0 24px rgba(232,194,107,.3)}
+.btitle{font:900 36px var(--sans);letter-spacing:3px;color:var(--cream)}
+.bsub{font:700 26px var(--sans);color:var(--gold);margin-top:6px}
+.bmeta{font:500 21px var(--mono);color:var(--muted);margin-top:8px;letter-spacing:.5px}
+#bars{position:absolute;left:150px;right:150px;top:332px;display:flex;gap:12px;transition:opacity .5s}
+#bars.hide{opacity:0}
+#bars i{flex:1;height:7px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden;position:relative}
+#bars i b{position:absolute;inset:0;width:0;background:var(--gold);border-radius:4px;box-shadow:0 0 12px var(--gold)}
+
+/* ---------- caption band ---------- */
+#capband{position:absolute;left:0;right:0;top:1180px;height:560px;
+  background:linear-gradient(180deg,rgba(40,25,15,.0),rgba(30,19,11,.85) 18%,rgba(23,15,10,.95));
+  border-top:2px solid rgba(232,194,107,.22);transition:opacity .5s}
+#capband.hide{opacity:0}
+#cap{position:absolute;left:90px;right:150px;top:1230px;text-align:center;font:900 84px/1.12 var(--sans);
+  color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+#cap em{font:italic 800 92px/1.1 var(--serif);color:var(--gold2)}
+#cap .w{display:inline-block;opacity:0;transform:translateY(30px);transition:opacity .35s, transform .35s cubic-bezier(.2,1.4,.4,1)}
+#cap .w.on{opacity:1;transform:none}
+
+/* ---------- HOOK ---------- */
+#hook .world{position:absolute;inset:0}
+.wall{position:absolute;left:0;right:0;top:0;height:1770px;background:linear-gradient(90deg,#b9ae9e,#d8d0c3 40%,#c7bdae)}
+.door{position:absolute;left:-40px;top:120px;width:250px;height:1040px;border:26px solid #9a6a36;border-left:none;
+  background:linear-gradient(90deg,#3a2a1d,#5b4330)}
+.fridge{position:absolute;left:330px;top:0;width:520px;height:1090px;background:linear-gradient(90deg,#d9d7d2,#ecebe7 50%,#cfcdc8);
+  border-radius:0 0 16px 16px;box-shadow:inset -10px 0 30px rgba(0,0,0,.06)}
+.counter-top{position:absolute;left:360px;right:-20px;top:1080px;height:46px;border-radius:10px 0 0 0;
+  background:repeating-radial-gradient(circle at 30% 40%,#a9a6a0 0 2px,#b9b6b0 2px 5px),linear-gradient(#bdb9b2,#a5a19a);
+  background-blend-mode:multiply;box-shadow:0 -2px 0 #d2cfc9 inset}
+.counter-front{position:absolute;left:360px;right:-20px;top:1126px;height:34px;background:linear-gradient(#8f8b85,#76726c)}
+.cabinet{position:absolute;left:380px;right:-20px;top:1160px;height:600px;
+  background:repeating-linear-gradient(90deg,#b07a3c 0 6px,#a8723a 6px 14px,#b5803f 14px 22px);border-left:10px solid #8c5c2b}
+.cabinet::before,.cabinet::after{content:"";position:absolute;top:30px;bottom:30px;width:6px;background:#6b4520}
+.cabinet::before{left:330px}.cabinet::after{left:640px}
+.handle{position:absolute;width:14px;height:150px;background:#1b1b1b;border-radius:6px;top:1230px}
+.floor{position:absolute;left:0;right:0;top:1760px;bottom:0;
+  background:repeating-linear-gradient(90deg,#b4793e 0 180px,#a76d34 180px 186px,#c08546 186px 380px,#9e6630 380px 386px);
+  box-shadow:inset 0 30px 40px rgba(0,0,0,.25)}
+.floor::after{content:"";position:absolute;left:0;right:0;top:70px;height:4px;background:rgba(60,35,15,.35)}
+
+/* egg rig: x / y / rotation split for natural roll + gravity */
+.egg-x{position:absolute;left:880px;top:968px;width:150px;height:114px;animation:eggX 4s .2s both}
+.egg-y{width:100%;height:100%;animation:eggY 4s .2s both}
+.egg-shadow{position:absolute;left:10px;right:10px;bottom:-12px;height:22px;border-radius:50%;background:rgba(0,0,0,.28);filter:blur(5px);animation:shadowOff 4s .2s both}
+.egg{position:absolute;inset:0;border-radius:52% 48% 48% 52% / 50% 50% 50% 50%;
+  background:radial-gradient(60px 40px at 35% 30%,#fff,#f7f1e7 45%,#e2d6c3 85%,#cdbfa8);
+  box-shadow:inset -10px -8px 18px rgba(120,95,60,.22);animation:eggR 4s .2s both}
+.egg::after{content:"";position:absolute;left:28px;top:20px;width:30px;height:16px;border-radius:50%;background:rgba(255,255,255,.9);filter:blur(3px)}
+@keyframes eggX{0%,8%{transform:translateX(0)}60%{transform:translateX(-555px);animation-timing-function:ease-in-out}
+  66%{transform:translateX(-585px)}71%{transform:translateX(-572px)}78%{transform:translateX(-600px);animation-timing-function:linear}
+  90%,100%{transform:translateX(-668px)}}
+@keyframes eggY{0%,78%{transform:translateY(0);animation-timing-function:cubic-bezier(.5,0,1,.6)}90%,100%{transform:translateY(718px)}}
+@keyframes eggR{0%,8%{transform:rotate(0)}60%{transform:rotate(-470deg)}66%{transform:rotate(-492deg)}71%{transform:rotate(-480deg)}
+  78%{transform:rotate(-505deg)}90%{transform:rotate(-610deg);opacity:1}90.5%,100%{transform:rotate(-610deg);opacity:0}}
+@keyframes shadowOff{0%,77%{opacity:1}79%,100%{opacity:0}}
+
+.splat{position:absolute;left:150px;top:1735px;width:320px;height:120px;opacity:0}
+#hook.active .splat{animation:show .01s 4s both}
+@keyframes show{to{opacity:1}}
+.white{position:absolute;left:0;top:50px;width:320px;height:58px;border-radius:50% 46% 52% 48%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(245,240,225,.85) 70%,rgba(240,230,200,0));transform:scaleX(.2)}
+.yolk{position:absolute;left:118px;top:48px;width:84px;height:46px;border-radius:50%;
+  background:radial-gradient(20px 12px at 38% 35%,#fff3b0,#ffc531 40%,#f59b0b 90%);box-shadow:0 4px 8px rgba(160,90,0,.35);transform:scale(.2)}
+#hook.active .white{animation:spread .5s 4s cubic-bezier(.1,.9,.2,1) both}
+#hook.active .yolk{animation:yolk .45s 4.02s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes spread{to{transform:scaleX(1)}}
+@keyframes yolk{to{transform:scale(1)}}
+.shard{position:absolute;left:150px;top:50px;width:46px;height:38px;background:linear-gradient(135deg,#fff,#e6dccb);
+  clip-path:polygon(0 30%,40% 0,100% 20%,80% 100%,20% 80%);opacity:0}
+#hook.active .shard{animation:shard .7s 4s cubic-bezier(.15,.8,.3,1) both}
+@keyframes shard{0%{opacity:1;transform:translate(0,0) rotate(0)}60%{opacity:1}100%{opacity:1;transform:translate(var(--dx),var(--dy)) rotate(var(--rot))}}
+#hook.active .world{animation:shake .45s 4s both}
+@keyframes shake{0%,100%{transform:none}15%{transform:translate(-22px,14px) rotate(-.6deg)}30%{transform:translate(18px,-12px)}
+  45%{transform:translate(-14px,8px)}60%{transform:translate(10px,-6px)}80%{transform:translate(-4px,2px)}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#hook.active .flash{animation:flash .45s 4s forwards}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+.vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,transparent 45%,rgba(0,0,0,.55));pointer-events:none}
+#hook.active .dark{animation:darken 1s 4.3s both}
+.dark{position:absolute;inset:0;background:rgba(15,9,5,.0);pointer-events:none}
+@keyframes darken{to{background:rgba(15,9,5,.6)}}
+
+.hk{position:absolute;left:60px;right:60px;text-align:center;opacity:0}
+.hk1{top:170px;font:900 78px/1.1 var(--sans);color:#1a1a1a}
+.hk1 span{background:#FFE14D;padding:6px 22px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#hook.active .hk1{animation:hkIn .4s .1s both, hkOut .3s 3.9s forwards}
+.hk2{top:330px;font:800 54px var(--sans);color:#222}
+#hook.active .hk2{animation:hkIn .4s 1.6s both, hkOut .3s 3.9s forwards}
+.hk3{top:300px;font:900 96px/1.08 var(--sans);color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#hook.active .hk3{animation:hkSlam .45s 4.35s cubic-bezier(.2,1.5,.4,1) both}
+.hk4{top:560px;font:italic 800 170px var(--serif);color:var(--gold2);text-shadow:0 0 40px rgba(232,194,107,.6)}
+#hook.active .hk4{animation:hkSlam .5s 5s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes hkIn{from{opacity:0;transform:translateY(-30px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes hkOut{to{opacity:0;transform:scale(1.1)}}
+@keyframes hkSlam{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:none}}
+.timer{position:absolute;right:60px;top:60px;font:600 36px var(--mono);color:#fff;background:rgba(0,0,0,.55);padding:8px 18px;border-radius:12px;opacity:0}
+#hook.active .timer{animation:hkIn .3s .1s both, hkOut .2s 3.9s forwards}
+
+/* ---------- cards ---------- */
+.zone{position:absolute;left:70px;right:70px;top:400px;height:740px}
+.card{background:linear-gradient(180deg,rgba(84,54,32,.75),rgba(52,33,20,.75));border:2px solid var(--line);border-radius:28px;padding:34px 40px;position:relative}
+.label{font:800 28px var(--mono);letter-spacing:6px;color:var(--gold)}
+.ctext{font:600 40px/1.28 var(--sans);color:var(--cream);margin-top:16px}
+.ctext b{color:#fff}
+.kicker{position:absolute;left:0;right:0;top:420px;text-align:center;font:900 34px var(--sans);letter-spacing:10px;color:var(--gold)}
+
+/* s1 */
+.ring{position:absolute;left:50%;top:520px;width:600px;height:600px;margin-left:-300px}
+.ring .dash{position:absolute;inset:60px;border:4px dashed rgba(232,194,107,.6);border-radius:50%}
+.scene.active .ring .dash{animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring .core{position:absolute;inset:140px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#5d371c,#2c1a0e);
+  border:3px solid rgba(232,194,107,.5);box-shadow:0 0 80px rgba(232,194,107,.35);display:grid;place-items:center}
+.ray{position:absolute;left:50%;top:50%;width:6px;height:56px;margin:-28px -3px;background:var(--gold);border-radius:3px;
+  transform:rotate(var(--a)) translateY(-280px);opacity:.9}
+.scene.active .ray{animation:rayp 1.6s ease-in-out infinite alternate;animation-delay:calc(var(--i)*.08s)}
+@keyframes rayp{from{opacity:.25}to{opacity:1}}
+.badge{position:absolute;right:20px;top:60px;background:var(--gold2);color:#2a1a0d;font:900 70px var(--mono);padding:10px 30px;border-radius:50px;box-shadow:0 0 40px rgba(247,218,147,.6)}
+.badge small{font-size:32px;opacity:.7}
+
+/* s2 */
+.stamp{position:absolute;right:40px;top:30px;border:6px solid var(--coral);color:var(--coral);font:900 74px var(--sans);
+  padding:0 26px;border-radius:14px;--r:-10deg;background:rgba(255,122,89,.08);letter-spacing:4px}
+.myth{border-color:rgba(255,122,89,.45)}
+.reality{border-color:rgba(127,227,181,.45);margin-top:40px}
+.reality .label{color:var(--mint)}
+
+/* s3 */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:30px;height:640px}
+.tool{display:flex;flex-direction:column;padding:40px 34px}
+.tool .ico{width:110px;height:110px;border-radius:26px;background:rgba(232,194,107,.14);border:2px solid var(--line);display:grid;place-items:center;margin-bottom:28px}
+.tool h3{font:900 46px/1.1 var(--sans);color:#fff}
+.tool .when{font:800 28px var(--mono);color:var(--gold);letter-spacing:2px;margin:20px 0 18px}
+.tool p{font:500 36px/1.3 var(--sans);color:var(--muted)}
+.tool p b{color:var(--cream)}
+
+/* s4 steps */
+.steps{position:relative;padding-left:120px}
+.steps::before{content:"";position:absolute;left:48px;top:40px;bottom:40px;width:5px;background:rgba(232,194,107,.25);border-radius:3px}
+.steps .fill{position:absolute;left:48px;top:40px;width:5px;height:0;background:var(--gold);box-shadow:0 0 14px var(--gold);border-radius:3px}
+.scene.active .steps .fill{animation:fillv 3.6s .4s ease-in-out both}
+@keyframes fillv{to{height:calc(100% - 80px)}}
+.step{position:relative;margin-bottom:26px;padding:26px 32px}
+.step .n{position:absolute;left:-104px;top:50%;margin-top:-38px;width:76px;height:76px;border-radius:50%;background:#2a190e;border:4px solid var(--gold);
+  display:grid;place-items:center;font:900 36px var(--mono);color:var(--gold)}
+.step h4{font:800 40px var(--sans);color:#fff}
+.step p{font:500 30px/1.3 var(--sans);color:var(--muted);margin-top:6px}
+.step.last{border-color:var(--mint);box-shadow:0 0 40px rgba(127,227,181,.18)}
+.step.last .n{border-color:var(--mint);color:var(--mint)}
+
+/* s5 list */
+.check{display:flex;align-items:flex-start;gap:28px;padding:28px 34px;margin-bottom:22px}
+.tick{flex:none;width:64px;height:64px;border-radius:50%;background:var(--gold);color:#2a1a0d;display:grid;place-items:center;font:900 40px var(--sans)}
+.check h4{font:800 40px var(--sans);color:#fff}
+.check p{font:500 29px/1.3 var(--sans);color:var(--muted);margin-top:6px}
+.check.hl{border-color:var(--gold);background:linear-gradient(180deg,rgba(120,82,40,.75),rgba(70,45,24,.75))}
+
+/* s6 grid */
+.panel{padding:40px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.cell{background:rgba(30,19,11,.6);border:2px solid rgba(232,194,107,.25);border-radius:22px;padding:28px 26px;min-height:250px}
+.cell svg{margin-bottom:16px}
+.cell h4{font:800 37px var(--sans);color:#fff}
+.cell p{font:500 27px/1.3 var(--sans);color:var(--muted);margin-top:8px}
+
+/* s7 CTA */
+.nest{position:absolute;left:50%;top:430px;width:420px;height:420px;margin-left:-210px}
+.shield{position:absolute;inset:0}
+.egg-safe{position:absolute;left:135px;top:110px;width:150px;height:196px;border-radius:50% 50% 50% 50% / 58% 58% 42% 42%;
+  background:radial-gradient(60px 50px at 38% 30%,#fff,#f7f1e7 45%,#e2d6c3 85%,#cdbfa8);box-shadow:0 0 60px rgba(247,218,147,.55)}
+.scene.active .egg-safe{animation:bob 2.4s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-8px) rotate(-3deg)}to{transform:translateY(8px) rotate(3deg)}}
+.prot{position:absolute;left:50%;top:330px;transform:translateX(-50%);background:var(--mint);color:#0f2b1f;font:900 30px var(--mono);letter-spacing:5px;padding:8px 22px;border-radius:30px;white-space:nowrap}
+.cta-lines{position:absolute;left:70px;right:70px;top:880px;text-align:center}
+.cta-lines .l1{font:700 44px var(--sans);color:var(--muted)}
+.cta-lines .l2{font:italic 800 62px var(--serif);color:var(--gold2);margin-top:10px}
+.btn{display:inline-block;margin-top:40px;background:var(--gold);color:#24160b;font:900 46px var(--sans);padding:24px 50px;border-radius:60px;box-shadow:0 0 50px rgba(232,194,107,.5)}
+.scene.active .btn{animation:pop .55s 1.4s cubic-bezier(.2,1.6,.4,1) both, pulse 1.2s 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 80px rgba(232,194,107,.8)}}
+.disc{position:absolute;left:60px;right:60px;bottom:40px;text-align:center;font:500 22px var(--sans);color:rgba(246,235,217,.45);z-index:5}
+
+/* ---------- UI (hidden in REC mode) ---------- */
+#start{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+  background:rgba(10,6,3,.82);backdrop-filter:blur(6px);color:var(--cream);text-align:center;font-family:var(--sans);padding:24px}
+#start button{font:900 26px var(--sans);background:var(--gold);color:#24160b;border:0;border-radius:40px;padding:18px 40px;cursor:pointer}
+#start p{max-width:460px;color:var(--muted);font-size:15px;line-height:1.5}
+#ui{position:fixed;right:12px;top:12px;z-index:10;display:flex;gap:8px}
+#ui button{font:700 13px var(--sans);background:rgba(0,0,0,.6);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:8px 12px;cursor:pointer}
+body.rec #ui{display:none}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+
+  <!-- ===== HOOK ===== -->
+  <section class="scene" id="hook">
+    <div class="world">
+      <div class="wall"></div><div class="door"></div><div class="fridge"></div>
+      <div class="counter-top"></div><div class="counter-front"></div><div class="cabinet"></div>
+      <div class="handle" style="left:640px"></div><div class="handle" style="left:670px"></div>
+      <div class="handle" style="left:950px"></div>
+      <div class="floor"></div>
+      <div class="egg-x"><div class="egg-y"><div class="egg-shadow"></div><div class="egg"></div></div></div>
+      <div class="splat">
+        <div class="white"></div><div class="yolk"></div>
+        <div class="shard" style="--dx:-150px;--dy:-120px;--rot:-200deg"></div>
+        <div class="shard" style="--dx:-90px;--dy:-190px;--rot:160deg;transform:scale(.7)"></div>
+        <div class="shard" style="--dx:40px;--dy:-210px;--rot:260deg"></div>
+        <div class="shard" style="--dx:170px;--dy:-130px;--rot:-120deg"></div>
+        <div class="shard" style="--dx:230px;--dy:-40px;--rot:300deg"></div>
+        <div class="shard" style="--dx:-210px;--dy:-30px;--rot:90deg"></div>
+      </div>
+      <div class="vignette"></div>
+    </div>
+    <div class="flash"></div><div class="dark"></div>
+        <div class="hk hk1"><span>Regarde bien cet œuf…</span></div>
+    <div class="hk hk2">Tout va bien. Pour l'instant.</div>
+    <div class="hk hk3">Ça prend<br>2 secondes.</div>
+    <div class="hk hk4">Fragile.</div>
+  </section>
+
+  <!-- ===== S1 TITLE ===== -->
+  <section class="scene" id="s1">
+    <div class="kicker in" style="--d:.1s">SI TU TOMBES DEMAIN…</div>
+    <div class="ring in" style="--d:.2s">
+      <div class="dash"></div>
+      <div class="rays"></div>
+      <div class="core">
+        <svg width="190" height="210" viewBox="0 0 100 110" fill="none" stroke="#E8C26B" stroke-width="5" stroke-linejoin="round">
+          <path d="M50 5 L90 20 V52 C90 78 72 96 50 105 C28 96 10 78 10 52 V20 Z"/>
+          <ellipse cx="50" cy="58" rx="17" ry="22" fill="#F6EBD9" stroke="none"/>
+        </svg>
+      </div>
+      <div class="badge pop" style="--d:.7s">01<small>/07</small></div>
+    </div>
+  </section>
+
+  <!-- ===== S2 MYTH ===== -->
+  <section class="scene" id="s2">
+    <div class="zone">
+      <div class="card myth in" style="--d:.1s">
+        <div class="label">MYTHE</div>
+        <div class="ctext">« Si je tombe, mon conjoint<br>s'occupera de tout. »</div>
+        <div class="stamp pop" style="--d:1.1s">FAUX</div>
+      </div>
+      <div class="card reality in" style="--d:1.8s">
+        <div class="label">RÉALITÉ</div>
+        <div class="ctext">Au Québec, sans testament, ton <b>conjoint de fait n'hérite de rien</b>.<br>Et sans mandat, même ton époux doit <b>passer par le tribunal</b> pour gérer tes biens.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 TWO TOOLS ===== -->
+  <section class="scene" id="s3">
+    <div class="zone"><div class="duo">
+      <div class="card tool in" style="--d:.15s">
+        <div class="ico"><svg width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11l2 2 4-4"/></svg></div>
+        <h3>Mandat de protection</h3>
+        <div class="when">DE TON VIVANT</div>
+        <p>Si tu deviens <b>inapte</b>, une <b>personne de confiance</b> prend soin de toi et de tes biens.</p>
+      </div>
+      <div class="card tool in" style="--d:.9s">
+        <div class="ico"><svg width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+        <h3>Testament</h3>
+        <div class="when">SI LE PIRE ARRIVE</div>
+        <p>Tes biens sont <b>administrés</b> et <b>partagés</b> selon <b>ta</b> volonté. Pas celle de la loi.</p>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===== S4 MANDAT PROCESS ===== -->
+  <section class="scene" id="s4">
+    <div class="zone"><div class="steps">
+      <div class="fill"></div>
+      <div class="card step in" style="--d:.1s"><div class="n">1</div><h4>Le pépin</h4><p>Accident, AVC, maladie… sans prévenir.</p></div>
+      <div class="card step in" style="--d:1s"><div class="n">2</div><h4>Inaptitude constatée</h4><p>Évaluations médicale et psychosociale.</p></div>
+      <div class="card step in" style="--d:1.9s"><div class="n">3</div><h4>Homologation du mandat</h4><p>Le mandat est validé officiellement.</p></div>
+      <div class="card step last in" style="--d:2.8s"><div class="n">✓</div><h4>Ta personne de confiance agit</h4><p>Pour toi, selon tes instructions.</p></div>
+    </div></div>
+  </section>
+
+  <!-- ===== S5 TESTAMENT ===== -->
+  <section class="scene" id="s5">
+    <div class="zone">
+      <div class="card check in" style="--d:.1s"><div class="tick">✓</div><div><h4>Tu nommes ton liquidateur</h4><p>Celui qui administre et règle ta succession.</p></div></div>
+      <div class="card check in" style="--d:.8s"><div class="tick">✓</div><div><h4>Tu choisis qui reçoit quoi</h4><p>Conjoint, enfants, proches, causes qui te tiennent à cœur.</p></div></div>
+      <div class="card check in" style="--d:1.5s"><div class="tick">✓</div><div><h4>Tu protèges tes enfants</h4><p>Tu désignes un tuteur pour tes enfants mineurs.</p></div></div>
+      <div class="card check hl in" style="--d:2.2s"><div class="tick">★</div><div><h4>Testament notarié</h4><p>Pas de vérification au tribunal. Inscrit au registre de la Chambre des notaires.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ===== S6 CHECKLIST ===== -->
+  <section class="scene" id="s6">
+    <div class="zone"><div class="card panel in" style="--d:.1s">
+      <div class="label">POUR TON RENDEZ-VOUS</div>
+      <div class="grid4">
+        <div class="cell in" style="--d:.4s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h3"/></svg><h4>Pièce d'identité</h4><p>Valide, avec photo.</p></div>
+        <div class="cell in" style="--d:.8s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg><h4>Tes biens</h4><p>Maison, comptes, REER, assurances.</p></div>
+        <div class="cell in" style="--d:1.2s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 20c0-2 1.5-4 4-4s4 2 4 4"/></svg><h4>Tes personnes de confiance</h4><p>Mandataire et liquidateur (+ remplaçants).</p></div>
+        <div class="cell in" style="--d:1.6s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg><h4>Tes volontés</h4><p>Soins, enfants, dons, funérailles.</p></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===== S7 CTA ===== -->
+  <section class="scene" id="s7">
+    <div class="nest pop" style="--d:.1s">
+      <svg class="shield" viewBox="0 0 100 100" fill="none"><path d="M50 4 L92 18 V48 C92 74 74 90 50 97 C26 90 8 74 8 48 V18 Z" stroke="#E8C26B" stroke-width="3" fill="rgba(232,194,107,.08)"/></svg>
+      <div class="egg-safe"></div>
+      <div class="prot pop" style="--d:.7s">PROTÉGÉ ✓</div>
+    </div>
+    <div class="cta-lines">
+      <div class="l1 in" style="--d:.5s">Un œuf cassé, ça ne se répare pas.</div>
+      <div class="l2 in" style="--d:.9s">Ta tranquillité d'esprit, oui.</div>
+      <div class="btn">Commente « PROTÈGE »</div>
+    </div>
+  </section>
+
+  <!-- persistent chrome -->
+  <div id="brand" class="hide">
+    <div class="mono">CA</div>
+    <div>
+      <div class="btitle">NOTAIRE CARENNE AHIBA</div>
+      <div class="bsub">Masterclass · Protection &amp; Succession</div>
+      <div class="bmeta">Série La vie est fragile #01</div>
+    </div>
+  </div>
+  <div id="bars" class="hide"></div>
+  <div id="capband" class="hide"></div>
+  <div id="cap"></div>
+  <div class="disc" id="disc" style="display:none">Information générale au Québec — ne remplace pas une consultation avec votre notaire.</div>
+</div></div>
+
+<div id="ui">
+  <button id="bPause">⏯ Pause</button>
+  <button id="bRestart">↺ Recommencer</button>
+  <button id="bRec">● Mode enregistrement</button>
+</div>
+<div id="start">
+  <div style="font:italic 800 40px var(--serif);color:var(--gold2)">La vie est fragile.</div>
+  <button id="go">▶ Lancer la vidéo</button>
+  <p>Format 9:16, environ 55 s. Pour en faire un MP4, active « Mode enregistrement » (les boutons disparaissent ; touche R pour les ramener), puis filme l'écran de ton téléphone. Espace = pause.</p>
+</div>
+
+<script>
+const SCENES = [
+  {id:'hook', dur:6.4, cap:''},
+  {id:'s1', dur:5,  cap:'Qui va <em>ramasser les morceaux</em> ?'},
+  {id:'s2', dur:8,  cap:'Un mythe <em>qui coûte cher</em> :'},
+  {id:'s3', dur:7.5,cap:'2 documents. <em>L\'esprit tranquille.</em>'},
+  {id:'s4', dur:8,  cap:'Un pépin ? <em>Quelqu\'un de confiance</em> prend le relais.'},
+  {id:'s5', dur:8,  cap:'Si le pire arrive, <em>ta volonté</em> est respectée.'},
+  {id:'s6', dur:6.5,cap:'Ce qu\'on prépare <em>ensemble</em> :'},
+  {id:'s7', dur:7,  cap:'Protège <em>ceux que tu aimes</em>.'},
+];
+let t0=0; SCENES.forEach(s=>{s.start=t0; t0+=s.dur}); const TOTAL=t0;
+
+// rays for s1
+const rays=document.querySelector('#s1 .rays');
+for(let i=0;i<12;i++){const r=document.createElement('div');r.className='ray';r.style.setProperty('--a',(i*30)+'deg');r.style.setProperty('--i',i);rays.appendChild(r)}
+// progress bars (not for hook)
+const bars=document.getElementById('bars');
+SCENES.slice(1).forEach(()=>{const i=document.createElement('i');i.appendChild(document.createElement('b'));bars.appendChild(i)});
+
+// scale stage to viewport
+const stage=document.getElementById('stage');
+function fit(){const s=Math.min(innerWidth/1080,innerHeight/1920);stage.style.transform=`scale(${s})`}
+addEventListener('resize',fit);fit();
+
+// caption word reveal
+const cap=document.getElementById('cap');
+function setCaption(html){
+  const tmp=document.createElement('div');tmp.innerHTML=html;let out='';
+  tmp.childNodes.forEach(n=>{
+    const isEm=n.nodeName==='EM';const words=n.textContent.split(/(\s+)/);
+    words.forEach(w=>{ if(/^\s+$/.test(w)||!w){out+=w;return}
+      out+= isEm?`<em class="w">${w}</em>`:`<span class="w">${w}</span>`;});
+  });
+  cap.innerHTML=out;
+}
+function revealCaption(local){
+  const ws=cap.querySelectorAll('.w');
+  ws.forEach((w,i)=>w.classList.toggle('on', local > 0.25 + i*0.16));
+}
+
+// audio: synthesized crack
+let ac=null;
+function crack(){ if(!ac) return;
+  const len=ac.sampleRate*0.35, buf=ac.createBuffer(1,len,ac.sampleRate), d=buf.getChannelData(0);
+  for(let i=0;i<len;i++){d[i]=(Math.random()*2-1)*Math.pow(1-i/len,6)*(i<ac.sampleRate*0.012?1.8:1)}
+  const src=ac.createBufferSource();src.buffer=buf;
+  const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=2200;f.Q.value=.8;
+  const g=ac.createGain();g.gain.value=1.4;src.connect(f).connect(g).connect(ac.destination);src.start();
+  const o=ac.createOscillator(),og=ac.createGain();o.frequency.setValueAtTime(140,ac.currentTime);o.frequency.exponentialRampToValueAtTime(40,ac.currentTime+.25);
+  og.gain.setValueAtTime(.9,ac.currentTime);og.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.3);o.connect(og).connect(ac.destination);o.start();o.stop(ac.currentTime+.32);
+}
+
+let cur=-1, elapsed=0, last=null, paused=true, crackDone=false;
+function sceneAt(t){for(let i=SCENES.length-1;i>=0;i--) if(t>=SCENES[i].start) return i; return 0}
+function activate(i, local){
+  document.querySelectorAll('.scene').forEach(s=>s.classList.remove('active'));
+  const el=document.getElementById(SCENES[i].id);
+  void el.offsetWidth; el.classList.add('active');
+  const hook=i===0;
+  ['brand','bars','capband'].forEach(id=>document.getElementById(id).classList.toggle('hide',hook));
+  document.getElementById('disc').style.display = (i===SCENES.length-1)?'block':'none';
+  setCaption(SCENES[i].cap);
+  requestAnimationFrame(()=>syncAnims(el, local));
+}
+function syncAnims(el, local){
+  el.getAnimations({subtree:true}).forEach(a=>{ try{ a.currentTime = local*1000; if(paused) a.pause(); else a.play(); }catch(e){} });
+}
+function tick(now){
+  if(last==null) last=now;
+  if(!paused) elapsed += (now-last)/1000;
+  last=now;
+  if(elapsed>=TOTAL){ elapsed=0; crackDone=false; cur=-1; }
+  const i=sceneAt(elapsed), local=elapsed-SCENES[i].start;
+  if(i!==cur){ cur=i; activate(i, local); }
+  if(i===0 && !crackDone && local>=4.0){ crackDone=true; crack(); if(navigator.vibrate) navigator.vibrate(60); }
+  revealCaption(local);
+  bars.querySelectorAll('b').forEach((b,k)=>{const s=SCENES[k+1];const p=Math.max(0,Math.min(1,(elapsed-s.start)/s.dur));b.style.width=(p*100)+'%'});
+  requestAnimationFrame(tick);
+}
+function setPaused(p){paused=p; const el=document.getElementById(SCENES[Math.max(cur,0)].id);
+  el.getAnimations({subtree:true}).forEach(a=>p?a.pause():a.play());}
+function restart(){elapsed=0;crackDone=false;cur=-1}
+
+document.getElementById('go').onclick=()=>{
+  try{ac=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}
+  document.getElementById('start').remove(); restart(); setPaused(false);
+};
+document.getElementById('bPause').onclick=()=>setPaused(!paused);
+document.getElementById('bRestart').onclick=()=>{restart();setPaused(false)};
+document.getElementById('bRec').onclick=()=>document.body.classList.add('rec');
+addEventListener('keydown',e=>{
+  if(e.code==='Space'){e.preventDefault();setPaused(!paused)}
+  if(e.key==='r'||e.key==='R') document.body.classList.toggle('rec');
+});
+
+// ?t=12 seeks (for previews); ?auto=1 skips the start screen
+const q=new URLSearchParams(location.search);
+if(q.has('t')||q.has('auto')){ document.getElementById('start').remove(); elapsed=parseFloat(q.get('t')||0); paused=q.has('t'); }
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>
