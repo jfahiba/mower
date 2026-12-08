@@ -181,7 +181,7 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:var(--sans);co
 .steps{position:relative;padding-left:120px}
 .steps::before{content:"";position:absolute;left:48px;top:40px;bottom:40px;width:5px;background:rgba(232,194,107,.25);border-radius:3px}
 .steps .fill{position:absolute;left:48px;top:40px;width:5px;height:0;background:var(--gold);box-shadow:0 0 14px var(--gold);border-radius:3px}
-.scene.active .steps .fill{animation:fillv 3.6s .4s ease-in-out both}
+.scene.active .steps .fill{animation:fillv 6.2s .4s ease-in-out both}
 @keyframes fillv{to{height:calc(100% - 80px)}}
 .step{position:relative;margin-bottom:26px;padding:26px 32px}
 .step .n{position:absolute;left:-104px;top:50%;margin-top:-38px;width:76px;height:76px;border-radius:50%;background:#2a190e;border:4px solid var(--gold);
@@ -218,7 +218,7 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:var(--sans);co
 .cta-lines .l1{font:700 44px var(--sans);color:var(--muted)}
 .cta-lines .l2{font:italic 800 62px var(--serif);color:var(--gold2);margin-top:10px}
 .btn{display:inline-block;margin-top:40px;background:var(--gold);color:#24160b;font:900 46px var(--sans);padding:24px 50px;border-radius:60px;box-shadow:0 0 50px rgba(232,194,107,.5)}
-.scene.active .btn{animation:pop .55s 1.4s cubic-bezier(.2,1.6,.4,1) both, pulse 1.2s 2s ease-in-out infinite}
+.scene.active .btn{animation:pop .55s 4.8s cubic-bezier(.2,1.6,.4,1) both, pulse 1.2s 5.4s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 80px rgba(232,194,107,.8)}}
 .contact{position:absolute;left:70px;right:150px;top:1440px;z-index:6;text-align:center;font:700 44px/1.45 var(--sans);color:var(--cream);background:rgba(232,194,107,.1);border:2px solid var(--line);border-radius:28px;padding:26px 20px}
 .contact b{font:900 40px var(--sans);letter-spacing:4px;color:var(--gold)}
@@ -232,6 +232,8 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:var(--sans);co
 #ui{position:fixed;right:12px;top:12px;z-index:10;display:flex;gap:8px}
 #ui button{font:700 13px var(--sans);background:rgba(0,0,0,.6);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:8px 12px;cursor:pointer}
 body.rec #ui{display:none}
+body.render #ui,body.render #start{display:none}
+body.render #cap .w{transition:none}
 </style>
 </head>
 <body>
@@ -287,9 +289,9 @@ body.rec #ui{display:none}
       <div class="card myth in" style="--d:.1s">
         <div class="label">MYTHE</div>
         <div class="ctext">« Si je tombe, mon conjoint<br>s'occupera de tout. »</div>
-        <div class="stamp pop" style="--d:1.1s">FAUX</div>
+        <div class="stamp pop" style="--d:3.5s">FAUX</div>
       </div>
-      <div class="card reality in" style="--d:1.8s">
+      <div class="card reality in" style="--d:4.2s">
         <div class="label">RÉALITÉ</div>
         <div class="ctext">Au Québec, sans testament, ton <b>conjoint de fait n'hérite de rien</b>.<br>Et sans mandat, même ton époux doit <b>passer par le tribunal</b> pour gérer tes biens.</div>
       </div>
@@ -299,13 +301,13 @@ body.rec #ui{display:none}
   <!-- ===== S3 TWO TOOLS ===== -->
   <section class="scene" id="s3">
     <div class="zone"><div class="duo">
-      <div class="card tool in" style="--d:.15s">
+      <div class="card tool in" style="--d:2.6s">
         <div class="ico"><svg width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11l2 2 4-4"/></svg></div>
         <h3>Mandat de protection</h3>
         <div class="when">DE TON VIVANT</div>
         <p>Si tu deviens <b>inapte</b>, une <b>personne de confiance</b> prend soin de toi et de tes biens.</p>
       </div>
-      <div class="card tool in" style="--d:.9s">
+      <div class="card tool in" style="--d:5.1s">
         <div class="ico"><svg width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
         <h3>Testament</h3>
         <div class="when">SI LE PIRE ARRIVE</div>
@@ -319,19 +321,19 @@ body.rec #ui{display:none}
     <div class="zone"><div class="steps">
       <div class="fill"></div>
       <div class="card step in" style="--d:.1s"><div class="n">1</div><h4>Le pépin</h4><p>Accident, AVC, maladie… sans prévenir.</p></div>
-      <div class="card step in" style="--d:1s"><div class="n">2</div><h4>Inaptitude constatée</h4><p>Évaluations médicale et psychosociale.</p></div>
-      <div class="card step in" style="--d:1.9s"><div class="n">3</div><h4>Homologation du mandat</h4><p>Le mandat est validé officiellement.</p></div>
-      <div class="card step last in" style="--d:2.8s"><div class="n">✓</div><h4>Ta personne de confiance agit</h4><p>Pour toi, selon tes instructions.</p></div>
+      <div class="card step in" style="--d:2.1s"><div class="n">2</div><h4>Inaptitude constatée</h4><p>Évaluations médicale et psychosociale.</p></div>
+      <div class="card step in" style="--d:4.7s"><div class="n">3</div><h4>Homologation du mandat</h4><p>Le mandat est validé officiellement.</p></div>
+      <div class="card step last in" style="--d:6.3s"><div class="n">✓</div><h4>Ta personne de confiance agit</h4><p>Pour toi, selon tes instructions.</p></div>
     </div></div>
   </section>
 
   <!-- ===== S5 TESTAMENT ===== -->
   <section class="scene" id="s5">
     <div class="zone">
-      <div class="card check in" style="--d:.1s"><div class="tick">✓</div><div><h4>Tu nommes ton liquidateur</h4><p>Celui qui administre et règle ta succession.</p></div></div>
-      <div class="card check in" style="--d:.8s"><div class="tick">✓</div><div><h4>Tu choisis qui reçoit quoi</h4><p>Conjoint, enfants, proches, causes qui te tiennent à cœur.</p></div></div>
-      <div class="card check in" style="--d:1.5s"><div class="tick">✓</div><div><h4>Tu protèges tes enfants</h4><p>Tu désignes un tuteur pour tes enfants mineurs.</p></div></div>
-      <div class="card check hl in" style="--d:2.2s"><div class="tick">★</div><div><h4>Testament notarié</h4><p>Pas de vérification au tribunal. Inscrit au registre de la Chambre des notaires.</p></div></div>
+      <div class="card check in" style="--d:1.8s"><div class="tick">✓</div><div><h4>Tu nommes ton liquidateur</h4><p>Celui qui administre et règle ta succession.</p></div></div>
+      <div class="card check in" style="--d:4.0s"><div class="tick">✓</div><div><h4>Tu choisis qui reçoit quoi</h4><p>Conjoint, enfants, proches, causes qui te tiennent à cœur.</p></div></div>
+      <div class="card check in" style="--d:5.6s"><div class="tick">✓</div><div><h4>Tu protèges tes enfants</h4><p>Tu désignes un tuteur pour tes enfants mineurs.</p></div></div>
+      <div class="card check hl in" style="--d:7.0s"><div class="tick">★</div><div><h4>Testament notarié</h4><p>Pas de vérification au tribunal. Inscrit au registre de la Chambre des notaires.</p></div></div>
     </div>
   </section>
 
@@ -340,10 +342,10 @@ body.rec #ui{display:none}
     <div class="zone"><div class="card panel in" style="--d:.1s">
       <div class="label">POUR TON RENDEZ-VOUS</div>
       <div class="grid4">
-        <div class="cell in" style="--d:.4s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h3"/></svg><h4>Pièce d'identité</h4><p>Valide, avec photo.</p></div>
-        <div class="cell in" style="--d:.8s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg><h4>Tes biens</h4><p>Maison, comptes, REER, assurances.</p></div>
-        <div class="cell in" style="--d:1.2s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 20c0-2 1.5-4 4-4s4 2 4 4"/></svg><h4>Tes personnes de confiance</h4><p>Mandataire et liquidateur (+ remplaçants).</p></div>
-        <div class="cell in" style="--d:1.6s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg><h4>Tes volontés</h4><p>Soins, enfants, dons, funérailles.</p></div>
+        <div class="cell in" style="--d:1.9s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h3"/></svg><h4>Pièce d'identité</h4><p>Valide, avec photo.</p></div>
+        <div class="cell in" style="--d:3.3s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg><h4>Tes biens</h4><p>Maison, comptes, REER, assurances.</p></div>
+        <div class="cell in" style="--d:5.0s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 20c0-2 1.5-4 4-4s4 2 4 4"/></svg><h4>Tes personnes de confiance</h4><p>Mandataire et liquidateur (+ remplaçants).</p></div>
+        <div class="cell in" style="--d:6.5s"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#E8C26B" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg><h4>Tes volontés</h4><p>Soins, enfants, dons, funérailles.</p></div>
       </div>
     </div></div>
   </section>
@@ -357,10 +359,10 @@ body.rec #ui{display:none}
     </div>
     <div class="cta-lines">
       <div class="l1 in" style="--d:.5s">Un œuf cassé, ça ne se répare pas.</div>
-      <div class="l2 in" style="--d:.9s">Ta tranquillité d'esprit, oui.</div>
+      <div class="l2 in" style="--d:2.6s">Ta tranquillité d'esprit, oui.</div>
       <div class="btn">Commente « PROTÈGE »</div>
     </div>
-    <div class="contact in" style="--d:2s"><b>LEXIA NOTAIRES</b><br>📞 514-303-3272<br>info@lexianotaires.ca</div>
+    <div class="contact in" style="--d:6.6s"><b>LEXIA NOTAIRES</b><br>📞 514-303-3272<br>info@lexianotaires.ca</div>
   </section>
 
   <!-- persistent chrome -->
@@ -391,14 +393,14 @@ body.rec #ui{display:none}
 
 <script>
 const SCENES = [
-  {id:'hook', dur:5.2, cap:''},
-  {id:'s1', dur:5,  cap:'Qui va <em>ramasser les morceaux</em> ?'},
-  {id:'s2', dur:8,  cap:'Un mythe <em>qui coûte cher</em> :'},
-  {id:'s3', dur:7.5,cap:'2 documents. <em>L\'esprit tranquille.</em>'},
-  {id:'s4', dur:8,  cap:'Un pépin ? <em>Quelqu\'un de confiance</em> prend le relais.'},
-  {id:'s5', dur:8,  cap:'Si le pire arrive, <em>ta volonté</em> est respectée.'},
-  {id:'s6', dur:6.5,cap:'Ce qu\'on prépare <em>ensemble</em> :'},
-  {id:'s7', dur:7,  cap:'Protège <em>ceux que tu aimes</em>.'},
+  {id:'hook', dur:6.3, cap:''},
+  {id:'s1', dur:5.1,  cap:'Qui va <em>ramasser les morceaux</em> ?'},
+  {id:'s2', dur:13,  cap:'Un mythe <em>qui coûte cher</em> :'},
+  {id:'s3', dur:8.2,cap:'2 documents. <em>L\'esprit tranquille.</em>'},
+  {id:'s4', dur:9,  cap:'Un pépin ? <em>Quelqu\'un de confiance</em> prend le relais.'},
+  {id:'s5', dur:10.7,  cap:'Si le pire arrive, <em>ta volonté</em> est respectée.'},
+  {id:'s6', dur:8.3,cap:'Ce qu\'on prépare <em>ensemble</em> :'},
+  {id:'s7', dur:12.5,  cap:'Protège <em>ceux que tu aimes</em>.'},
 ];
 let t0=0; SCENES.forEach(s=>{s.start=t0; t0+=s.dur}); const TOTAL=t0;
 
@@ -491,6 +493,21 @@ addEventListener('keydown',e=>{
 const q=new URLSearchParams(location.search);
 if(q.has('t')||q.has('auto')){ document.getElementById('start').remove(); elapsed=parseFloat(q.get('t')||0); paused=q.has('t'); }
 requestAnimationFrame(tick);
+
+// Offline renderer: window.__render(t) sets the exact frame at time t (used for the MP4 export)
+window.__render = async (t) => {
+  document.body.classList.add('render'); paused = true; elapsed = t;
+  const i = sceneAt(t), local = t - SCENES[i].start;
+  if (i !== cur) { cur = i; activate(i, local); await new Promise(r => requestAnimationFrame(r)); }
+  const el = document.getElementById(SCENES[i].id);
+  el.getAnimations({subtree:true}).forEach(a => { try { a.pause(); a.currentTime = local*1000; } catch(e){} });
+  revealCaption(local);
+  bars.querySelectorAll('b').forEach((b,k)=>{const s=SCENES[k+1];const p=Math.max(0,Math.min(1,(t-s.start)/s.dur));b.style.width=(p*100)+'%'});
+  if (i === 0) { const v = document.getElementById('eggvid'); v.pause(); const tt = Math.min(local, 3.98);
+    if (Math.abs(v.currentTime - tt) > 0.001) await new Promise(r => { v.addEventListener('seeked', r, {once:true}); v.currentTime = tt; }); }
+  return SCENES.map(s => [s.id, s.start, s.dur]);
+};
+window.__total = () => TOTAL;
 </script>
 </body>
 </html>
