@@ -5,9 +5,9 @@ Reel / TikTok 9:16, environ 56 s. Animation : `index.html` (ouvrir, puis « Lanc
 
 | Temps | Écran | Voix off (Carenne, face caméra ou en voix off) |
 |---|---|---|
-| 0–4 s | L'œuf roule sur le comptoir… | *(silence, juste le roulement)*, puis « Regarde bien cet œuf. » |
-| 4 s | **CRAC** : l'œuf s'écrase | *(bruit de l'œuf)* |
-| 4–6,4 s | « Ça prend 2 secondes. Fragile. » | « Deux secondes. C'est tout ce qu'il faut. La vie, c'est pareil. » |
+| 0–2,7 s | Vraie vidéo : l'œuf roule sur le comptoir… | *(silence, juste le roulement)*, puis « Regarde bien cet œuf. » |
+| 2,7 s | **CRAC** : l'œuf s'écrase | *(bruit de l'œuf)* |
+| 3–5 s | « Ça prend 2 secondes. Fragile. » | « Deux secondes. C'est tout ce qu'il faut. La vie, c'est pareil. » |
 | 6–11 s | Si tu tombes demain… | « Si demain tu as un accident, ou pire… qui va ramasser les morceaux ? » |
 | 11–19 s | MYTHE / FAUX / RÉALITÉ | « Beaucoup pensent : mon conjoint s'occupera de tout. Faux. Au Québec, sans testament, ton conjoint de fait n'hérite de rien. Et sans mandat, même ton époux doit passer par le tribunal pour gérer tes biens. » |
 | 19–27 s | Mandat de protection + Testament | « La solution tient en deux documents. Le mandat de protection, pour ton vivant. Et le testament, si le pire arrive. » |

@@ -113,24 +113,26 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:var(--sans);co
 #hook.active .world{animation:shake .45s 4s both}
 @keyframes shake{0%,100%{transform:none}15%{transform:translate(-22px,14px) rotate(-.6deg)}30%{transform:translate(18px,-12px)}
   45%{transform:translate(-14px,8px)}60%{transform:translate(10px,-6px)}80%{transform:translate(-4px,2px)}}
+#eggvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+#hook.active #eggvid{animation:shake .45s 2.7s both}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
-#hook.active .flash{animation:flash .45s 4s forwards}
+#hook.active .flash{animation:flash .45s 2.7s forwards}
 @keyframes flash{0%{opacity:.85}100%{opacity:0}}
 .vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,transparent 45%,rgba(0,0,0,.55));pointer-events:none}
-#hook.active .dark{animation:darken 1s 4.3s both}
+#hook.active .dark{animation:darken .9s 3.1s both}
 .dark{position:absolute;inset:0;background:rgba(15,9,5,.0);pointer-events:none}
 @keyframes darken{to{background:rgba(15,9,5,.6)}}
 
 .hk{position:absolute;left:60px;right:60px;text-align:center;opacity:0}
 .hk1{top:170px;font:900 78px/1.1 var(--sans);color:#1a1a1a}
 .hk1 span{background:#FFE14D;padding:6px 22px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-#hook.active .hk1{animation:hkIn .4s .1s both, hkOut .3s 3.9s forwards}
-.hk2{top:330px;font:800 54px var(--sans);color:#222}
-#hook.active .hk2{animation:hkIn .4s 1.6s both, hkOut .3s 3.9s forwards}
+#hook.active .hk1{animation:hkIn .4s .1s both, hkOut .3s 2.6s forwards}
+.hk2{top:330px;font:800 54px var(--sans);color:#fff;text-shadow:0 3px 16px rgba(0,0,0,.7)}
+#hook.active .hk2{animation:hkIn .4s 1.0s both, hkOut .3s 2.6s forwards}
 .hk3{top:300px;font:900 96px/1.08 var(--sans);color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
-#hook.active .hk3{animation:hkSlam .45s 4.35s cubic-bezier(.2,1.5,.4,1) both}
+#hook.active .hk3{animation:hkSlam .45s 3.0s cubic-bezier(.2,1.5,.4,1) both}
 .hk4{top:560px;font:italic 800 170px var(--serif);color:var(--gold2);text-shadow:0 0 40px rgba(232,194,107,.6)}
-#hook.active .hk4{animation:hkSlam .5s 5s cubic-bezier(.2,1.5,.4,1) both}
+#hook.active .hk4{animation:hkSlam .5s 3.6s cubic-bezier(.2,1.5,.4,1) both}
 @keyframes hkIn{from{opacity:0;transform:translateY(-30px) scale(.9)}to{opacity:1;transform:none}}
 @keyframes hkOut{to{opacity:0;transform:scale(1.1)}}
 @keyframes hkSlam{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:none}}
@@ -255,6 +257,7 @@ body.rec #ui{display:none}
       </div>
       <div class="vignette"></div>
     </div>
+    <video id="eggvid" src="oeuf.mp4" playsinline preload="auto"></video>
     <div class="flash"></div><div class="dark"></div>
         <div class="hk hk1"><span>Regarde bien cet œuf…</span></div>
     <div class="hk hk2">Tout va bien. Pour l'instant.</div>
@@ -388,7 +391,7 @@ body.rec #ui{display:none}
 
 <script>
 const SCENES = [
-  {id:'hook', dur:6.4, cap:''},
+  {id:'hook', dur:5.2, cap:''},
   {id:'s1', dur:5,  cap:'Qui va <em>ramasser les morceaux</em> ?'},
   {id:'s2', dur:8,  cap:'Un mythe <em>qui coûte cher</em> :'},
   {id:'s3', dur:7.5,cap:'2 documents. <em>L\'esprit tranquille.</em>'},
@@ -450,6 +453,8 @@ function activate(i, local){
   document.getElementById('disc').style.display = (i===SCENES.length-1)?'block':'none';
   setCaption(SCENES[i].cap);
   requestAnimationFrame(()=>syncAnims(el, local));
+  const v=document.getElementById('eggvid');
+  if(hook){ v.currentTime=Math.min(local,3.99); if(!paused) v.play().catch(()=>{}); } else v.pause();
 }
 function syncAnims(el, local){
   el.getAnimations({subtree:true}).forEach(a=>{ try{ a.currentTime = local*1000; if(paused) a.pause(); else a.play(); }catch(e){} });
@@ -461,12 +466,12 @@ function tick(now){
   if(elapsed>=TOTAL){ elapsed=0; crackDone=false; cur=-1; }
   const i=sceneAt(elapsed), local=elapsed-SCENES[i].start;
   if(i!==cur){ cur=i; activate(i, local); }
-  if(i===0 && !crackDone && local>=4.0){ crackDone=true; crack(); if(navigator.vibrate) navigator.vibrate(60); }
+  if(i===0 && !crackDone && local>=2.7){ crackDone=true; if(navigator.vibrate) navigator.vibrate(60); }
   revealCaption(local);
   bars.querySelectorAll('b').forEach((b,k)=>{const s=SCENES[k+1];const p=Math.max(0,Math.min(1,(elapsed-s.start)/s.dur));b.style.width=(p*100)+'%'});
   requestAnimationFrame(tick);
 }
-function setPaused(p){paused=p; const el=document.getElementById(SCENES[Math.max(cur,0)].id);
+function setPaused(p){paused=p; const v=document.getElementById('eggvid'); if(cur===0){p?v.pause():v.play().catch(()=>{})} const el=document.getElementById(SCENES[Math.max(cur,0)].id);
   el.getAnimations({subtree:true}).forEach(a=>p?a.pause():a.play());}
 function restart(){elapsed=0;crackDone=false;cur=-1}
 
