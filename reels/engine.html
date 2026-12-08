@@ -192,7 +192,7 @@ function html(s,i){
     const icon = s.anim==='split' ? `<div class="half L">${svg(s.icon)}</div><div class="half R">${svg(s.icon)}</div>` : svg(s.icon);
     return `<div class="shake" style="position:absolute;inset:0;--imp:${imp}s">
       <div class="tag">LA VIE EST FRAGILE · #${String(EP.n).padStart(2,'0')}</div>
-      <div class="hl1">${s.l1}</div><div class="hl2">${s.l2}</div>
+      <div class="hl1" style="font-size:${fit(s.l1,82,.56)}px">${s.l1}</div><div class="hl2" style="font-size:${fit(s.l2,96,.5)}px">${s.l2}</div>
       <div class="hicon ${s.anim}" style="--imp:${imp}s"><div class="halo"></div>${icon}</div>
       <div class="hstamp" style="--imp:${imp}s;font-size:${Math.min(92,Math.round(1500/Math.max(s.stamp.length,1)))}px">${s.stamp}</div></div><div class="flash" style="--imp:${imp}s"></div>`; }
   if(s.kind==='myth') return `<div class="zone">
@@ -222,8 +222,16 @@ LIST.forEach((s,i)=>{ const el=document.createElement('section'); el.className='
 const bars=document.getElementById('bars'); LIST.slice(1).forEach(()=>{const i=document.createElement('i');i.appendChild(document.createElement('b'));bars.appendChild(i)});
 const stage=document.getElementById('stage'); function fit(){stage.style.transform=`scale(${Math.min(innerWidth/1080,innerHeight/1920)})`} addEventListener('resize',fit); fit();
 const cap=document.getElementById('cap');
-function setCaption(h){ if(!h){cap.innerHTML='';return} const tmp=document.createElement('div');tmp.innerHTML=h;let o='';
-  tmp.childNodes.forEach(n=>{const em=n.nodeName==='EM';n.textContent.split(/(\s+)/).forEach(w=>{if(!w||/^\s+$/.test(w)){o+=w;return}o+=em?`<em class="w">${w}</em>`:`<span class="w">${w}</span>`})}); cap.innerHTML=o; }
+function fit(t,max,k){const n=String(t||'').replace(/<[^>]+>/g,'').length;return Math.min(max,Math.floor(960/(k*n)))}
+function setCaption(h){ if(!h){cap.innerHTML='';return} const tmp=document.createElement('div');tmp.innerHTML=h;
+  // groupes de mots : la ponctuation reste collée au mot précédent (jamais de « : » ou « . » seul en début de ligne)
+  const groups=[];let space=true;
+  tmp.childNodes.forEach(n=>{const em=n.nodeName==='EM';n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){space=true;return}
+    const html=em?`<em class="w">${w}</em>`:`<span class="w">${w}</span>`;
+    if(/^[.,:;?!»]/.test(w)&&groups.length){const g=groups[groups.length-1];if(space)g.push('&nbsp;');g.push(html)}
+    else if(!space&&groups.length){groups[groups.length-1].push(html)} else groups.push([html]);
+    space=false})});
+  cap.innerHTML=groups.map(g=>g.length>1?`<span style="white-space:nowrap">${g.join('')}</span>`:g[0]).join(' '); }
 function revealCaption(local){ cap.querySelectorAll('.w').forEach((w,i)=>w.classList.toggle('on',local>0.2+i*0.14)); }
 let cur=-1,elapsed=0,last=null,paused=false;
 const sceneAt=t=>{for(let i=LIST.length-1;i>=0;i--) if(t>=LIST[i].start) return i; return 0};
