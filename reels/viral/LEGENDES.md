@@ -268,7 +268,7 @@ Hashtags de base, larges et de niche, à combiner avec ceux de chaque vidéo :
 
 ## v33 — Blocs de construction (administrateur pour mineur)
 **Identité visuelle :** blocs en plastique couleurs primaires qui s'empilent.
-> Ton enfant mineur hérite. Qui gère l'argent ? 🧱 Choisis qui. Et comment. Écris PROTÈGE 👇
+> Ton enfant mineur hérite. Qui gère l'argent ? 🧱 L'administrateur que TU nommes dans ton testament. Écris PROTÈGE 👇
 
 #enfants #heritage #tuteur #administrateur #parents
 
