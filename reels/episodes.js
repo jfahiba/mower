@@ -172,11 +172,15 @@ const EPISODES = [
       myth:"« Ma sœur s'en occupera, c'est évident. »", stamp:"FAUX", cue:"Pas pour",
       real:"Sans désignation, c'est le <b>tribunal qui nomme le tuteur</b>, après consultation de la famille.", cueReal:"Sans",
       vo:"Ta sœur, c'est évident ? Pas pour la loi. Sans désignation, c'est un tribunal qui choisit le tuteur." },
+    { type:"duo", cap:"Deux rôles, <em>deux personnes</em>.",
+      a:{icon:"people", h:"Le tuteur", when:"IL ÉLÈVE", p:"Il <b>élève tes enfants</b> : maison, école, santé.", cue:"tuteur"},
+      b:{icon:"money", h:"L'administrateur", when:"IL GÈRE L'ARGENT", p:"Il <b>gère leur argent</b> : héritage, assurance vie.", cue:"administrateur"},
+      vo:"Le tuteur élève tes enfants. Mais leur argent, lui, est géré par un administrateur. Ça peut être une autre personne." },
     { type:"checks", cap:"Ta famille <em>saura quoi faire</em>.", label:"DANS TON TESTAMENT",
-      items:[ {h:"Tu nommes le tuteur", p:"La personne qui élèvera tes enfants.", cue:"tuteur"},
-              {h:"Un remplaçant", p:"Si le premier ne peut pas.", cue:"remplaçant"},
-              {h:"Qui gère leur argent", p:"Ça peut être quelqu'un d'autre.", cue:"argent", star:true} ],
-      vo:"Dans ton testament, tu nommes le tuteur, un remplaçant, et qui gère leur argent. Ici ou au pays, ta famille saura quoi faire." }
+      items:[ {h:"Le tuteur", p:"La personne qui élèvera tes enfants.", cue:"tuteur"},
+              {h:"L'administrateur", p:"La personne qui gérera leur argent.", cue:"administrateur"},
+              {h:"Leurs remplaçants", p:"Si l'un d'eux ne peut pas.", cue:"remplaçants", star:true} ],
+      vo:"Dans ton testament, tu nommes le tuteur, l'administrateur, et leurs remplaçants. Ici ou au pays, ta famille saura quoi faire." }
   ]},
 // ───────────── 12
 { n:12, slug:"testament-whatsapp", topic:"Formes de testament",

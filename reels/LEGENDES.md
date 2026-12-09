@@ -49,9 +49,9 @@ Au Québec, pas de droit de survie sur un compte conjoint : la part du défunt v
 Pas de testament ? La loi a déjà écrit le tien. Conjoint de fait : rien. Décide à sa place. ✍️
 `#testament #succession #planificationsuccessorale`
 
-**11 · Tuteur des enfants**
-Si vous partez tous les deux, qui élève vos enfants ? Nomme le tuteur dans ton testament, ici ou au pays. ❤️
-`#tuteur #enfants #testament`
+**11 · Tuteur et administrateur**
+Si vous partez tous les deux, qui élève vos enfants, et qui gère leur argent ? Le tuteur et l'administrateur, ce sont deux rôles distincts. Nomme-les, avec leurs remplaçants, dans ton testament. ❤️
+`#tuteur #enfants #testament #heritage`
 
 **12 · Testament WhatsApp**
 Un vocal, une vidéo ou un texto, ce n'est pas un testament. Notarié, devant témoins ou olographe : voici les 3 formes valides. 🎙️❌
