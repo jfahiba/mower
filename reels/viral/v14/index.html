@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Passeport — testament fait au pays</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : passeport — couverture bordeaux et or, pages guillochées, tampons de visa, Instrument Serif + IBM Plex Mono */
+
+#stage{background:radial-gradient(900px 900px at 50% 40%,#2a3b4d,#0e1720 75%);font-family:'IBM Plex Mono',monospace;color:#f3ead7}
+.cover{position:absolute;top:300px;left:140px;width:800px;height:1060px;background:linear-gradient(135deg,#6d1424,#4a0c18);border-radius:30px 50px 50px 30px;box-shadow:0 40px 80px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;color:#e8c26b;transform-origin:left;animation:dp .5s cubic-bezier(.2,1.4,.4,1) both,op .7s cubic-bezier(.6,0,.3,1) 1.4s both;z-index:3}
+.cover b{font:400 110px/1 'Instrument Serif';letter-spacing:.08em}.cover i{font-style:normal;font-size:220px}.cover span{font:500 40px 'IBM Plex Mono';letter-spacing:.3em}
+@keyframes op{to{transform:perspective(2000px) rotateY(-100deg);opacity:0}}
+.drop{animation:dp .5s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes dp{from{transform:translateY(-1500px) rotate(-14deg)}to{transform:none}}
+.page{position:absolute;top:300px;left:140px;width:800px;height:1060px;background:repeating-radial-gradient(circle at 30% 30%,#f6efe0 0 14px,#efe5cf 14px 16px);border-radius:24px;box-shadow:0 40px 80px #000;color:#2b1d12}
+.stamp{position:absolute;border:8px solid;border-radius:20px;padding:20px 26px;font:700 44px/1.15 'IBM Plex Mono';text-align:center;transform:rotate(var(--r));mix-blend-mode:multiply;animation:st .3s cubic-bezier(.2,1.8,.4,1) both}
+.stamp.round{border-radius:50%;width:330px;height:330px;display:flex;align-items:center;justify-content:center}
+@keyframes st{from{transform:scale(2.5) rotate(var(--r));opacity:0}to{transform:rotate(var(--r));opacity:.9}}
+.top{position:absolute;top:120px;left:60px;right:60px;text-align:center;font:400 96px/1 'Instrument Serif';animation:up .4s both}
+.top em{color:#e8c26b}
+@keyframes up{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:500 28px 'IBM Plex Mono';color:#c9b79c;letter-spacing:.1em}
+#cap{top:1440px}
+#cap .w{font:400 96px/1 'Instrument Serif';color:#fff;text-shadow:0 4px 18px #000}
+#cap .w.on{color:#e8c26b;font-style:italic}
+.info{position:absolute;top:900px;left:140px;right:140px;font:500 44px/1.6 'IBM Plex Mono';color:#2b1d12;text-align:center;animation:up .4s both 1.2s}
+.legal{color:#f3ead7;bottom:110px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.45" data-vo="Ton testament a été fait au pays ?">
+<div class="page"><div class="stamp" style="--r:-8deg;top:120px;left:60px;color:#1a5fb4;animation-delay:2.1s">TESTAMENT<br>FAIT AU PAYS</div>
+<div class="stamp round" style="--r:10deg;top:520px;left:360px;color:#c0262d;font-size:70px;animation-delay:2.6s">?</div></div>
+<div class="cover"><i>🌍</i><b>PASSEPORT</b><span>TESTAMENT</span></div>
+</section>
+<section class="scene" id="s1"  data-vo="Il peut être valide ici. Mais il faut souvent le faire vérifier, et il peut ne pas couvrir tes biens au Québec.">
+<div class="top">Valide au <em>Québec ?</em></div><div class="page">
+<div class="stamp" style="--r:-6deg;top:90px;left:60px;color:#1f8a4c;animation-delay:.3s">PEUT ÊTRE<br>VALIDE ✓</div>
+<div class="stamp" style="--r:7deg;top:400px;left:250px;color:#d97706;animation-delay:2.2s">VÉRIFICATION<br>SOUVENT REQUISE</div>
+<div class="stamp" style="--r:-4deg;top:720px;left:90px;color:#c0262d;animation-delay:4.2s">BIENS AU QUÉBEC :<br>COUVERTS ?</div></div>
+</section>
+<section class="scene" id="s2"  data-vo="Montre-le à un notaire.">
+<div class="top">Montre-le à<br><em>un notaire.</em></div><div class="page" style="top:420px;height:900px">
+<div class="stamp round" style="--r:-10deg;top:240px;left:220px;color:#1f8a4c;font-size:52px;animation-delay:.4s">VU PAR<br>NOTAIRE<br>✓</div></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="top">Écris <em>« PROTÈGE »</em><br>en commentaire</div><div class="page" style="top:420px;height:900px">
+<div class="stamp" style="--r:-5deg;top:100px;left:110px;color:#6d1424;font-size:56px;animation-delay:.4s">LEXIA NOTAIRES<br>Me Carenne Ahiba</div></div>
+<div class="info">📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

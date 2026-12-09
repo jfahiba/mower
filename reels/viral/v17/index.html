@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Coffre-fort — homologation du mandat</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : coffre-fort — acier brossé, cadran qui tourne, voyants, porte qui s'ouvre, JetBrains Mono + Inter */
+
+#stage{background:linear-gradient(#1c1f24,#0b0c0e);font-family:Inter,sans-serif;color:#e8ecf1}
+.door{position:absolute;top:300px;left:90px;width:900px;height:900px;border-radius:60px;background:repeating-linear-gradient(90deg,#9aa3ad 0 3px,#b8c0c8 3px 7px);box-shadow:inset 0 0 0 24px #6c757f,inset 0 0 0 30px #2b3036,0 40px 80px #000}
+.dial{position:absolute;top:200px;left:200px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,#3b4148 0 30%,#d5dbe1 31% 33%,#5d656e 34% 100%);box-shadow:0 10px 30px #000a;animation:spin 1.6s cubic-bezier(.4,0,.2,1) both}
+.dial::before{content:"";position:absolute;top:20px;left:246px;width:8px;height:60px;background:#ff3b30}
+.dial i{position:absolute;inset:0;background:repeating-conic-gradient(#e8ecf1 0 1deg,transparent 1deg 10deg);border-radius:50%;-webkit-mask:radial-gradient(circle,transparent 62%,#000 63% 70%,transparent 71%)}
+@keyframes spin{0%{transform:rotate(0)}40%{transform:rotate(-260deg)}70%{transform:rotate(-120deg)}100%{transform:rotate(-300deg)}}
+.lamp{position:absolute;top:150px;right:100px;display:flex;gap:20px;align-items:center;font:700 40px 'JetBrains Mono'}
+.lamp b{width:44px;height:44px;border-radius:50%;background:#ff3b30;box-shadow:0 0 30px #ff3b30;animation:bk .6s steps(2) infinite}
+@keyframes bk{50%{opacity:.25}}
+.label{position:absolute;top:1230px;left:60px;right:60px;text-align:center;font:700 66px/1.15 'JetBrains Mono';animation:up .4s both}
+.label em{font-style:normal;color:#ff3b30}.label .g{color:#30d158}
+@keyframes up{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+.lock{position:absolute;top:500px;left:0;right:0;text-align:center;font-size:330px;animation:up .4s both}
+.chip{position:absolute;top:220px;left:60px;right:60px;background:#2b3036;border:4px solid #ff3b30;border-radius:30px;padding:36px;text-align:center;font:700 60px/1.2 'JetBrains Mono';animation:up .4s both}
+.open{transform-origin:left;animation:dopen .9s cubic-bezier(.6,0,.3,1) both}
+@keyframes dopen{to{transform:perspective(2200px) rotateY(-75deg)}}
+.glow{position:absolute;top:300px;left:90px;width:900px;height:900px;border-radius:60px;background:radial-gradient(circle,#fff7d6,#e8c26b 50%,#6b4e16);display:flex;align-items:center;justify-content:center;font:800 70px/1.15 Inter;color:#3a2a08;text-align:center;padding:80px 60px 80px 360px}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px 'JetBrains Mono';color:#9aa3ad}
+#cap{top:1440px}
+#cap .w{font:800 76px/1.12 Inter;color:#fff;text-shadow:0 6px 18px #000}
+#cap .w.on{color:#30d158}
+.cta{position:absolute;top:220px;left:60px;right:60px;text-align:center;font:800 116px/1 Inter;animation:up .4s both .1s}
+.cta em{font-style:normal;color:#e8c26b}
+.info{position:absolute;top:900px;left:60px;right:60px;border:4px solid #e8c26b;border-radius:30px;padding:44px;text-align:center;font:700 50px/1.55 'JetBrains Mono';animation:up .4s both 1.2s}
+.legal{color:#e8ecf1;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.1" data-vo="Ton mandat de protection est signé. Il est actif ?">
+<div class="lamp"><b></b>VERROUILLÉ</div><div class="door"><div class="dial"><i></i></div></div>
+<div class="label" style="animation-delay:1s">MANDAT DE PROTECTION<br><span class="g">SIGNÉ ✓</span> · ACTIF ? <em>✕</em></div>
+</section>
+<section class="scene" id="s1"  data-vo="Pas encore. Il doit être homologué quand tu deviens inapte.">
+<div class="chip" style="animation-delay:.1s">PAS ENCORE ACTIF</div><div class="lock" style="animation-delay:.6s">🔒</div>
+<div class="label" style="top:1000px;animation-delay:1.6s">Il doit être<br><em>homologué</em><br>quand tu deviens inapte.</div>
+</section>
+<section class="scene" id="s2"  data-vo="Le notaire peut s'en occuper pour ta famille.">
+<div class="glow">Le notaire peut s'en occuper pour ta famille ✓</div><div class="door open" style="animation-delay:.2s"><div class="dial" style="animation:none"><i></i></div></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="cta">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Magazine — patrimoine familial</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : couverture de magazine — papier glacé, titre géant à empattements, rouge et noir, flash photo, Fraunces + Inter */
+
+#stage{background:#f5efe6;font-family:Inter,sans-serif;color:#141414}
+.flash{position:absolute;inset:0;background:#fff;z-index:30;animation:fl .35s ease-out both}
+@keyframes fl{from{opacity:1}to{opacity:0}}
+.mast{position:absolute;top:120px;left:20px;right:20px;font:900 168px/.85 Fraunces;color:#d0021b;letter-spacing:-.04em;text-align:center;animation:sl .4s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes sl{from{transform:scale(1.5);opacity:0}to{transform:none;opacity:1}}
+.iss{position:absolute;top:310px;left:40px;right:40px;display:flex;justify-content:space-between;font:700 28px Inter;letter-spacing:.2em;border-top:4px solid #141414;padding-top:10px}
+.hero{position:absolute;top:400px;left:0;right:0;height:820px;background:radial-gradient(circle at 50% 40%,#ffd9a8,#e8a35e 60%,#a85d22);display:flex;align-items:center;justify-content:flex-end;padding-right:70px;font-size:330px}
+.cl{position:absolute;left:50px;max-width:520px;font:900 64px/1 Fraunces;animation:up .35s both}
+.cl small{display:block;font:700 30px Inter;letter-spacing:.15em;color:#d0021b;margin-bottom:8px}
+@keyframes up{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
+.big5{position:absolute;top:1000px;right:40px;font:900 180px/1 Fraunces;color:#fff;-webkit-text-stroke:6px #141414;transform:rotate(-6deg);animation:pop .4s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes pop{from{transform:scale(.2) rotate(-20deg);opacity:0}to{transform:rotate(-6deg);opacity:1}}
+.list{position:absolute;top:400px;left:50px;right:50px}
+.it{display:flex;align-items:center;gap:30px;font:900 70px/1 Fraunces;padding:30px 0;border-bottom:4px solid #141414;animation:up .35s both}
+.it span{font-size:100px}
+.half{position:absolute;top:420px;left:0;right:0;text-align:center;font:900 330px/.9 Fraunces;color:#d0021b;animation:pop .4s both}
+.half small{display:block;font:900 90px Fraunces;color:#141414}
+.bc{position:absolute;bottom:250px;right:50px;width:220px;height:120px;background:#fff;padding:12px}
+.bc i{display:block;height:100%;background:repeating-linear-gradient(90deg,#141414 0 4px,transparent 4px 7px,#141414 7px 9px,transparent 9px 14px)}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px Inter;letter-spacing:.2em;color:#555;text-transform:uppercase}
+#cap{top:1440px}
+#cap .w{font:900 84px/1.05 Fraunces;color:#141414}
+#cap .w.on{color:#d0021b;font-style:italic}
+.info{position:absolute;top:900px;left:50px;right:50px;border-top:8px solid #d0021b;padding:40px 0;font:700 50px/1.55 Inter;animation:up .4s both 1.2s}
+.legal{color:#141414;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.05" data-vo="Mariés : ce qui est à ton nom n'est pas tout à toi.">
+<div class="flash"></div><div class="mast">PATRIMOINE</div><div class="iss"><span>ÉDITION FAMILLE</span><span>QUÉBEC</span></div>
+<div class="hero">💍</div>
+<div class="cl" style="top:440px;animation-delay:.9s"><small>EXCLUSIF</small>Mariés : ce qui est à ton nom n'est pas tout à toi</div>
+<div class="big5" style="animation-delay:2.4s">50/50</div><div class="bc"><i></i></div>
+</section>
+<section class="scene" id="s1"  data-vo="Maison familiale, meubles, autos, épargne-retraite accumulée pendant le mariage : c'est le patrimoine familial.">
+<div class="mast" style="font-size:150px;animation:none">LE DOSSIER</div><div class="iss"><span>PATRIMOINE FAMILIAL</span><span>P. 1</span></div><div class="list">
+<div class="it" style="animation-delay:.2s"><span>🏠</span>Maison familiale</div><div class="it" style="animation-delay:1.2s"><span>🛋️</span>Meubles</div>
+<div class="it" style="animation-delay:1.8s"><span>🚗</span>Autos</div><div class="it" style="animation-delay:2.6s;font-size:58px"><span>📈</span>Épargne-retraite accumulée pendant le mariage</div></div>
+</section>
+<section class="scene" id="s2"  data-vo="Il se partage moitié-moitié.">
+<div class="half" style="animation-delay:.3s">50/50<small>moitié-moitié</small></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="mast" style="font-size:150px">PROTÈGE</div><div class="iss"><span>ÉCRIS « PROTÈGE » EN COMMENTAIRE</span><span></span></div><div class="hero" style="height:420px;font-size:220px">🛡️</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

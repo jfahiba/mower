@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Tableau de bord — testament à revoir</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : tableau de bord de voiture la nuit — cadrans, voyants orange et rouges, aiguilles, Bebas Neue + JetBrains Mono */
+
+#stage{background:radial-gradient(1000px 700px at 50% 45%,#1a1d24,#050608 75%);font-family:'JetBrains Mono',monospace;color:#fff}
+.g{position:absolute;top:300px;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,#0c0e12 0 58%,#1f232b 59%);box-shadow:0 0 0 8px #2b3038,0 0 60px rgba(255,140,0,.15)}
+.g::before{content:"";position:absolute;inset:30px;border-radius:50%;background:repeating-conic-gradient(from 225deg,#ff8c1a 0 1.5deg,transparent 1.5deg 13.5deg);-webkit-mask:radial-gradient(circle,transparent 80%,#000 81% 90%,transparent 91%);clip-path:polygon(0 0,100% 0,100% 80%,50% 50%,0 80%)}
+.nd{position:absolute;left:50%;top:50%;width:8px;height:190px;margin-left:-4px;margin-top:-190px;background:#ff3b30;transform-origin:50% 100%;border-radius:4px;box-shadow:0 0 12px #ff3b30;animation:nd 1.2s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes nd{from{transform:rotate(-135deg)}to{transform:rotate(var(--a))}}
+.g b{position:absolute;bottom:110px;left:0;right:0;text-align:center;font:400 70px 'Bebas Neue';color:#ff8c1a}
+.lights{position:absolute;top:860px;left:60px;right:60px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.li{height:200px;border-radius:30px;background:#14171c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:700 28px 'JetBrains Mono';color:#555;animation:on .3s steps(2) both}
+.li span{font-size:90px;filter:grayscale(1) brightness(.4);animation:onf .3s steps(2) both;animation-delay:inherit}
+@keyframes on{to{background:#2a1a08;color:#ffb35c;box-shadow:0 0 40px rgba(255,140,0,.45)}}
+@keyframes onf{to{filter:none}}
+.red{position:absolute;top:1140px;left:60px;right:60px;height:180px;border-radius:30px;background:#2a0a0a;border:4px solid #ff3b30;display:flex;align-items:center;justify-content:center;gap:30px;font:400 92px 'Bebas Neue';color:#ff3b30;text-shadow:0 0 20px #ff3b30;animation:bl .5s steps(2) infinite}
+@keyframes bl{50%{opacity:.3}}
+.ok{position:absolute;top:1140px;left:60px;right:60px;height:180px;border-radius:30px;background:#0a2a14;border:4px solid #30d158;display:flex;align-items:center;justify-content:center;font:400 92px 'Bebas Neue';color:#30d158;text-shadow:0 0 20px #30d158;animation:pp .4s both}
+@keyframes pp{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+.title{position:absolute;top:130px;left:0;right:0;text-align:center;font:400 96px 'Bebas Neue';letter-spacing:.04em}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px 'JetBrains Mono';color:#8a8f98}
+#cap{top:1440px}
+#cap .w{font:400 96px/1 'Bebas Neue';color:#fff;letter-spacing:.02em}
+#cap .w.on{color:#ff8c1a}
+.info{position:absolute;top:900px;left:60px;right:60px;border:4px solid #ff8c1a;border-radius:30px;padding:44px;text-align:center;font:700 48px/1.55 'JetBrains Mono';animation:pp .4s both 1.2s}
+.legal{color:#ddd;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.6" data-vo="Ton testament affiche un voyant rouge.">
+<div class="title">TESTAMENT · TABLEAU DE BORD</div>
+<div class="g" style="left:50px"><div class="nd" style="--a:95deg"></div><b>ANNÉES</b></div><div class="g" style="right:50px"><div class="nd" style="--a:120deg;animation-delay:.2s"></div><b>CHANGEMENTS</b></div>
+<div class="red" style="animation-delay:.6s">⚠ VÉRIFIER TESTAMENT</div>
+</section>
+<section class="scene" id="s1"  data-vo="Nouveau bébé, nouvelle maison, séparation, déménagement : chaque changement de vie compte.">
+<div class="title">CE QUI ALLUME LE VOYANT</div>
+<div class="g" style="left:50px"><div class="nd" style="--a:95deg;animation:none;transform:rotate(95deg)"></div><b>ANNÉES</b></div><div class="g" style="right:50px"><div class="nd" style="--a:120deg;animation:none;transform:rotate(120deg)"></div><b>CHANGEMENTS</b></div>
+<div class="lights"><div class="li" style="animation-delay:.3s"><span>👶🏾</span>BÉBÉ</div><div class="li" style="animation-delay:1.2s"><span>🏠</span>MAISON</div><div class="li" style="animation-delay:2s"><span>💔</span>SÉPARATION</div><div class="li" style="animation-delay:2.9s"><span>📦</span>DÉMÉNAGEMENT</div></div>
+</section>
+<section class="scene" id="s2"  data-vo="C'est le moment de le revoir.">
+<div class="title">C'EST LE MOMENT</div><div class="g" style="left:50px"><div class="nd" style="--a:0deg"></div><b>ANNÉES</b></div><div class="g" style="right:50px"><div class="nd" style="--a:0deg"></div><b>CHANGEMENTS</b></div>
+<div class="ok" style="animation-delay:.6s">✓ RÉVISION À FAIRE</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="title" style="top:240px;font-size:130px;line-height:1">ÉCRIS<br><span style="color:#ff8c1a">« PROTÈGE »</span><br>EN COMMENTAIRE</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

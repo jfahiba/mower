@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Tableau noir — testament olographe</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : salle de classe — tableau noir vert, craie blanche et jaune, éponge, Caveat + Inter */
+
+#stage{background:#5b3a1e;font-family:Caveat,cursive;color:#f4f4ef}
+.board{position:absolute;top:110px;left:40px;right:40px;bottom:330px;background:radial-gradient(1000px 800px at 40% 30%,#2f5e45,#1d3d2c);border:30px solid #7a4e28;border-radius:16px;box-shadow:inset 0 0 120px rgba(0,0,0,.5),0 20px 40px #000}
+.board::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(20deg,rgba(255,255,255,.025) 0 3px,transparent 3px 9px)}
+.ch{position:absolute;left:70px;right:70px;font:700 92px/1.08 Caveat;text-shadow:0 0 2px rgba(255,255,255,.6);animation:wr .7s steps(14) both}
+.ch.y{color:#ffe36e}
+@keyframes wr{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.box{position:absolute;font:700 120px Caveat;animation:wr .4s steps(6) both}
+.ul{position:absolute;height:8px;background:#ffe36e;border-radius:4px;transform-origin:left;animation:ln .4s ease-out both}
+@keyframes ln{from{transform:scaleX(0)}to{transform:none}}
+.chalk{position:absolute;width:150px;height:34px;background:#f4f4ef;border-radius:8px;transform:rotate(-30deg);animation:mv 1.2s ease-in-out both;box-shadow:0 4px 8px #0006}
+@keyframes mv{0%{transform:translate(0,0) rotate(-30deg)}50%{transform:translate(500px,30px) rotate(-26deg)}100%{transform:translate(780px,10px) rotate(-30deg);opacity:0}}
+.fire{position:absolute;top:900px;left:0;right:0;text-align:center;font-size:200px;animation:wr .3s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 44px Caveat;color:#f4e2c6}
+#cap{top:1610px}
+#cap .w{font:700 84px/1 Caveat;color:#fff}
+#cap .w.on{color:#ffe36e}
+.legal{color:#f4e2c6;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.2" data-vo="Un testament écrit à la main, c'est valide ?">
+<div class="board"></div><div class="ch" style="top:230px;animation-delay:.05s">Testament écrit</div><div class="ch" style="top:330px;animation-delay:.7s">à la main…</div>
+<div class="ch y" style="top:470px;font-size:150px;animation-delay:1.4s">valide ?</div><div class="chalk" style="top:300px;left:90px;animation-delay:.05s"></div>
+<div class="box" style="top:760px;left:190px;animation-delay:2.2s">☐ oui</div><div class="box" style="top:760px;left:620px;animation-delay:2.5s">☐ non</div>
+</section>
+<section class="scene" id="s1"  data-vo="Oui, s'il est entièrement écrit et signé par toi. Mais il devra être vérifié après ton décès.">
+<div class="board"></div><div class="ch y" style="top:220px;font-size:130px;animation-delay:.05s">OUI ✓</div>
+<div class="ch" style="top:400px;animation-delay:.7s">• entièrement écrit</div><div class="ch" style="top:510px;animation-delay:1.4s">&nbsp;&nbsp;et signé par toi</div><div class="ul" style="top:620px;left:110px;width:700px;animation-delay:2s"></div>
+<div class="ch" style="top:700px;animation-delay:3.1s">• vérifié après</div><div class="ch" style="top:810px;animation-delay:3.7s">&nbsp;&nbsp;ton décès ⚠</div>
+</section>
+<section class="scene" id="s2"  data-vo="Et il peut se perdre. Le notarié, non.">
+<div class="board"></div><div class="ch" style="top:240px;animation-delay:.05s">Il peut se perdre…</div><div class="fire" style="top:420px;animation-delay:.6s">🗑️🔥</div>
+<div class="ch y" style="top:780px;font-size:110px;animation-delay:1.7s">Le notarié : non.</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="board"></div><div class="ch" style="top:200px;animation-delay:.05s">Devoir du jour :</div><div class="ch y" style="top:320px;font-size:120px;animation-delay:.6s">écris « PROTÈGE »</div><div class="ch" style="top:460px;animation-delay:1.1s">en commentaire</div>
+<div class="ch" style="top:680px;font-size:70px;animation-delay:1.8s">Me Carenne Ahiba · Lexia Notaires</div><div class="ch" style="top:780px;font-size:70px;animation-delay:2.3s">514-303-3272 · info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

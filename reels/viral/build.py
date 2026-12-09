@@ -5,9 +5,7 @@ Par vidéo : vNN/full.mp3 (voix, scènes séparées par « … »), vNN/cuts.jso
 Commun : ../vo/cta.mp3, ../assets/impact.wav"""
 import json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.abspath(__file__)); REELS = os.path.dirname(ROOT); FPS = 30
-SLUGS = {1: 'flash-union-parentale', 2: 'recu-conjoint-de-fait', 3: 'groupe-famille-testament', 4: 'moniteur-mandat',
-         5: 'game-over-testament', 6: 'polaroid-famille-recomposee', 7: 'un-tiers-deux-tiers-zero', 8: 'recherche-proteger-famille',
-         9: 'carte-embarquement', 10: 'vrai-ou-faux'}
+SLUGS = {int(k): v for k, v in json.load(open(os.path.join(ROOT, 'slugs.json'))).items()}
 def sh(c): subprocess.run(c, shell=True, check=True)
 def dur(p): return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True, check=True).stdout)
 def build(n):

@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Sceau de cire — volontés funéraires</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : enveloppe ivoire et sceau de cire bordeaux, papier vergé, plume, Instrument Serif + Caveat */
+
+#stage{background:radial-gradient(900px 1200px at 50% 40%,#2c1d1a,#0e0807 80%);font-family:'Instrument Serif',serif;color:#f3e7d3}
+.env{position:absolute;top:470px;left:90px;right:90px;height:600px;background:linear-gradient(#efe4cf,#e2d3b6);border-radius:10px;box-shadow:0 40px 80px rgba(0,0,0,.6);overflow:visible}
+.env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent 49.6%,rgba(0,0,0,.08) 50%,transparent 50.4%),linear-gradient(to top left,transparent 49.6%,rgba(0,0,0,.08) 50%,transparent 50.4%)}
+.flap{position:absolute;top:0;left:0;right:0;height:340px;background:#e6d8bc;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;filter:drop-shadow(0 6px 4px rgba(0,0,0,.2))}
+.seal{position:absolute;top:270px;left:50%;margin-left:-110px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#c23a3a,#7a0f17 70%);box-shadow:0 8px 16px rgba(0,0,0,.5),inset 0 0 0 14px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;font:italic 400 110px 'Instrument Serif';color:#f0b9b0;animation:seal .45s cubic-bezier(.2,1.6,.4,1) both;z-index:3}
+@keyframes seal{from{transform:scale(3) rotate(-30deg);opacity:0}to{transform:none;opacity:1}}
+.addr{position:absolute;bottom:60px;left:0;right:0;text-align:center;font:400 64px Caveat;color:#4a2b22}
+.ttl{position:absolute;top:150px;left:50px;right:50px;text-align:center;font:400 96px/1.02 'Instrument Serif';animation:fd .7s both}
+.ttl em{color:#e0a07a}
+@keyframes fd{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.late{position:absolute;top:1120px;left:0;right:0;text-align:center;font:400 72px Caveat;color:#e0a07a;transform:rotate(-3deg);animation:fd .5s both}
+.letter{position:absolute;top:240px;left:90px;right:90px;height:1060px;background:linear-gradient(#f6eddc,#ebdfc6);border-radius:8px;box-shadow:0 40px 80px rgba(0,0,0,.6);padding:80px 70px;color:#3a2420;animation:rise .7s both}
+@keyframes rise{from{transform:translateY(300px);opacity:0}to{transform:none;opacity:1}}
+.letter h3{font:italic 400 84px/1 'Instrument Serif';margin-bottom:40px}
+.ln{font:400 66px/1.5 Caveat;opacity:0;animation:wr .5s both}
+@keyframes wr{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+.big{position:absolute;top:600px;left:60px;right:60px;text-align:center;font:italic 400 140px/1 'Instrument Serif';animation:fd .7s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:400 34px 'Instrument Serif';color:#b89a86}
+#cap{top:1440px}
+#cap .w{font:italic 400 92px/1 'Instrument Serif';color:#f3e7d3}
+#cap .w.on{color:#e0a07a}
+.info{position:absolute;top:920px;left:60px;right:60px;border:2px solid #e0a07a;padding:44px;text-align:center;font:400 58px/1.45 'Instrument Serif';animation:fd .5s both 1.2s}
+.legal{color:#f3e7d3;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.1" data-vo="Tes dernières volontés arrivent après tes funérailles.">
+<div class="ttl">Tes dernières volontés…</div><div class="env"><div class="flap"></div><div class="seal">L</div><div class="addr">À ouvrir après les funérailles</div></div><div class="late" style="animation-delay:1.6s">…trop tard ?</div>
+</section>
+<section class="scene" id="s1"  data-vo="Ton testament est souvent lu après la cérémonie. Écris tes volontés funéraires, et dis-les à tes proches.">
+<div class="letter"><h3>Mes volontés funéraires</h3><div class="ln" style="animation-delay:1.8s">— Crémation ou inhumation</div><div class="ln" style="animation-delay:2.6s">— Cérémonie religieuse ?</div><div class="ln" style="animation-delay:3.4s">— Rapatriement au pays ?</div><div class="ln" style="animation-delay:4.2s">— La musique, les fleurs</div><div class="ln" style="animation-delay:5s;color:#9e2a2b">→ Dis-le à tes proches</div></div>
+</section>
+<section class="scene" id="s2"  data-vo="Personne n'aura à deviner.">
+<div class="big" style="animation-delay:.2s">Personne<br>n'aura à<br><span style="color:#e0a07a">deviner.</span></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:240px;font-size:110px">Écris <em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

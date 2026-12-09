@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Poker — société d'acquêts</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : table de poker — feutre vert, cartes qui se distribuent, jetons, pot partagé, Bebas Neue + Fraunces */
+
+#stage{background:radial-gradient(800px 1100px at 50% 45%,#127a45,#063a20 70%,#021a0e);font-family:'Fraunces',serif;color:#fff}
+.rail{position:absolute;inset:40px;border:30px solid #4a2611;border-radius:200px;box-shadow:inset 0 0 0 6px #c9a24a,0 0 0 6px #2a1408}
+.cd{position:absolute;width:280px;height:400px;background:#fff;border-radius:22px;box-shadow:0 20px 30px rgba(0,0,0,.4);animation:deal .45s cubic-bezier(.2,1.2,.4,1) both}
+.cd span{position:absolute;top:18px;left:24px;font:400 64px/0.9 'Bebas Neue';text-align:center}
+.cd b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:170px}
+@keyframes deal{from{transform:translate(400px,-900px) rotate(200deg)}to{transform:rotate(var(--r))}}
+.ttl{position:absolute;top:150px;left:60px;right:60px;text-align:center;font:400 104px/1 'Bebas Neue';letter-spacing:.02em;animation:pp .4s both}
+.ttl em{font-style:normal;color:#ffd166}
+@keyframes pp{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.chip{position:absolute;width:150px;height:150px;border-radius:50%;background:repeating-conic-gradient(#c8102e 0 20deg,#fff 20deg 40deg);box-shadow:0 10px 0 #7a0a1c,0 16px 20px rgba(0,0,0,.4);animation:drop .4s cubic-bezier(.3,1.6,.5,1) both}
+.chip::after{content:"";position:absolute;inset:26px;border-radius:50%;background:#c8102e;border:4px dashed #fff}
+@keyframes drop{from{transform:translateY(-500px)}to{transform:none}}
+.pot{position:absolute;top:640px;left:0;right:0;text-align:center;font:400 120px 'Bebas Neue';color:#ffd166}
+.half{position:absolute;top:1000px;width:420px;text-align:center;font:400 90px/1 'Bebas Neue';animation:pp .4s both}
+.split{position:absolute;top:560px;left:50%;width:8px;margin-left:-4px;height:620px;background:#ffd166;transform-origin:top;animation:sy .5s both}
+@keyframes sy{from{transform:scaleY(0)}to{transform:none}}
+#sig{bottom:90px;left:0;right:0;text-align:center;font:400 34px 'Bebas Neue';letter-spacing:.2em;color:#c9a24a}
+#cap{top:1440px}
+#cap .w{font:400 96px/1 'Bebas Neue';color:#fff}
+#cap .w.on{color:#ffd166}
+.info{position:absolute;top:900px;left:100px;right:100px;background:#fff;color:#063a20;border-radius:30px;padding:44px;text-align:center;font:700 46px/1.55 Fraunces;animation:pp .4s both 1.2s}
+.legal{color:#fff;bottom:150px}
+
+</style></head><body><div id="stage">
+<div class="rail"></div>
+<section class="scene" id="s0" data-impact="0.15" data-vo="Mariés au Québec sans contrat ? Voici vos cartes.">
+<div class="ttl">MARIÉS SANS CONTRAT ?<br><em>VOICI VOS CARTES</em></div><div class="cd" style="left:170px;top:620px;--r:-12deg;animation-delay:0.1s;color:#c8102e"><span>A<br>♥</span><b>♥</b></div><div class="cd" style="left:630px;top:620px;--r:12deg;animation-delay:0.35s;color:#111"><span>A<br>♠</span><b>♠</b></div><div class="cd" style="left:400px;top:700px;--r:0deg;animation-delay:0.6s;color:#c8102e"><span>K<br>♦</span><b>♦</b></div>
+</section>
+<section class="scene" id="s1"  data-vo="Vous êtes en société d'acquêts : ce que vous gagnez pendant le mariage se partage à la fin.">
+<div class="ttl">SOCIÉTÉ<br><em>D'ACQUÊTS</em></div><div class="pot" style="animation:pp .4s both 1s">LE POT DU MARIAGE</div><div class="chip" style="left:300px;top:820px;animation-delay:1.6s"></div><div class="chip" style="left:470px;top:800px;animation-delay:1.9s"></div><div class="chip" style="left:640px;top:830px;animation-delay:2.2s"></div><div class="chip" style="left:380px;top:880px;animation-delay:2.5s"></div><div class="chip" style="left:560px;top:890px;animation-delay:2.8s"></div><div class="split" style="animation-delay:4.2s"></div><div class="half" style="left:60px;animation-delay:4.6s">50 %<br>POUR TOI</div><div class="half" style="right:60px;animation-delay:4.8s">50 %<br>POUR L'AUTRE</div>
+</section>
+<section class="scene" id="s2"  data-vo="Un contrat de mariage peut changer la donne.">
+<div class="ttl" style="top:300px">UN CONTRAT<br>DE MARIAGE<br><em>CHANGE LA DONNE</em></div><div class="cd" style="left:400px;top:800px;--r:0deg;animation-delay:0.3s;color:#111"><span><br>📜</span><b>📜</b></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:220px;font-size:130px">ÉCRIS<br><em>« PROTÈGE »</em><br>EN COMMENTAIRE</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

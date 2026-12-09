@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Carte à gratter — dettes de succession</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : billet à gratter — vert émeraude, or, cases argentées qui se grattent, Bebas Neue + Inter */
+
+#stage{background:radial-gradient(900px 900px at 50% 35%,#0f7a4f,#06331f 75%);font-family:Inter,sans-serif;color:#fff}
+.tk{position:absolute;top:220px;left:70px;right:70px;height:960px;background:linear-gradient(160deg,#ffd75e,#f2a900);border-radius:40px;box-shadow:0 40px 80px rgba(0,0,0,.5);padding:40px;color:#3b2500}
+.tk h1{font:400 120px/1 'Bebas Neue';text-align:center;letter-spacing:.04em;color:#7a1010}
+.tk h1 small{display:block;font:800 34px Inter;letter-spacing:.3em;color:#3b2500}
+.cells{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.cell{position:relative;height:340px;border-radius:28px;background:#fffaf0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 64px/1 'Bebas Neue';text-align:center;overflow:hidden}
+.cell span{font-size:130px;margin-bottom:10px}
+.foil{position:absolute;inset:0;background:repeating-linear-gradient(135deg,#c9ccd1 0 18px,#e7e9ec 18px 36px);animation:scr .5s steps(6) both}
+.foil::after{content:"GRATTE";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 70px 'Bebas Neue';color:#8a8f97;letter-spacing:.1em}
+@keyframes scr{from{clip-path:circle(150% at 50% 50%)}to{clip-path:circle(0% at 100% 100%)}}
+.coin{position:absolute;font-size:150px;animation:coin .5s ease-in-out both}
+@keyframes coin{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(120px,40px) rotate(20deg)}50%{transform:translate(0,90px) rotate(-10deg)}75%{transform:translate(140px,140px) rotate(25deg)}100%{transform:translate(60px,200px);opacity:0}}
+.q{position:absolute;top:1360px;left:60px;right:60px;text-align:center;font:400 96px/1 'Bebas Neue';display:none}
+.big{position:absolute;top:240px;left:60px;right:60px;text-align:center;font:400 150px/.95 'Bebas Neue';color:#ffd75e;animation:up .4s both}
+.big small{display:block;font:800 52px/1.3 Inter;color:#fff;margin-top:30px}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.shield{position:absolute;top:820px;left:0;right:0;text-align:center;font-size:300px;animation:up .4s both}
+.warn{position:absolute;top:900px;left:70px;right:70px;background:#fff;color:#06331f;border-radius:36px;padding:40px;text-align:center;font:800 56px/1.2 Inter;animation:up .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 30px Inter;color:#bfe9d3}
+#cap{top:1440px}
+#cap .w{font:400 100px/1 'Bebas Neue';color:#fff;letter-spacing:.02em;text-shadow:0 6px 0 #032014}
+#cap .w.on{color:#ffd75e}
+.info{position:absolute;top:900px;left:70px;right:70px;background:#fffaf0;color:#3b2500;border-radius:36px;padding:44px;text-align:center;font:700 50px/1.55 Inter;animation:up .4s both 1.2s}
+.legal{color:#fff;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.2" data-vo="Tu hérites des dettes de tes parents ?">
+<div class="tk"><h1>GRATTE &amp; HÉRITE<small>SUCCESSION DE TES PARENTS</small></h1><div class="cells">
+<div class="cell"><span>🏠</span>LA MAISON<div class="foil" style="animation-delay:.15s"></div></div>
+<div class="cell"><span>🚗</span>L'AUTO<div class="foil" style="animation-delay:.6s"></div></div>
+<div class="cell" style="background:#ffe1e1;color:#a10f0f"><span>💳</span>LES DETTES ?<div class="foil" style="animation-delay:1.3s"></div></div>
+<div class="cell" style="background:#ffe1e1;color:#a10f0f"><span>🧾</span>LES IMPÔTS ?<div class="foil" style="animation-delay:1.8s"></div></div>
+</div></div><div class="coin" style="top:420px;left:180px;animation-delay:.1s">🪙</div><div class="coin" style="top:760px;left:180px;animation-delay:1.25s">🪙</div>
+</section>
+<section class="scene" id="s1"  data-vo="Au Québec, en général, tu ne paies pas plus que ce que tu reçois de la succession.">
+<div class="big" style="animation-delay:.2s">En général,<br>tu ne paies pas plus<small>que ce que tu reçois de la succession.</small></div><div class="shield" style="animation-delay:2s">🛡️</div>
+</section>
+<section class="scene" id="s2"  data-vo="À condition de suivre les règles. Demande avant d'accepter.">
+<div class="big" style="animation-delay:.1s;font-size:130px">À condition<br>de suivre les règles</div><div class="warn" style="animation-delay:1.3s">⚠️ Demande avant d'accepter</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="big">Écris<br>« PROTÈGE »<br><small>en commentaire</small></div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

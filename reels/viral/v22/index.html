@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Post-it — directives médicales anticipées</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : porte de frigo — blanc émaillé, aimants colorés, post-it jaune au marqueur, formulaire officiel, Permanent Marker + Inter */
+
+#stage{background:linear-gradient(90deg,#e9edf0,#ffffff 40%,#dfe4e8);font-family:Inter,sans-serif;color:#1d2228}
+.handle{position:absolute;top:200px;right:50px;width:40px;height:900px;border-radius:20px;background:linear-gradient(90deg,#b8c0c8,#eef1f4,#9aa3ad);box-shadow:0 10px 20px rgba(0,0,0,.2)}
+.mag{position:absolute;width:110px;height:110px;border-radius:50%;box-shadow:0 8px 14px rgba(0,0,0,.3)}
+.pi{position:absolute;top:330px;left:100px;width:760px;height:700px;background:#ffe94d;box-shadow:0 30px 40px rgba(0,0,0,.25);padding:70px 60px;font:400 96px/1.1 'Permanent Marker';color:#1d2228;transform:rotate(-3deg);animation:slap .35s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes slap{from{transform:scale(1.8) rotate(-12deg);opacity:0}to{transform:rotate(-3deg);opacity:1}}
+.pi small{display:block;font:400 54px 'Permanent Marker';color:#c4161c;margin-top:40px}
+.q{position:absolute;top:1100px;left:0;right:0;text-align:center;font:400 120px 'Permanent Marker';color:#c4161c;transform:rotate(-2deg);animation:slap .35s both}
+.form{position:absolute;top:220px;left:70px;right:70px;background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.15);padding:50px;border-top:20px solid #1f5fa8;animation:up .4s both}
+.form h2{font:800 56px/1.1 Inter;color:#1f5fa8;margin-bottom:30px}
+.row{display:flex;justify-content:space-between;align-items:center;font:600 50px Inter;padding:24px 0;border-bottom:2px solid #e6e9ec;animation:up .3s both}
+.row b{font:400 70px 'Permanent Marker'}.y{color:#1aa260}.n{color:#c4161c}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.reg{position:absolute;top:500px;left:120px;right:120px;text-align:center;border:12px solid #1f5fa8;border-radius:30px;padding:50px 20px;font:800 80px/1.1 Inter;color:#1f5fa8;transform:rotate(-5deg);animation:slap .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 30px Inter;color:#6b7580}
+#cap{top:1440px}
+#cap .w{font:400 82px/1.12 'Permanent Marker';color:#1d2228}
+#cap .w.on{color:#c4161c}
+.info{position:absolute;top:900px;left:70px;right:70px;background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.15);padding:44px;text-align:center;font:700 50px/1.55 Inter;animation:up .4s both 1.2s}
+.legal{color:#1d2228;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.1" data-vo="Pas d'acharnement pour moi. Qui le sait ?">
+<div class="handle"></div><div class="mag" style="top:180px;left:160px;background:#ff5a5f"></div><div class="mag" style="top:1250px;left:700px;background:#3d8bff"></div>
+<div class="pi">Pas d'acharnement pour moi.<small>— moi</small></div><div class="q" style="animation-delay:1.8s">Qui le sait ?</div>
+</section>
+<section class="scene" id="s1"  data-vo="Tes directives médicales anticipées disent quels soins tu acceptes ou refuses si tu ne peux plus parler.">
+<div class="form"><h2>Directives médicales anticipées</h2>
+<div class="row" style="animation-delay:.6s">Réanimation<b class="n">✕</b></div><div class="row" style="animation-delay:1.3s">Respirateur<b class="n">✕</b></div><div class="row" style="animation-delay:2s">Alimentation forcée<b class="n">✕</b></div><div class="row" style="animation-delay:2.7s">Soins de confort<b class="y">✓</b></div>
+<div style="font:600 40px/1.3 Inter;color:#6b7580;margin-top:30px">Si tu ne peux plus parler</div></div>
+</section>
+<section class="scene" id="s2"  data-vo="Elles sont inscrites au registre de la RAMQ.">
+<div class="reg" style="animation-delay:.3s">INSCRITES AU<br>REGISTRE<br>RAMQ ✓</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="pi" style="top:240px;height:560px;font-size:84px">Écris « PROTÈGE » en commentaire ♥</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

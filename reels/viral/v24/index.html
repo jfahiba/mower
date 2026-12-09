@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Karaoké — union parentale</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : karaoké — violet profond, paroles qui se remplissent en jaune, boule rebondissante, micro, Archivo Black + Inter */
+
+#stage{background:linear-gradient(#1a0533,#3a0b6b 60%,#12002a);font-family:Inter,sans-serif;color:#fff}
+.disco{position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,0,200,.25),transparent 30%),radial-gradient(circle at 80% 30%,rgba(0,220,255,.22),transparent 30%);animation:dc 2s ease-in-out infinite alternate}
+@keyframes dc{to{filter:hue-rotate(80deg)}}
+.mic{position:absolute;top:150px;left:0;right:0;text-align:center;font-size:220px;animation:mc .6s ease-in-out infinite alternate}
+@keyframes mc{to{transform:rotate(-12deg) scale(1.06)}}
+.tag{position:absolute;top:430px;left:0;right:0;text-align:center;font:800 36px Inter;letter-spacing:.4em;color:#ff7ad9}
+.ly{position:absolute;left:50px;right:50px;text-align:center;font:400 84px/1.1 'Archivo Black'}
+.ly span{display:block}
+.fg{position:absolute;inset:0;color:#ffe14d;text-shadow:0 0 20px rgba(255,225,77,.6);animation:fill linear both;clip-path:inset(0 100% 0 0)}
+@keyframes fill{to{clip-path:inset(0 0 0 0)}}
+.bg{color:rgba(255,255,255,.85)}
+.ball{position:absolute;width:50px;height:50px;border-radius:50%;background:#ffe14d;box-shadow:0 0 20px #ffe14d;animation:bounce .35s ease-in-out infinite alternate}
+@keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-60px)}}
+.stage2{position:absolute;top:1180px;left:0;right:0;text-align:center;font-size:150px}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 30px Inter;color:#d7b8ff}
+#cap{top:1700px;display:none}
+.info{position:absolute;top:1000px;left:60px;right:60px;border:5px solid #ff7ad9;border-radius:36px;padding:44px;text-align:center;font:700 50px/1.55 Inter;animation:pp .4s both 1.2s}
+@keyframes pp{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+.legal{color:#e9d6ff;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.1" data-vo="Union parentale : tu connais les paroles ?">
+<div class="mic">🎤</div><div class="tag">♪ KARAOKÉ ♪</div><div class="ly" style="top:620px"><span class="bg">Union parentale :</span><span class="fg" style="animation-delay:0.25s;animation-duration:1.2s">Union parentale :</span></div><div class="ly" style="top:760px"><span class="bg">tu connais</span><span class="fg" style="animation-delay:1.5s;animation-duration:0.7s">tu connais</span></div><div class="ly" style="top:870px"><span class="bg">les paroles ?</span><span class="fg" style="animation-delay:2.2s;animation-duration:0.9s">les paroles ?</span></div><div class="ball" style="top:560px;left:515px"></div>
+</section>
+<section class="scene" id="s1"  data-vo="Vous pouvez vous retirer du patrimoine d'union parentale, mais seulement par acte notarié.">
+<div class="mic" style="font-size:150px">🎤</div><div class="ly" style="top:450px"><span class="bg">Vous pouvez</span><span class="fg" style="animation-delay:0.25s;animation-duration:0.8s">Vous pouvez</span></div><div class="ly" style="top:560px"><span class="bg">vous retirer</span><span class="fg" style="animation-delay:1.05s;animation-duration:0.8s">vous retirer</span></div><div class="ly" style="top:670px"><span class="bg">du patrimoine</span><span class="fg" style="animation-delay:1.9s;animation-duration:0.9s">du patrimoine</span></div><div class="ly" style="top:780px"><span class="bg">d'union parentale,</span><span class="fg" style="animation-delay:2.8s;animation-duration:1.1s">d'union parentale,</span></div><div class="ly" style="top:940px"><span class="bg">mais seulement</span><span class="fg" style="animation-delay:4.1s;animation-duration:0.8s">mais seulement</span></div><div class="ly" style="top:1050px"><span class="bg">par acte notarié.</span><span class="fg" style="animation-delay:4.9s;animation-duration:1.2s">par acte notarié.</span></div>
+</section>
+<section class="scene" id="s2"  data-vo="Parlez-en à deux, puis chez le notaire.">
+<div class="mic" style="font-size:150px">🎤🎤</div><div class="ly" style="top:560px"><span class="bg">Parlez-en à deux,</span><span class="fg" style="animation-delay:0.25s;animation-duration:1s">Parlez-en à deux,</span></div><div class="ly" style="top:700px"><span class="bg">puis chez</span><span class="fg" style="animation-delay:1.4s;animation-duration:0.5s">puis chez</span></div><div class="ly" style="top:810px"><span class="bg">le notaire.</span><span class="fg" style="animation-delay:1.9s;animation-duration:0.8s">le notaire.</span></div><div class="stage2">👩🏾‍❤️‍👨🏾</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="mic">🎤</div><div class="tag">♪ BIS ♪</div><div class="ly" style="top:560px"><span class="bg">Écris « PROTÈGE »</span><span class="fg" style="animation-delay:0.4s;animation-duration:1.4s">Écris « PROTÈGE »</span></div><div class="ly" style="top:680px"><span class="bg">en commentaire</span><span class="fg" style="animation-delay:2s;animation-duration:1s">en commentaire</span></div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Lexia Notaires';</script><script src="../rt.js"></script></body></html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Dominos — liquidateur</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : dominos sur table de bois sombre — ivoire, noir, points rouges, chute en cascade, Archivo Black + Space Grotesk */
+
+#stage{background:radial-gradient(900px 700px at 50% 40%,#5a3a24,#1d120b 75%);font-family:'Space Grotesk',sans-serif;color:#f4ecdf}
+.table{position:absolute;left:0;right:0;top:980px;height:30px;background:#3a2516;box-shadow:0 10px 30px #000}
+.d{position:absolute;top:560px;width:80px;height:420px;background:linear-gradient(90deg,#fffaf0,#e8dcc6);border-radius:14px;box-shadow:6px 6px 0 #0006;transform-origin:100% 100%;animation:fall .35s cubic-bezier(.6,0,.9,.6) both;display:flex;align-items:center;justify-content:center}
+.d span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 40px 'Archivo Black';color:#1d120b;letter-spacing:.06em}
+.d::before{content:"";position:absolute;top:50%;left:10px;right:10px;height:6px;background:#1d120b}
+@keyframes fall{to{transform:rotate(68deg)}}
+.t1{position:absolute;z-index:5;top:150px;left:60px;right:60px;font:400 104px/1 'Archivo Black';text-transform:uppercase;animation:up .35s both}
+.t1 em{font-style:normal;color:#ff3b30}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.who{position:absolute;top:560px;left:60px;right:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.who div{background:#fffaf0;color:#1d120b;border-radius:24px;padding:30px 10px;text-align:center;font:700 40px 'Space Grotesk';animation:up .35s both}
+.who div span{display:block;font-size:110px}
+.stop{position:absolute;top:500px;left:50%;margin-left:-70px;width:140px;height:520px;background:linear-gradient(90deg,#ff3b30,#c41e14);border-radius:18px;box-shadow:8px 8px 0 #0008;display:flex;align-items:center;justify-content:center;animation:up .4s cubic-bezier(.2,1.5,.4,1) both}
+.stop span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 54px 'Archivo Black';color:#fff;letter-spacing:.08em}
+.lean{position:absolute;top:560px;width:80px;height:420px;background:#fffaf0;border-radius:14px;transform-origin:100% 100%;transform:rotate(18deg)}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 30px 'Space Grotesk';color:#d9c6a8}
+#cap{top:1430px}
+#cap .w{font:400 80px/1.08 'Archivo Black';color:#fffaf0;text-transform:uppercase}
+#cap .w.on{color:#ff3b30}
+.cta{position:absolute;top:240px;left:60px;right:60px;font:400 120px/.98 'Archivo Black';text-transform:uppercase;animation:up .4s both .1s}
+.cta em{font-style:normal;color:#ff3b30}
+.info{position:absolute;top:900px;left:60px;right:60px;background:#fffaf0;color:#1d120b;border-radius:30px;padding:44px;font:700 50px/1.55 'Space Grotesk';animation:up .4s both 1.2s}
+.legal{color:#f4ecdf;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.2" data-vo="Une seule erreur, et tout tombe.">
+<div class="t1" style="animation-delay:.05s">Une seule erreur,<br><em>et tout tombe.</em></div><div class="table"></div><div class="d" style="left:60px;animation-delay:0.15s"><span>MAISON</span></div><div class="d" style="left:160px;animation-delay:0.26s"><span>BANQUE</span></div><div class="d" style="left:260px;animation-delay:0.37s"><span>IMPÔTS</span></div><div class="d" style="left:360px;animation-delay:0.48s"><span>DETTES</span></div><div class="d" style="left:460px;animation-delay:0.59s"><span>AUTO</span></div><div class="d" style="left:560px;animation-delay:0.70s"><span>COMPTES</span></div><div class="d" style="left:660px;animation-delay:0.81s"><span>BIENS</span></div><div class="d" style="left:760px;animation-delay:0.92s"><span>FAMILLE</span></div><div class="d" style="left:860px;animation-delay:1.03s"><span>CHICANE</span></div><div class="d" style="left:960px;animation-delay:1.14s"><span>?</span></div>
+</section>
+<section class="scene" id="s1"  data-vo="Sans liquidateur nommé, tous tes héritiers doivent gérer la succession ensemble.">
+<div class="t1" style="font-size:88px;animation-delay:.1s">Sans liquidateur<br><em>nommé :</em></div>
+<div class="who"><div style="animation-delay:1.6s"><span>👩🏾</span>Héritier 1</div><div style="animation-delay:1.8s"><span>👨🏾</span>Héritier 2</div><div style="animation-delay:2s"><span>🧑🏾</span>Héritier 3</div></div>
+<div class="t1" style="top:1000px;font-size:64px;animation-delay:3s">Tous doivent gérer<br><em>ensemble.</em></div>
+</section>
+<section class="scene" id="s2"  data-vo="Nomme ton liquidateur. Et son remplaçant.">
+<div class="t1" style="animation-delay:.1s">Nomme ton<br><em>liquidateur.</em></div><div class="table"></div>
+<div class="lean" style="left:260px"></div><div class="lean" style="left:340px"></div><div class="stop" style="animation-delay:.4s"><span>LIQUIDATEUR</span></div>
+<div class="d" style="left:720px;animation:none"><span>REMPLAÇANT</span></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="cta">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Lexia Notaires';</script><script src="../rt.js"></script></body></html>

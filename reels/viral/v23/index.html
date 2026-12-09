@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Bande-annonce — tuteur</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : bande-annonce de cinéma — bandes noires, grain, compte à rebours, titres dorés, Instrument Serif + Bebas Neue */
+
+#stage{background:#000;font-family:'Instrument Serif',serif;color:#f5e6c4}
+.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:240px;background:#000;z-index:20}
+.bars::before{top:0}.bars::after{bottom:0}
+.grain{position:absolute;inset:0;background:repeating-radial-gradient(circle at 17% 32%,rgba(255,255,255,.04) 0 1px,transparent 1px 3px);animation:gr .2s steps(2) infinite;z-index:19;pointer-events:none}
+@keyframes gr{50%{transform:translate(6px,-4px)}}
+.cd{position:absolute;top:560px;left:50%;margin-left:-300px;width:600px;height:600px;border-radius:50%;border:10px solid #f5e6c4;display:flex;align-items:center;justify-content:center;font:400 380px 'Bebas Neue';color:#f5e6c4;background:conic-gradient(rgba(245,230,196,.25) var(--p,0%),transparent 0)}
+.cd{animation:cdo .25s 1.25s both}
+@keyframes cdo{to{opacity:0;transform:scale(1.6)}}
+.cd span{position:absolute;opacity:0;animation:cdn .45s steps(1)}
+@keyframes cdn{0%,99.9%{opacity:1}}
+@keyframes cdx{0%,99.9%{opacity:1}100%{opacity:0}}
+.ttl{position:absolute;top:620px;left:40px;right:40px;text-align:center;animation:fd .6s ease-out both}
+.ttl small{display:block;font:400 64px 'Bebas Neue';letter-spacing:.4em;color:#c9a24a}
+.ttl b{display:block;font:italic 400 130px/1 'Instrument Serif';margin-top:30px}
+@keyframes fd{from{opacity:0;transform:scale(1.15)}to{opacity:1;transform:none}}
+.hl{position:absolute;top:560px;left:60px;right:60px;text-align:center;font:400 104px/1.05 'Instrument Serif';animation:fd .6s both}
+.hl em{color:#c9a24a}
+.gav{position:absolute;top:980px;left:0;right:0;text-align:center;font-size:220px;animation:fd .4s both}
+#sig{bottom:120px;left:0;right:0;text-align:center;font:400 34px 'Bebas Neue';letter-spacing:.3em;color:#c9a24a;z-index:21}
+#cap{top:1440px;z-index:22}
+#cap .w{font:italic 400 92px/1 'Instrument Serif';color:#fff}
+#cap .w.on{color:#c9a24a}
+.cred{position:absolute;top:400px;left:60px;right:60px;text-align:center;font:400 54px/1.6 'Bebas Neue';letter-spacing:.12em;animation:fd .6s both}
+.cred b{display:block;font:italic 400 110px/1 'Instrument Serif';letter-spacing:0;color:#c9a24a;margin:20px 0 50px}
+.legal{color:#f5e6c4;bottom:50px;z-index:21}
+
+</style></head><body><div id="stage">
+<div class="bars"></div><div class="grain"></div>
+<section class="scene" id="s0" data-impact="1.4" data-vo="Prochainement : qui élèvera tes enfants ?">
+<div class="cd"><span style="animation:cdx .45s steps(1) both">3</span><span style="animation-delay:.45s">2</span><span style="animation-delay:.9s">1</span></div>
+<div class="ttl" style="animation-delay:1.4s"><small>PROCHAINEMENT</small><b>Qui élèvera<br>tes enfants ?</b></div>
+</section>
+<section class="scene" id="s1"  data-vo="Si les deux parents décèdent sans avoir nommé de tuteur, c'est le tribunal qui décide.">
+<div class="hl" style="animation-delay:.2s">Si les deux parents décèdent<br><em>sans tuteur nommé…</em></div><div class="gav" style="animation-delay:2.8s">⚖️</div>
+<div class="hl" style="top:1240px;font-size:84px;animation-delay:3.2s">le tribunal décide.</div>
+</section>
+<section class="scene" id="s2"  data-vo="Le choix t'appartient. Dans ton testament.">
+<div class="ttl" style="animation-delay:.2s"><small>LE CHOIX T'APPARTIENT</small><b>Dans ton<br>testament.</b></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="cred">UNE PRODUCTION<b>Lexia Notaires</b>ÉCRIS « PROTÈGE » EN COMMENTAIRE<br><br>Me Carenne Ahiba<br>514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

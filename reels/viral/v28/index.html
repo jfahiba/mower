@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Étiquette de prix — le prix de ne rien faire</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : étiquette de supermarché jaune fluo, prix barrés, ticket de caisse, Archivo Black + IBM Plex Mono */
+
+#stage{background:#f2efe6;font-family:'IBM Plex Mono',monospace;color:#111}
+.shelf{position:absolute;left:0;right:0;top:1180px;height:60px;background:#c9c3b3;box-shadow:0 20px 30px rgba(0,0,0,.2)}
+.tag{position:absolute;top:420px;left:80px;right:80px;height:720px;background:#ffe600;border:10px solid #111;padding:50px;transform:rotate(-4deg);animation:slap .4s cubic-bezier(.2,1.6,.4,1) both;box-shadow:16px 16px 0 #111}
+@keyframes slap{from{transform:scale(2) rotate(-15deg);opacity:0}to{transform:rotate(-4deg);opacity:1}}
+.tag small{display:block;font:700 44px 'IBM Plex Mono';letter-spacing:.1em}
+.tag b{display:block;font:400 104px/1 'Archivo Black';margin:30px 0}
+.tag .p{font:400 200px/1 'Archivo Black';color:#e1001a}
+.tag .p sup{font-size:90px}
+.hole{position:absolute;top:30px;right:40px;width:60px;height:60px;border-radius:50%;background:#f2efe6;border:6px solid #111}
+.rcpt{position:absolute;top:180px;left:150px;right:150px;background:#fff;padding:50px 50px 80px;box-shadow:0 20px 40px rgba(0,0,0,.15);font:500 44px/1.6 'IBM Plex Mono';clip-path:polygon(0 0,100% 0,100% 100%,95% 98%,90% 100%,85% 98%,80% 100%,75% 98%,70% 100%,65% 98%,60% 100%,55% 98%,50% 100%,45% 98%,40% 100%,35% 98%,30% 100%,25% 98%,20% 100%,15% 98%,10% 100%,5% 98%,0 100%);animation:print 1.2s steps(10) both}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.rcpt h4{text-align:center;font:400 54px 'Archivo Black';margin-bottom:20px}
+.it{display:flex;justify-content:space-between;opacity:0;animation:op .2s both}
+@keyframes op{to{opacity:1}}
+.tot{border-top:4px dashed #111;margin-top:24px;padding-top:24px;font:400 60px 'Archivo Black';color:#e1001a;display:flex;justify-content:space-between;opacity:0;animation:op .2s both}
+.sale{position:absolute;top:450px;left:60px;right:60px;text-align:center;background:#e1001a;color:#fff;font:400 120px/1.05 'Archivo Black';padding:60px 20px;transform:rotate(3deg);animation:slap2 .4s cubic-bezier(.2,1.6,.4,1) both;box-shadow:16px 16px 0 #111}
+@keyframes slap2{from{transform:scale(2) rotate(15deg);opacity:0}to{transform:rotate(3deg);opacity:1}}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px 'IBM Plex Mono';color:#666}
+#cap{top:1440px}
+#cap .w{font:400 84px/1.05 'Archivo Black';color:#111}
+#cap .w.on{color:#e1001a}
+.info{position:absolute;top:900px;left:60px;right:60px;background:#fff;border:6px solid #111;box-shadow:12px 12px 0 #111;padding:44px;text-align:center;font:700 48px/1.55 'IBM Plex Mono';animation:op .3s both 1.2s}
+.legal{color:#111;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.1" data-vo="Le prix de ne rien faire.">
+<div class="shelf"></div><div class="tag"><div class="hole"></div><small>ARTICLE · RIEN FAIRE</small><b>LE PRIX DE<br>NE RIEN FAIRE</b><div class="p">???<sup>$</sup></div></div>
+</section>
+<section class="scene" id="s1"  data-vo="Sans testament ni mandat, ta famille peut perdre du temps, de l'argent, et la paix.">
+<div class="rcpt" style="animation-delay:.2s"><h4>REÇU · TA FAMILLE</h4>
+<div class="it" style="animation-delay:1.6s"><span>Pas de testament</span><span>✓</span></div><div class="it" style="animation-delay:2.2s"><span>Pas de mandat</span><span>✓</span></div><div class="it" style="animation-delay:3s"><span>Temps perdu</span><span>-$$$</span></div><div class="it" style="animation-delay:3.6s"><span>Frais, tribunal</span><span>-$$$</span></div><div class="it" style="animation-delay:4.2s"><span>La paix</span><span>-∞</span></div>
+<div class="tot" style="animation-delay:4.8s"><span>TOTAL</span><span>TROP</span></div></div>
+</section>
+<section class="scene" id="s2"  data-vo="Prévoir coûte moins cher.">
+<div class="sale" style="animation-delay:.2s">PRÉVOIR<br>COÛTE<br>MOINS CHER</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="tag" style="top:180px;height:600px"><div class="hole"></div><small>OFFRE DU JOUR</small><b style="font-size:110px">Écris<br>« PROTÈGE »</b><small>en commentaire</small></div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

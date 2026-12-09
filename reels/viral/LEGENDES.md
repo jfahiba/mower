@@ -126,3 +126,126 @@ Hashtags de base, larges et de niche, à combiner avec ceux de chaque vidéo :
 > Écris PROTÈGE 👇
 
 #vraioufaux #quiz #conjointdefait #testamentnotarie #droitquebecois
+
+---
+# Lot 2 (v11–v30) : voix prévues en janvier 2027
+
+## v11 — Alerte météo (régime matrimonial étranger)
+**Identité visuelle :** bulletin météo télé, bandeau d'alerte rouge.
+> ⚠️ Alerte météo pour les couples mariés au pays. Votre régime matrimonial vous suit peut-être jusqu'ici… Faites-le vérifier avant la tempête. Écris PROTÈGE 👇
+
+#immigrationquebec #regimematrimonial #mariage #notaire #nouveauxarrivants
+
+## v12 — Swipe (vie commune)
+**Identité visuelle :** appli de rencontre générique, cartes qu'on balaie, corail.
+> C'est un match 💘 … mais lis ça avant d'emménager. Conjoints de fait = pas de partage automatique. Écris PROTÈGE 👇
+
+#conjointdefait #emmenager #couple #conventiondeviecommune #quebec
+
+## v13 — Dominos (liquidateur)
+**Identité visuelle :** dominos qui tombent sur bois sombre.
+> Une seule erreur, et tout tombe. Nomme ton liquidateur… ET son remplaçant. Écris PROTÈGE 👇
+
+#liquidateur #succession #testament #heritage #notairequebec
+
+## v14 — Passeport (testament fait à l'étranger)
+**Identité visuelle :** passeport bordeaux, tampons de visa.
+> Ton testament a été fait au pays ? 🛂 Il peut être valide ici… mais montre-le à un notaire. Écris PROTÈGE 👇
+
+#diaspora #testament #immigrant #biensauquebec #notaire
+
+## v15 — Recette (testament complet)
+**Identité visuelle :** fiche recette sur nappe vichy rouge.
+> La recette d'un testament qui protège vraiment 👩🏾‍🍳 Bien dosé, ça évite les chicanes. Écris PROTÈGE 👇
+
+#recette #testament #tuteur #famille #chicane
+
+## v16 — Carte à gratter (dettes)
+**Identité visuelle :** billet à gratter vert et or.
+> Tu hérites des dettes de tes parents ? 🎟️ Gratte pour savoir… et demande AVANT d'accepter. Écris PROTÈGE 👇
+
+#dettes #heritage #succession #parents #droitquebecois
+
+## v17 — Coffre-fort (homologation du mandat)
+**Identité visuelle :** coffre en acier, cadran qui tourne.
+> Ton mandat de protection est signé… mais il est actif ? 🔐 Écris PROTÈGE 👇
+
+#mandatdeprotection #inaptitude #homologation #famille #notaire
+
+## v18 — Magazine (patrimoine familial)
+**Identité visuelle :** couverture de magazine « PATRIMOINE », 50/50.
+> Mariés : ce qui est à ton nom n'est pas tout à toi. 📰 Le patrimoine familial se partage moitié-moitié. Écris PROTÈGE 👇
+
+#patrimoinefamilial #mariage #divorce #maison #quebec
+
+## v19 — Tableau noir (testament olographe)
+**Identité visuelle :** tableau d'école, écriture à la craie.
+> Un testament écrit à la main, c'est valide ? ✍🏾 Oui… mais il peut se perdre. Écris PROTÈGE 👇
+
+#testamentolographe #testamentnotarie #ecole #vraioufaux #notaire
+
+## v20 — GPS (mariage et ancien testament)
+**Identité visuelle :** GPS en mode sombre, recalcul de l'itinéraire.
+> Tu t'es marié ? Ton testament ne change pas tout seul. 🧭 Recalcul de l'itinéraire… Écris PROTÈGE 👇
+
+#mariage #testament #miseajour #nouveaumarie #quebec
+
+## v21 — Tableau de bord (réviser son testament)
+**Identité visuelle :** tableau de bord de nuit, voyants orange et rouges.
+> Ton testament affiche un voyant rouge 🚨 Bébé, maison, séparation, déménagement… Écris PROTÈGE 👇
+
+#testament #bebe #nouvellemaison #separation #demenagement
+
+## v22 — Post-it (directives médicales anticipées)
+**Identité visuelle :** porte de frigo, post-it jaune au marqueur.
+> « Pas d'acharnement pour moi. » Qui le sait, à part toi ? 📝 Écris PROTÈGE 👇
+
+#directivesmedicales #ramq #findevie #famille #sante
+
+## v23 — Bande-annonce (tuteur)
+**Identité visuelle :** bande-annonce de cinéma, compte à rebours, titres dorés.
+> PROCHAINEMENT : qui élèvera tes enfants ? 🎬 Le choix t'appartient. Écris PROTÈGE 👇
+
+#tuteur #enfants #parents #testament #cinema
+
+## v24 — Karaoké (union parentale)
+**Identité visuelle :** karaoké violet, paroles qui se remplissent en jaune.
+> 🎤 Union parentale : tu connais les paroles ? Chante avec nous… puis écris PROTÈGE 👇
+
+#unionparentale #conjointdefait #karaoke #parents #quebec2025
+
+## v25 — Pluie de billets (fiducie pour enfants)
+**Identité visuelle :** pluie de dollars, gâteau des 18 ans, marches d'étapes.
+> 18 ans… et tout l'héritage d'un coup ? 💵 Avec une fiducie, tu décides du rythme. Écris PROTÈGE 👇
+
+#fiducie #heritage #enfants #18ans #argent
+
+## v26 — Sablier (délai de 6 mois)
+**Identité visuelle :** sablier géant sur terre cuite, calendrier qui s'effeuille.
+> Tu hérites ? ⏳ Le temps commence à couler. Ne signe rien trop vite. Écris PROTÈGE 👇
+
+#succession #heritage #6mois #delai #notaire
+
+## v27 — Sceau de cire (volontés funéraires)
+**Identité visuelle :** enveloppe ivoire, sceau de cire bordeaux, écriture manuscrite.
+> Tes dernières volontés arrivent… après tes funérailles ? ✉️ Écris-les, dis-les. Écris PROTÈGE 👇
+
+#volontesfuneraires #rapatriement #funerailles #famille #diaspora
+
+## v28 — Étiquette de prix (ne rien faire)
+**Identité visuelle :** étiquette jaune fluo, ticket de caisse.
+> Le prix de ne rien faire 🏷️ Spoiler : c'est ta famille qui paie. Écris PROTÈGE 👇
+
+#testament #mandat #prevoir #argent #famille
+
+## v29 — Terminal (actifs numériques)
+**Identité visuelle :** terminal vert phosphore, texte qui se tape.
+> Tes photos, tes comptes, tes cryptos 💾 Qui y aura accès ? Écris PROTÈGE 👇
+
+#actifsnumeriques #crypto #heritagenumerique #testament #tech
+
+## v30 — Poker (société d'acquêts)
+**Identité visuelle :** table de poker, cartes distribuées, jetons partagés.
+> Mariés au Québec sans contrat ? 🃏 Voici vos cartes : société d'acquêts. Écris PROTÈGE 👇
+
+#societedacquets #contratdemariage #mariage #poker #quebec
