@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Médaille — animal de compagnie</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : médaille d'animal en forme d'os, empreintes de pattes, turquoise et jaune, Archivo Black + Caveat */
+
+#stage{background:#2bc4b4;font-family:Inter,sans-serif;color:#10302c}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.paws i{position:absolute;font-style:normal;font-size:90px;opacity:0;animation:pw .3s both}
+@keyframes pw{to{opacity:.35}}
+.cat{position:absolute;top:340px;left:0;right:0;text-align:center;font-size:360px;line-height:1;animation:pp .4s cubic-bezier(.2,1.7,.4,1) both}
+.bone{position:absolute;top:820px;left:50%;margin-left:-360px;width:720px;height:260px;background:#ffd23f;border-radius:130px;display:flex;align-items:center;justify-content:center;flex-direction:column;font:400 72px/1 'Archivo Black';box-shadow:0 16px 0 #c99a00;animation:sw .5s cubic-bezier(.3,1.6,.5,1) both}
+.bone small{font:400 56px Caveat}
+@keyframes sw{from{transform:rotate(-30deg) scale(.4);opacity:0}to{transform:none;opacity:1}}
+.q{position:absolute;top:150px;left:60px;right:60px;text-align:center;font:400 104px/1 'Archivo Black';color:#fff;text-shadow:0 8px 0 #10302c;animation:fd .4s both}
+.no{position:absolute;top:500px;left:110px;right:110px;background:#fff;border-radius:40px;padding:40px;text-align:center;font:400 64px/1.1 'Archivo Black';animation:pp .4s both}
+.no b{color:#e8434b}
+.card{position:absolute;top:880px;left:90px;right:90px;background:#ffd23f;border-radius:40px;padding:40px;font:400 66px/1.25 Caveat;box-shadow:0 16px 0 #c99a00;animation:pp .4s both}
+.card b{font:400 54px 'Archivo Black'}
+.big{position:absolute;top:620px;left:60px;right:60px;text-align:center;font:400 130px/1 'Archivo Black';color:#fff;text-shadow:0 10px 0 #10302c;animation:pp .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px Inter;color:#10302c}
+#cap{top:1440px}
+#cap .w{font:400 86px/1.05 'Archivo Black';color:#fff;text-shadow:0 6px 0 #10302c}
+#cap .w.on{color:#ffd23f}
+.info{position:absolute;top:940px;left:60px;right:60px;background:#fff;border-radius:30px;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#10302c;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.6" data-vo="Et ton chat, il ira où ?">
+<div class="paws"><i style="left:80px;top:1250px;transform:rotate(-20deg);animation-delay:0.1s">🐾</i><i style="left:240px;top:1150px;transform:rotate(-10deg);animation-delay:0.25s">🐾</i><i style="left:380px;top:1260px;transform:rotate(0deg);animation-delay:0.4s">🐾</i><i style="left:560px;top:1150px;transform:rotate(10deg);animation-delay:0.55s">🐾</i><i style="left:720px;top:1260px;transform:rotate(20deg);animation-delay:0.7s">🐾</i><i style="left:880px;top:1150px;transform:rotate(25deg);animation-delay:0.85s">🐾</i></div><div class="cat" style="animation-delay:.05s">🐈</div><div class="bone" style="animation-delay:.6s">MINOU<small>si je ne suis plus là ?</small></div><div class="q" style="animation-delay:1.2s">Il ira où ?</div>
+</section>
+<section class="scene" id="s1"  data-vo="Un animal ne peut pas hériter. Mais tu peux le confier à quelqu'un dans ton testament, avec une somme pour ses soins.">
+<div class="no" style="animation-delay:.3s">Un animal<br><b>ne peut pas hériter</b> 🚫</div><div class="card" style="animation-delay:2.4s"><b>Dans ton testament :</b><br>→ « Je confie Minou à Fatou »<br>→ + une somme pour ses soins 🩺</div>
+</section>
+<section class="scene" id="s2"  data-vo="Pense à lui aussi.">
+<div class="big" style="animation-delay:.2s">Pense à lui<br>aussi 🐾</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="q" style="top:220px;font-size:116px">Écris<br>« PROTÈGE »<br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

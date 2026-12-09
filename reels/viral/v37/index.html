@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Talkie-walkie — mesure d'assistance</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : talkie-walkie orange — ondes radio, écran LCD vert, grésillement, Oswald + VT323 */
+
+#stage{background:linear-gradient(#0e2a3a,#081820);font-family:Oswald,sans-serif;color:#fff}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.tw{position:absolute;width:360px;height:760px;border-radius:60px;background:linear-gradient(#ff8a1f,#d65f00);box-shadow:inset 0 -20px 0 rgba(0,0,0,.2),0 30px 50px rgba(0,0,0,.5);animation:pp .4s both}
+.tw::before{content:"";position:absolute;top:-170px;left:60px;width:40px;height:200px;border-radius:20px;background:#222}
+.lcd{position:absolute;top:60px;left:40px;right:40px;height:200px;background:#9fd18a;border:10px solid #222;border-radius:16px;font:400 64px/1 VT323;color:#163a10;display:flex;align-items:center;justify-content:center;text-align:center}
+.grill{position:absolute;top:320px;left:50px;right:50px;height:360px;border-radius:20px;background:repeating-linear-gradient(#222 0 16px,#3a3a3a 16px 30px)}
+.wave{position:absolute;width:200px;height:200px;border:12px solid #9fd18a;border-radius:50%;border-left-color:transparent;border-bottom-color:transparent;opacity:0;animation:wv 1.2s ease-out infinite}
+@keyframes wv{0%{transform:scale(.4) rotate(45deg);opacity:1}100%{transform:scale(1.6) rotate(45deg);opacity:0}}
+.ttl{position:absolute;top:120px;left:60px;right:60px;text-align:center;font:700 92px/1.02 Oswald;text-transform:uppercase;animation:fd .4s both}
+.ttl em{font-style:normal;color:#ff8a1f}
+.box{position:absolute;left:60px;right:60px;border:5px solid #9fd18a;border-radius:24px;padding:30px 40px;font:400 70px/1.15 VT323;color:#9fd18a;background:rgba(0,0,0,.3);animation:fd .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:500 30px Oswald;letter-spacing:.1em;color:#7fa7b8}
+#cap{top:1460px}
+#cap .w{font:700 90px/1.05 Oswald;color:#fff;text-transform:uppercase}
+#cap .w.on{color:#ff8a1f}
+.info{position:absolute;top:940px;left:60px;right:60px;border:5px solid #ff8a1f;border-radius:24px;padding:40px;text-align:center;font:400 64px/1.35 VT323;animation:pp .35s both 1.2s}
+.legal{color:#fff;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.15" data-vo="Besoin d'aide pour tes papiers, sans perdre tes droits ?">
+<div class="tw" style="left:360px;top:440px"><div class="lcd">AIDE ?<br>CANAL 1</div><div class="grill"></div></div><div class="wave" style="left:700px;top:330px"></div><div class="wave" style="left:700px;top:330px;animation-delay:.4s"></div><div class="ttl" style="animation-delay:1s">Besoin d'aide<br><em>sans perdre tes droits ?</em></div>
+</section>
+<section class="scene" id="s1"  data-vo="La mesure d'assistance : tu choisis un assistant, reconnu par le Curateur public.">
+<div class="tw" style="left:60px;top:480px;transform:scale(.8)"><div class="lcd">TOI</div><div class="grill"></div></div><div class="tw" style="right:60px;top:480px;transform:scale(.8);animation-delay:1.4s"><div class="lcd">ASSISTANT</div><div class="grill"></div></div><div class="wave" style="left:440px;top:600px"></div><div class="wave" style="left:440px;top:600px;animation-delay:.6s"></div><div class="ttl">Mesure<br><em>d'assistance</em></div><div class="box" style="top:1250px;font-size:58px;animation-delay:3.2s">✓ reconnue · Curateur public</div>
+</section>
+<section class="scene" id="s2"  data-vo="Et c'est toi qui décides.">
+<div class="tw" style="left:360px;top:560px"><div class="lcd">C'EST TOI<br>QUI DÉCIDES</div><div class="grill"></div></div><div class="ttl" style="top:200px;font-size:120px"><em>Toi</em> aux<br>commandes</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:220px;font-size:116px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Écrin — legs particulier</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : écrin en velours bordeaux, collier doré scintillant, étiquette calligraphiée, Fraunces italique + Caveat */
+
+#stage{background:radial-gradient(900px 1200px at 50% 45%,#5a0f22,#1a0309 80%);font-family:Fraunces,serif;color:#f7e6c8}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.box{position:absolute;top:520px;left:120px;right:120px;height:560px;background:linear-gradient(#7d1430,#4a0819);border-radius:30px;box-shadow:0 40px 80px rgba(0,0,0,.6),inset 0 0 0 16px #3a0613}
+.lid{position:absolute;top:-360px;left:0;right:0;height:380px;background:linear-gradient(#5a0e22,#7d1430);border-radius:30px 30px 10px 10px;transform-origin:bottom;animation:op 1s cubic-bezier(.3,1.3,.5,1) both;box-shadow:inset 0 0 0 16px #3a0613}
+@keyframes op{from{transform:rotateX(-88deg) scaleY(.1)}to{transform:none}}
+.neck{position:absolute;top:110px;left:50%;margin-left:-220px;width:440px;height:300px;border:12px dotted #f0c75e;border-top:0;border-radius:0 0 220px 220px;filter:drop-shadow(0 0 12px #f0c75e)}
+.gem{position:absolute;top:360px;left:50%;margin-left:-50px;width:100px;height:100px;background:linear-gradient(135deg,#7ad7ff,#1c6fd1);transform:rotate(45deg);box-shadow:0 0 40px #7ad7ff}
+.spk{position:absolute;color:#fff;font-size:70px;animation:spk 1s ease-in-out infinite}
+@keyframes spk{50%{transform:scale(.3);opacity:.2}}
+.ttl{position:absolute;top:150px;left:60px;right:60px;text-align:center;font:italic 700 92px/1.05 Fraunces;animation:fd .5s both}
+.lbl{position:absolute;top:1170px;left:50%;margin-left:-320px;width:640px;background:#f7e6c8;color:#3a0613;padding:30px 40px;text-align:center;font:400 76px/1.1 Caveat;transform:rotate(-3deg);box-shadow:0 20px 30px rgba(0,0,0,.4);animation:pp .4s both}
+.pile{position:absolute;top:500px;left:0;right:0;text-align:center;font-size:150px;line-height:1.2;animation:fd .4s both}
+.big{position:absolute;top:560px;left:60px;right:60px;text-align:center;font:italic 700 150px/1 Fraunces;animation:pp .4s both}
+.big em{color:#f0c75e}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:italic 700 32px Fraunces;color:#c9a07a}
+#cap{top:1440px}
+#cap .w{font:italic 700 88px/1.05 Fraunces;color:#f7e6c8}
+#cap .w.on{color:#f0c75e}
+.info{position:absolute;top:940px;left:60px;right:60px;border:3px solid #f0c75e;border-radius:24px;padding:40px;text-align:center;font:700 50px/1.5 Fraunces;animation:pp .35s both 1.2s}
+.legal{color:#f7e6c8;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.9" data-vo="Le collier de grand-mère : qui le reçoit ?">
+<div class="box"><div class="lid"></div><div class="neck"></div><div class="gem"></div><div class="spk" style="top:60px;left:120px">✦</div><div class="spk" style="top:200px;right:110px;animation-delay:.4s">✦</div></div><div class="ttl" style="animation-delay:.6s">Le collier<br>de grand-mère</div><div class="lbl" style="animation-delay:1.4s">qui le reçoit ?</div>
+</section>
+<section class="scene" id="s1"  data-vo="Sans précision, il tombe dans le partage. Avec un legs particulier, tu nommes la bonne personne.">
+<div class="ttl">Sans précision…</div><div class="pile" style="animation-delay:.6s">💍📿🪙<br>🏠🚗💵</div><div class="lbl" style="top:880px;animation-delay:1.8s">→ dans le partage</div><div class="lbl" style="top:1130px;background:#f0c75e;animation-delay:3.4s">Legs particulier : <b>« à ma petite-fille Awa »</b></div>
+</section>
+<section class="scene" id="s2"  data-vo="Un objet, un nom.">
+<div class="big" style="animation-delay:.2s">Un objet.<br><em>Un nom.</em></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:220px;font-size:116px">Écris<br>« PROTÈGE »<br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

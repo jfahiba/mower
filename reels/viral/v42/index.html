@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Film noir — recherche testamentaire</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : film noir en noir et blanc — stores vénitiens, fumée, loupe, dossier « confidentiel », Instrument Serif + Special typewriter (IBM Plex Mono) */
+
+#stage{background:#0c0c0c;font-family:'IBM Plex Mono',monospace;color:#e9e6df;filter:grayscale(1) contrast(1.15)}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.blinds{position:absolute;inset:0;background:repeating-linear-gradient(-20deg,rgba(255,255,255,.13) 0 46px,transparent 46px 110px);animation:bl 6s ease-in-out infinite alternate}
+@keyframes bl{to{transform:translateX(60px)}}
+.smoke{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(rgba(255,255,255,.12),transparent 70%);animation:sm 4s ease-in-out infinite alternate}
+@keyframes sm{to{transform:translate(80px,-120px) scale(1.4)}}
+.file{position:absolute;top:520px;left:120px;right:120px;height:640px;background:#cfc6b2;color:#1a1a1a;border-radius:6px 30px 6px 6px;padding:60px 50px;font:600 46px/1.4 'IBM Plex Mono';box-shadow:0 30px 60px rgba(0,0,0,.8);transform:rotate(-3deg);animation:fd .5s both}
+.file::before{content:"DOSSIER";position:absolute;top:-60px;left:0;width:300px;height:70px;background:#cfc6b2;border-radius:16px 16px 0 0;font:700 34px/70px 'IBM Plex Mono';padding-left:30px}
+.conf{position:absolute;top:400px;right:40px;border:8px solid #1a1a1a;padding:10px 20px;font:900 54px Inter;transform:rotate(12deg)}
+.lens{position:absolute;top:620px;left:300px;width:360px;height:360px;border-radius:50%;border:28px solid #333;box-shadow:inset 0 0 40px rgba(255,255,255,.35),0 20px 40px rgba(0,0,0,.8);background:rgba(255,255,255,.08);animation:ln 2.4s ease-in-out infinite alternate}
+.lens::after{content:"";position:absolute;bottom:-190px;right:-90px;width:44px;height:220px;background:#222;border-radius:20px;transform:rotate(-45deg)}
+@keyframes ln{to{transform:translate(140px,180px)}}
+.ttl{position:absolute;top:150px;left:60px;right:60px;text-align:center;font:400 100px/1 'Instrument Serif';animation:fd .6s both}
+.reg{position:absolute;left:100px;right:100px;border:4px solid #e9e6df;padding:36px;font:600 52px/1.3 'IBM Plex Mono';text-align:center;animation:fd .5s both}
+.big{position:absolute;top:600px;left:60px;right:60px;text-align:center;font:400 150px/1 'Instrument Serif';animation:pp .5s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:400 34px 'Instrument Serif';color:#999}
+#cap{top:1460px}
+#cap .w{font:400 96px/1 'Instrument Serif';color:#e9e6df}
+#cap .w.on{font-style:italic;text-decoration:underline}
+.info{position:absolute;top:940px;left:60px;right:60px;border:4px solid #e9e6df;padding:40px;text-align:center;font:600 46px/1.55 'IBM Plex Mono';animation:pp .35s both 1.2s}
+.legal{color:#e9e6df;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="1" data-vo="Un proche est décédé. Y a-t-il un testament ?">
+<div class="blinds"></div><div class="smoke" style="top:900px;left:600px"></div><div class="ttl">Un proche est décédé.</div><div class="file" style="animation-delay:.2s"><div class="conf">CONFIDENTIEL</div>Affaire : succession<br><br>Testament : <b>???</b></div><div class="lens" style="animation-delay:1s"></div>
+</section>
+<section class="scene" id="s1"  data-vo="Demande une recherche aux registres de la Chambre des notaires et du Barreau du Québec.">
+<div class="blinds"></div><div class="ttl" style="font-size:84px">L'enquête commence ici :</div><div class="reg" style="top:520px;animation-delay:.8s">🔎 Registre de la<br>Chambre des notaires</div><div class="reg" style="top:820px;animation-delay:2.2s">🔎 Registre du<br>Barreau du Québec</div>
+</section>
+<section class="scene" id="s2"  data-vo="C'est la première étape.">
+<div class="blinds"></div><div class="smoke" style="top:500px;left:200px"></div><div class="big" style="animation-delay:.2s">Première<br><i>étape.</i></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="blinds"></div><div class="ttl" style="top:240px;font-size:110px">Écris<br>« PROTÈGE »<br><i>en commentaire</i></div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

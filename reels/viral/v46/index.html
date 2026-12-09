@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Origami — héritage et divorce</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : origami en papier plié — facettes triangulaires, ombres douces, fond papier crème, Fraunces + Inter */
+
+#stage{background:#f3ece0;font-family:Inter,sans-serif;color:#2b2420}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.tri{position:absolute;width:0;height:0;animation:fold .5s cubic-bezier(.3,1.4,.5,1) both;transform-origin:center}
+@keyframes fold{from{transform:rotateY(90deg) scale(.6);opacity:0}to{transform:none;opacity:1}}
+.crane{position:absolute;top:360px;left:50%;margin-left:-330px;width:660px;height:560px}
+.crane i{position:absolute;inset:0;animation:fold .5s cubic-bezier(.3,1.4,.5,1) both}
+.ttl{position:absolute;top:130px;left:60px;right:60px;text-align:center;font:900 82px/1.05 Fraunces;animation:fd .4s both}
+.ttl em{font-style:italic;color:#d1495b}
+.tear{position:absolute;top:400px;left:50%;width:10px;margin-left:-5px;height:600px;background:repeating-linear-gradient(#d1495b 0 30px,transparent 30px 50px);transform-origin:top;animation:tr .6s both}
+@keyframes tr{from{transform:scaleY(0)}to{transform:none}}
+.half{position:absolute;top:1050px;width:440px;text-align:center;font:900 64px/1.05 Fraunces;animation:fd .4s both}
+.badge{position:absolute;left:90px;right:90px;background:#fff;border-radius:20px;padding:34px;text-align:center;font:800 54px/1.2 Inter;box-shadow:0 14px 0 #e2d6c3;animation:fd .4s both}
+.badge b{color:#2e86ab}
+.big{position:absolute;top:980px;left:60px;right:60px;text-align:center;font:900 130px/1 Fraunces;animation:pp .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#8a7c6c}
+#cap{top:1440px}
+#cap .w{font:900 86px/1.05 Fraunces;color:#2b2420}
+#cap .w.on{color:#d1495b;font-style:italic}
+.info{position:absolute;top:940px;left:60px;right:60px;background:#fff;border-radius:24px;box-shadow:0 14px 0 #e2d6c3;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#2b2420;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.5" data-vo="Tu hérites de tes parents, puis tu divorces. Ton ex en prend la moitié ?">
+<div class="crane"><i style="background:#d1495b;clip-path:polygon(50% 20%,0 70%,50% 60%);animation-delay:.05s"></i><i style="background:#a83246;clip-path:polygon(50% 20%,100% 70%,50% 60%);animation-delay:.15s"></i><i style="background:#e5737f;clip-path:polygon(50% 60%,20% 100%,80% 100%);animation-delay:.25s"></i><i style="background:#8e2a3b;clip-path:polygon(0 70%,0 30%,25% 52%);animation-delay:.35s"></i><i style="background:#f08a95;clip-path:polygon(100% 70%,100% 15%,75% 52%);animation-delay:.45s"></i></div>
+<div class="tear" style="animation-delay:.5s"></div><div class="ttl" style="animation-delay:.8s">Tu hérites… puis tu divorces.<br><em>Ton ex prend la moitié ?</em></div>
+</section>
+<section class="scene" id="s1"  data-vo="En général, non. Les biens reçus par succession ou par donation sont exclus du partage du patrimoine familial.">
+<div class="ttl">En général, <em>non.</em></div><div class="crane" style="top:300px;transform:scale(.7)"><i style="background:#2e86ab;clip-path:polygon(50% 20%,0 70%,50% 60%)"></i><i style="background:#1f6a8a;clip-path:polygon(50% 20%,100% 70%,50% 60%);animation-delay:.1s"></i><i style="background:#5aa9c9;clip-path:polygon(50% 60%,20% 100%,80% 100%);animation-delay:.2s"></i></div><div class="badge" style="top:820px;animation-delay:1.4s">🎁 Biens reçus par <b>succession</b> ou <b>donation</b></div><div class="badge" style="top:1060px;animation-delay:3s;background:#2e86ab;color:#fff;box-shadow:0 14px 0 #1f6a8a">exclus du partage du patrimoine familial</div>
+</section>
+<section class="scene" id="s2"  data-vo="Garde les preuves.">
+<div class="crane" style="top:320px;transform:scale(.8)"><i style="background:#d1495b;clip-path:polygon(50% 20%,0 70%,50% 60%)"></i><i style="background:#a83246;clip-path:polygon(50% 20%,100% 70%,50% 60%);animation-delay:.1s"></i><i style="background:#e5737f;clip-path:polygon(50% 60%,20% 100%,80% 100%);animation-delay:.2s"></i></div><div class="big" style="animation-delay:.3s">Garde les<br><em style="color:#d1495b;font-style:italic">preuves.</em> 📁</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:220px;font-size:116px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

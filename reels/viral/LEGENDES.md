@@ -249,3 +249,127 @@ Hashtags de base, larges et de niche, à combiner avec ceux de chaque vidéo :
 > Mariés au Québec sans contrat ? 🃏 Voici vos cartes : société d'acquêts. Écris PROTÈGE 👇
 
 #societedacquets #contratdemariage #mariage #poker #quebec
+
+
+---
+# Lot 3 (v31–v50) : voix prévues en janvier 2027
+
+## v31 — BD pop art (assurance-vie et ex)
+**Identité visuelle :** bande dessinée pop art, trame de points, BAM !.
+> BAM 💥 Tu t'es séparé… et ton ex touche ton assurance-vie ? Vérifie tes bénéficiaires AUJOURD'HUI. Écris PROTÈGE 👇
+
+#assurancevie #conjointdefait #separation #beneficiaire #quebec
+
+## v32 — Bourse (REER et bénéficiaire)
+**Identité visuelle :** écran de courtage bleu nuit, chandeliers, bandeau défilant.
+> Ton REER a un bénéficiaire ? 📈 Au Québec… pas forcément. Écris PROTÈGE 👇
+
+#reer #celi #beneficiaire #finances #testament
+
+## v33 — Blocs de construction (administrateur pour mineur)
+**Identité visuelle :** blocs en plastique couleurs primaires qui s'empilent.
+> Ton enfant mineur hérite. Qui gère l'argent ? 🧱 Choisis qui. Et comment. Écris PROTÈGE 👇
+
+#enfants #heritage #tuteur #administrateur #parents
+
+## v34 — Trousseau de clés (résidence familiale)
+**Identité visuelle :** clés en laiton sur cuir sombre, cadenas.
+> La maison est à ton nom… tu peux la vendre seul ? 🔑 Pas si vite. Écris PROTÈGE 👇
+
+#residencefamiliale #maison #mariage #immobilier #droitquebecois
+
+## v35 — Guichet automatique (procuration ou mandat)
+**Identité visuelle :** écran de guichet bleu pixelisé, « opération refusée ».
+> J'ai une procuration à la banque, c'est assez ? 🏧 OPÉRATION REFUSÉE. Écris PROTÈGE 👇
+
+#procuration #mandatdeprotection #banque #inaptitude #famille
+
+## v36 — Plan de métro (biens à l'étranger)
+**Identité visuelle :** plan de métro, lignes colorées, stations.
+> Ta maison au pays 🏠🌍 Ton testament québécois suffit ? Pas toujours. Écris PROTÈGE 👇
+
+#diaspora #maisonaupays #immobilier #testament #immigrant
+
+## v37 — Talkie-walkie (mesure d'assistance)
+**Identité visuelle :** talkie-walkie orange, ondes radio, écran LCD.
+> Besoin d'aide pour tes papiers… sans perdre tes droits ? 📻 La mesure d'assistance. Écris PROTÈGE 👇
+
+#mesuredassistance #curateurpublic #aines #autonomie #quebec
+
+## v38 — Miroir (testament conjoint interdit)
+**Identité visuelle :** écran partagé ivoire et noir, symétrie.
+> Un seul testament pour vous deux ? 🪞 Au Québec : INTERDIT. Écris PROTÈGE 👇
+
+#testament #couple #mariage #vraioufaux #notaire
+
+## v39 — Écrin (legs particulier)
+**Identité visuelle :** écrin de velours bordeaux, collier qui scintille.
+> Le collier de grand-mère 💎 Qui le reçoit ? Un objet, un nom. Écris PROTÈGE 👇
+
+#heritage #bijoux #grandmere #legs #famille
+
+## v40 — Médaille d'animal (animal de compagnie)
+**Identité visuelle :** médaille en os jaune, pattes, turquoise.
+> Et ton chat, il ira où ? 🐈 Pense à lui aussi. Écris PROTÈGE 👇
+
+#chat #chien #animaux #testament #petparents
+
+## v41 — Petites annonces (le liquidateur peut refuser)
+**Identité visuelle :** page de journal, annonce entourée au marqueur rouge.
+> POSTE OFFERT : liquidateur. Nommé : TOI. 📰 Tu es obligé ? Écris PROTÈGE 👇
+
+#liquidateur #succession #heritage #famille #notairequebec
+
+## v42 — Film noir (recherche testamentaire)
+**Identité visuelle :** noir et blanc, stores vénitiens, loupe, dossier confidentiel.
+> Un proche est décédé. Y a-t-il un testament ? 🔎 L'enquête commence ici. Écris PROTÈGE 👇
+
+#deces #testament #succession #deuil #registre
+
+## v43 — Tableau de pointage (enfants égaux)
+**Identité visuelle :** tableau de pointage d'aréna, LED ambre, sirène.
+> Né hors mariage = hérite moins ? 🏒 Pointage final : ÉGALITÉ. Écris PROTÈGE 👇
+
+#enfants #egalite #heritage #famille #quebec
+
+## v44 — Carte de donneur (don d'organes)
+**Identité visuelle :** risographie rose fluo et bleu, cœur qui bat.
+> Tu veux donner tes organes ? ❤️ Dis-le officiellement. Écris PROTÈGE 👇
+
+#dondorganes #ramq #sauverdesvies #sante #famille
+
+## v45 — Pizza (marié sans enfant)
+**Identité visuelle :** pizza vue de dessus, parts qui se détachent, nappe à carreaux.
+> Marié, sans enfant, sans testament 🍕 Qui reçoit quelle part ? Écris PROTÈGE 👇
+
+#mariage #heritage #parents #testament #diaspora
+
+## v46 — Origami (héritage et divorce)
+**Identité visuelle :** papier plié, facettes triangulaires, fond crème.
+> Tu hérites… puis tu divorces. Ton ex prend la moitié ? 🦢 En général, non. Écris PROTÈGE 👇
+
+#divorce #heritage #patrimoinefamilial #mariage #donation
+
+## v47 — Plan d'architecte (changer de régime)
+**Identité visuelle :** plan bleu, traits techniques, tampon de révision.
+> Déjà mariés ? Votre régime n'est pas coulé dans le béton 📐 Écris PROTÈGE 👇
+
+#contratdemariage #regimematrimonial #mariage #couple #notaire
+
+## v48 — Vinyle (rente de conjoint survivant)
+**Identité visuelle :** platine vinyle, disque qui tourne, lounge violet.
+> Conjoint de fait 🎶 Ton conjoint décède… tu as droit à une rente ? Souvent oui. Écris PROTÈGE 👇
+
+#conjointdefait #retraitequebec #rente #veuvage #quebec
+
+## v49 — Bracelet de naissance (déclaration de naissance)
+**Identité visuelle :** maternité pastel, bracelet de bébé, formulaire.
+> Papa pas marié ? 👶🏾 Ta signature compte. Écris PROTÈGE 👇
+
+#papa #naissance #bebe #parents #conjointdefait
+
+## v50 — Machine à écrire (témoin du testament)
+**Identité visuelle :** machine à écrire ancienne, frappe, encre rouge.
+> Ton frère a signé comme témoin de ton testament ? ⌨️ Attention… Écris PROTÈGE 👇
+
+#testament #temoin #heritage #famille #notaire

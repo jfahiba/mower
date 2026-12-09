@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Miroir — testament conjoint interdit</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : écran partagé en miroir — moitié gauche ivoire, moitié droite noire, symétrie parfaite, Instrument Serif + Inter */
+
+#stage{background:linear-gradient(90deg,#f3eee4 50%,#111 50%);font-family:Inter,sans-serif;color:#111}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.half{position:absolute;top:0;bottom:0;width:540px;overflow:hidden}
+.L{left:0;color:#111}.R{right:0;color:#f3eee4}
+.doc{position:absolute;top:520px;width:380px;height:520px;border-radius:14px;padding:40px 34px;font:400 64px/1 'Instrument Serif';box-shadow:0 20px 40px rgba(0,0,0,.25);animation:fd .5s both}
+.doc i{display:block;height:14px;border-radius:7px;margin-top:26px;opacity:.35;background:currentColor}
+.L .doc{left:100px;background:#fff}.R .doc{right:100px;background:#222}
+.ttl{position:absolute;top:120px;left:40px;right:40px;text-align:center;font:400 104px/1 'Instrument Serif';mix-blend-mode:difference;color:#fff;animation:fd .5s both}
+.ban{position:absolute;top:620px;left:50%;margin-left:-330px;width:660px;height:300px;background:#d7261e;color:#fff;transform:rotate(-8deg);display:flex;align-items:center;justify-content:center;font:900 96px Inter;letter-spacing:.04em;box-shadow:0 20px 40px rgba(0,0,0,.4);animation:pp .35s cubic-bezier(.2,1.8,.4,1) both;z-index:4}
+.crack{position:absolute;top:0;bottom:0;left:534px;width:12px;background:#d7261e;transform-origin:top;animation:cr .6s both}
+@keyframes cr{from{transform:scaleY(0)}to{transform:none}}
+.lbl{position:absolute;top:1120px;width:540px;text-align:center;font:800 54px Inter;animation:fd .4s both}
+.big{position:absolute;top:640px;left:40px;right:40px;text-align:center;font:400 140px/1 'Instrument Serif';mix-blend-mode:difference;color:#fff;animation:pp .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#888;mix-blend-mode:difference}
+#cap{top:1460px;mix-blend-mode:difference}
+#cap .w{font:400 100px/1 'Instrument Serif';color:#fff}
+#cap .w.on{font-style:italic}
+.info{position:absolute;top:940px;left:60px;right:60px;background:#d7261e;color:#fff;border-radius:20px;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#fff;bottom:120px;mix-blend-mode:difference}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="1.2" data-vo="Un seul testament pour vous deux ? Au Québec, c'est interdit.">
+<div class="half L"><div class="doc">Testament<i></i><i></i><i></i><i style="width:60%"></i></div></div><div class="half R"><div class="doc">Testament<i></i><i></i><i></i><i style="width:60%"></i></div></div><div class="ttl">Un seul testament<br>pour vous deux ?</div><div class="ban" style="animation-delay:1.2s">INTERDIT</div>
+</section>
+<section class="scene" id="s1"  data-vo="Chacun doit faire le sien. Ils peuvent se ressembler, mais ils restent séparés.">
+<div class="half L"><div class="doc" style="animation-delay:.3s">Le sien<i></i><i></i><i></i><i style="width:60%"></i></div></div><div class="half R"><div class="doc" style="animation-delay:.5s">Le tien<i></i><i></i><i></i><i style="width:60%"></i></div></div><div class="crack" style="animation-delay:1.4s"></div><div class="lbl" style="left:0;animation-delay:3s">pareils ✓</div><div class="lbl" style="right:0;color:#f3eee4;animation-delay:3.6s">séparés ✓</div><div class="ttl">Chacun<br>le sien</div>
+</section>
+<section class="scene" id="s2"  data-vo="Deux personnes, deux testaments.">
+<div class="big" style="animation-delay:.2s">Deux<br>personnes.<br><i>Deux testaments.</i></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:220px;font-size:116px">Écris<br>« PROTÈGE »<br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Petites annonces — liquidateur peut refuser</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : page de petites annonces de journal — papier jaunâtre, colonnes serrées, annonce encadrée au marqueur rouge, Fraunces + IBM Plex Mono */
+
+#stage{background:#efe7d2;font-family:'IBM Plex Mono',monospace;color:#1d1a14}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.mast{position:absolute;top:80px;left:50px;right:50px;border-bottom:8px double #1d1a14;text-align:center;font:900 110px/1 Fraunces;padding-bottom:16px}
+.mast small{display:block;font:500 30px 'IBM Plex Mono';letter-spacing:.3em;margin-top:10px}
+.cols{position:absolute;top:300px;left:50px;right:50px;bottom:520px;columns:3;column-gap:30px;column-rule:2px solid #1d1a14;font:500 30px/1.35 'IBM Plex Mono';color:#5a5244}
+.cols p{margin-bottom:22px;break-inside:avoid}
+.ad{position:absolute;top:520px;left:120px;right:120px;background:#fffbe9;border:6px solid #1d1a14;padding:40px;font:600 50px/1.25 'IBM Plex Mono';box-shadow:0 20px 40px rgba(0,0,0,.25);animation:pp .4s cubic-bezier(.2,1.6,.4,1) both}
+.ad h3{font:900 76px/1 Fraunces;margin-bottom:20px}
+.ring{position:absolute;top:470px;left:70px;right:70px;height:520px;border:12px solid #d4241c;border-radius:50%;transform:rotate(-4deg);clip-path:inset(0 100% 0 0);animation:ri .8s ease-out both}
+@keyframes ri{to{clip-path:inset(0 0 0 0)}}
+.stamp{position:absolute;border:12px solid #d4241c;color:#d4241c;padding:20px 40px;font:900 110px/1 Fraunces;transform:rotate(-10deg);animation:st .35s cubic-bezier(.2,1.8,.4,1) both;background:rgba(239,231,210,.85)}
+@keyframes st{from{transform:scale(2.5) rotate(-10deg);opacity:0}to{transform:rotate(-10deg);opacity:1}}
+.note{position:absolute;font:900 64px/1.1 Fraunces;animation:fd .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px 'IBM Plex Mono';color:#6b6354}
+#cap{top:1440px}
+#cap .w{font:900 88px/1.05 Fraunces;color:#1d1a14}
+#cap .w.on{color:#d4241c}
+.info{position:absolute;top:960px;left:60px;right:60px;background:#fffbe9;border:6px solid #1d1a14;padding:40px;text-align:center;font:700 46px/1.55 'IBM Plex Mono';animation:pp .35s both 1.2s}
+.legal{color:#1d1a14;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.3" data-vo="On t'a nommé liquidateur. Tu es obligé ?">
+<div class="mast">LE QUOTIDIEN<small>PETITES ANNONCES</small></div><div class="cols"><p>À VENDRE : vélo, bon état. 80 $.</p><p>CHERCHE colocataire, Rosemont.</p><p>PERDU chat gris, répond à Mimi.</p><p>COURS de piano, tous niveaux.</p><p>À DONNER : sofa trois places.</p><p>À VENDRE : vélo, bon état. 80 $.</p><p>CHERCHE colocataire, Rosemont.</p><p>PERDU chat gris, répond à Mimi.</p><p>COURS de piano, tous niveaux.</p><p>À DONNER : sofa trois places.</p><p>À VENDRE : vélo, bon état. 80 $.</p><p>CHERCHE colocataire, Rosemont.</p><p>PERDU chat gris, répond à Mimi.</p><p>COURS de piano, tous niveaux.</p><p>À DONNER : sofa trois places.</p></div><div class="ad" style="animation-delay:.1s"><h3>POSTE OFFERT</h3>Liquidateur de succession.<br>Nommé : TOI.<br>Expérience : aucune.</div><div class="ring" style="animation-delay:.6s"></div><div class="note" style="top:1140px;left:60px;right:60px;text-align:center;color:#d4241c;animation-delay:1.4s">Tu es obligé ?</div>
+</section>
+<section class="scene" id="s1"  data-vo="Non. Tu peux refuser la charge. Et si tu acceptes, tes frais te sont remboursés.">
+<div class="mast">LE QUOTIDIEN<small>PETITES ANNONCES</small></div><div class="cols" style="opacity:.35"><p>À VENDRE : vélo, bon état. 80 $.</p><p>CHERCHE colocataire, Rosemont.</p><p>PERDU chat gris, répond à Mimi.</p><p>COURS de piano, tous niveaux.</p><p>À DONNER : sofa trois places.</p><p>À VENDRE : vélo, bon état. 80 $.</p><p>CHERCHE colocataire, Rosemont.</p><p>PERDU chat gris, répond à Mimi.</p><p>COURS de piano, tous niveaux.</p><p>À DONNER : sofa trois places.</p><p>À VENDRE : vélo, bon état. 80 $.</p><p>CHERCHE colocataire, Rosemont.</p><p>PERDU chat gris, répond à Mimi.</p><p>COURS de piano, tous niveaux.</p><p>À DONNER : sofa trois places.</p></div><div class="stamp" style="top:420px;left:170px;animation-delay:.2s">NON.</div><div class="note" style="top:700px;left:80px;right:80px;animation-delay:1s">Tu peux <span style="color:#d4241c">refuser</span> la charge.</div><div class="note" style="top:930px;left:80px;right:80px;animation-delay:3s">Si tu acceptes : tes frais sont <span style="color:#d4241c">remboursés</span> 🧾</div>
+</section>
+<section class="scene" id="s2"  data-vo="Parles-en avant d'accepter.">
+<div class="mast">LE QUOTIDIEN<small>PETITES ANNONCES</small></div><div class="ad" style="top:480px;text-align:center;animation-delay:.2s"><h3>AVIS</h3>Parles-en<br>AVANT<br>d'accepter.</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="mast">LE QUOTIDIEN<small>ÉDITION SPÉCIALE</small></div><div class="ad" style="top:330px;text-align:center"><h3>Écris « PROTÈGE »</h3>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

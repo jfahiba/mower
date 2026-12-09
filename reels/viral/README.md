@@ -30,5 +30,5 @@ Les coupes vont dans `vNN/cuts.json` : chaque coupe est placée sur la fenêtre 
 python3 build.py 1 2 3   # écrit out/vNN-<slug>.mp4
 ```
 
-## Lot 2 : v11–v30
+## Lots 2 et 3 : v11–v50
 Visuels et scripts prêts ; voix et MP4 à faire en janvier 2027 : voir `JANVIER.md`. Générateurs : `gen/` ; slugs : `slugs.json` ; légendes : `LEGENDES.md`.

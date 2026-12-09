@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Clés — résidence familiale</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : trousseau de clés en laiton sur cuir sombre, serrure, étiquette porte-clés, Fraunces + Inter */
+
+#stage{background:radial-gradient(900px 1200px at 50% 40%,#3a2a20,#120c08 80%);font-family:Inter,sans-serif;color:#f4e9d8}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.ring{position:absolute;top:300px;left:50%;margin-left:-160px;width:320px;height:320px;border-radius:50%;border:22px solid #c9a34a;box-shadow:0 0 0 4px #7d5e1e inset,0 20px 40px rgba(0,0,0,.6);transform-origin:50% 0;animation:sw 1.6s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.key{position:absolute;top:240px;left:120px;font-size:280px;transform-origin:50% 0;filter:drop-shadow(0 20px 20px rgba(0,0,0,.6))}
+.tagk{position:absolute;top:700px;left:50%;margin-left:-300px;width:600px;padding:40px;background:#f4e9d8;color:#2b1d14;border-radius:30px 30px 30px 30px;text-align:center;font:900 72px/1.05 Fraunces;box-shadow:0 30px 40px rgba(0,0,0,.5);transform:rotate(-4deg);animation:pp .4s both}
+.tagk small{display:block;font:700 34px Inter;letter-spacing:.2em;color:#9a6b2f;margin-bottom:14px}
+.sold{position:absolute;top:1080px;left:0;right:0;text-align:center;font:900 96px Fraunces;color:#ff5a4e;animation:pp .35s both}
+.lock{position:absolute;top:330px;left:50%;margin-left:-230px;width:460px;height:420px;border-radius:50px;background:linear-gradient(#d7b45e,#9a7428);box-shadow:0 30px 50px rgba(0,0,0,.6);animation:pp .4s both}
+.lock::before{content:"";position:absolute;top:-220px;left:80px;right:80px;height:280px;border:44px solid #b8bcc4;border-bottom:0;border-radius:150px 150px 0 0;z-index:-1}
+.lock::after{content:"";position:absolute;top:140px;left:50%;margin-left:-40px;width:80px;height:150px;background:#2b1d14;border-radius:40px 40px 10px 10px}
+.two{position:absolute;top:820px;left:60px;right:60px;text-align:center;font:900 84px/1.1 Fraunces;animation:fd .4s both}
+.two em{font-style:italic;color:#e7c46f}
+.big{position:absolute;top:520px;left:60px;right:60px;text-align:center;font:900 130px/1 Fraunces;animation:pp .4s both}
+.big em{font-style:italic;color:#e7c46f}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#a8927a}
+#cap{top:1440px}
+#cap .w{font:900 84px/1.05 Fraunces;color:#f4e9d8}
+#cap .w.on{color:#e7c46f}
+.info{position:absolute;top:940px;left:60px;right:60px;background:#f4e9d8;color:#2b1d14;border-radius:24px;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#f4e9d8;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="1.6" data-vo="La maison est à ton nom. Tu peux la vendre seul ?">
+<div class="ring"></div><div class="key" style="animation:sw 1.6s ease-in-out infinite alternate">🔑</div><div class="tagk" style="animation-delay:.2s"><small>MAISON</small>À MON NOM</div><div class="sold" style="animation-delay:1.6s">À VENDRE… seul ?</div>
+</section>
+<section class="scene" id="s1"  data-vo="Mariés : pas sans le consentement de ton époux, si c'est la résidence familiale. Même chose pour l'hypothéquer.">
+<div class="lock" style="animation-delay:.2s"></div><div class="two" style="animation-delay:.8s">Mariés :<br><em>consentement</em><br>de ton époux</div><div class="two" style="top:1180px;font-size:60px;animation-delay:3.4s">pour vendre 🏷️ · pour hypothéquer 🏦</div>
+</section>
+<section class="scene" id="s2"  data-vo="Elle protège toute la famille.">
+<div class="big" style="animation-delay:.2s">Elle protège<br><em>toute</em><br>la famille 🏡</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="big" style="top:220px;font-size:110px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

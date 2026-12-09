@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Bracelet de naissance — déclaration</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : maternité — bracelet d'hôpital pour bébé, fond pastel bleu et rose, formulaire de naissance, stylo, Caveat + Inter */
+
+#stage{background:linear-gradient(160deg,#cfe8ff,#ffe0ec);font-family:Inter,sans-serif;color:#23324a}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.band{position:absolute;top:500px;left:60px;right:60px;height:220px;background:#fff;border-radius:110px;box-shadow:0 20px 40px rgba(35,50,74,.18);display:flex;align-items:center;padding:0 60px;gap:30px;animation:pp .45s cubic-bezier(.2,1.6,.4,1) both}
+.band .snap{width:90px;height:90px;border-radius:50%;background:#ff8fb1;box-shadow:inset 0 -8px 0 rgba(0,0,0,.12)}
+.band .t{font:700 46px/1.2 Inter}.band .t b{display:block;font:400 64px Caveat;color:#2c6fd1}
+.baby{position:absolute;top:840px;left:0;right:0;text-align:center;font-size:220px;animation:pp .4s both}
+.ttl{position:absolute;top:150px;left:60px;right:60px;text-align:center;font:900 84px/1.05 Inter;letter-spacing:-.02em;animation:fd .4s both}
+.ttl em{font-style:normal;color:#2c6fd1}
+.form{position:absolute;top:420px;left:80px;right:80px;background:#fff;border-radius:24px;padding:50px;box-shadow:0 20px 40px rgba(35,50,74,.18);animation:fd .4s both}
+.form h4{font:800 46px Inter;color:#2c6fd1;margin-bottom:30px}
+.row{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #d6e2f2;padding:22px 0;font:600 44px Inter}
+.row b{font:400 70px Caveat;color:#23324a}
+.sigl{font:400 90px Caveat;color:#2c6fd1;clip-path:inset(0 100% 0 0);animation:wr 1.2s steps(14) both}
+@keyframes wr{to{clip-path:inset(0 0 0 0)}}
+.warn{position:absolute;top:1170px;left:80px;right:80px;background:#ff8fb1;color:#fff;border-radius:20px;padding:26px;text-align:center;font:800 46px/1.2 Inter;animation:fd .4s both}
+.big{position:absolute;top:600px;left:60px;right:60px;text-align:center;font:400 170px/1 Caveat;color:#2c6fd1;animation:pp .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#6a7c96}
+#cap{top:1440px}
+#cap .w{font:900 82px/1.05 Inter;color:#23324a;letter-spacing:-.02em}
+#cap .w.on{color:#2c6fd1}
+.info{position:absolute;top:940px;left:60px;right:60px;background:#fff;border-radius:24px;box-shadow:0 20px 40px rgba(35,50,74,.18);padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#23324a;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.15" data-vo="Papa pas marié ? Ta signature compte.">
+<div class="band"><div class="snap"></div><div class="t">BÉBÉ · née aujourd'hui<b>Père : ______ ?</b></div></div><div class="baby" style="animation-delay:.3s">👶🏾</div><div class="ttl" style="animation-delay:.9s">Papa pas marié ?<br><em>Ta signature compte.</em></div>
+</section>
+<section class="scene" id="s1"  data-vo="Si les parents ne sont pas mariés, le père doit signer la déclaration de naissance pour être inscrit comme parent.">
+<div class="ttl" style="font-size:72px">Parents <em>pas mariés</em></div><div class="form" style="animation-delay:.4s"><h4>Déclaration de naissance</h4><div class="row">Mère <b>✓ signé</b></div><div class="row">Père <span class="sigl" style="animation-delay:2.4s">Moussa D.</span></div></div><div class="warn" style="animation-delay:3.8s">Sans sa signature, il n'est pas inscrit comme parent</div>
+</section>
+<section class="scene" id="s2"  data-vo="Signe, dès la naissance.">
+<div class="big" style="animation-delay:.2s">Signe,<br>dès la<br>naissance ✍🏾</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="ttl" style="top:220px;font-size:110px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

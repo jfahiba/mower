@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Carte de donneur — don d'organes</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : affiche en risographie — rose fluo et bleu, trame décalée, cœur qui bat, carte de donneur, Archivo Black + Inter */
+
+#stage{background:#fff6ee;font-family:Inter,sans-serif;color:#1d3fcf}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.dots{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,72,176,.35) 2px,transparent 2.5px) 0 0/16px 16px}
+.heart{position:absolute;top:300px;left:50%;margin-left:-260px;width:520px;height:520px;animation:beat .8s ease-in-out infinite}
+.heart svg{width:100%;height:100%}
+.heart .a{fill:#ff48b0;mix-blend-mode:multiply}.heart .b{fill:#1d3fcf;mix-blend-mode:multiply;transform:translate(14px,10px)}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.12)}30%{transform:scale(.98)}45%{transform:scale(1.08)}}
+.ttl{position:absolute;top:120px;left:60px;right:60px;text-align:center;font:400 88px/1 'Archivo Black';color:#1d3fcf;text-shadow:6px 4px 0 #ff48b0;animation:fd .4s both}
+.card{position:absolute;top:880px;left:110px;right:110px;height:380px;background:#fff;border:6px solid #1d3fcf;border-radius:30px;padding:40px;font:800 50px/1.3 Inter;box-shadow:16px 12px 0 #ff48b0;animation:pp .4s both}
+.card .ck{display:inline-block;width:60px;height:60px;border:6px solid #1d3fcf;margin-right:16px;vertical-align:middle;text-align:center;line-height:44px;color:#ff48b0;font:900 60px/44px Inter}
+.reg{position:absolute;left:90px;right:90px;background:#1d3fcf;color:#fff;border-radius:24px;padding:34px;text-align:center;font:400 62px/1.1 'Archivo Black';box-shadow:12px 10px 0 #ff48b0;animation:fd .4s both}
+.big{position:absolute;top:880px;left:60px;right:60px;text-align:center;font:400 120px/1 'Archivo Black';color:#ff48b0;text-shadow:8px 6px 0 #1d3fcf;animation:pp .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px Inter;color:#1d3fcf}
+#cap{top:1440px}
+#cap .w{font:400 86px/1.05 'Archivo Black';color:#1d3fcf}
+#cap .w.on{color:#ff48b0}
+.info{position:absolute;top:960px;left:60px;right:60px;background:#fff;border:6px solid #1d3fcf;border-radius:24px;box-shadow:12px 10px 0 #ff48b0;padding:40px;text-align:center;font:800 46px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#1d3fcf;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="0.1" data-vo="Tu veux donner tes organes ? Dis-le officiellement.">
+<div class="dots"></div><div class="heart"><svg viewBox="0 0 100 100"><path class="b" d="M50 88 L12 50 A22 22 0 0 1 50 18 A22 22 0 0 1 88 50 Z"/><path class="a" d="M50 88 L12 50 A22 22 0 0 1 50 18 A22 22 0 0 1 88 50 Z"/></svg></div><div class="ttl" style="animation-delay:.6s">TU VEUX DONNER<br>TES ORGANES ?</div><div class="card" style="animation-delay:1.4s">DON D'ORGANES<br><span class="ck">✓</span>OUI<br><span style="font-size:36px">… dis-le officiellement</span></div>
+</section>
+<section class="scene" id="s1"  data-vo="Inscris ton consentement au registre de la RAMQ ou à celui de la Chambre des notaires. Et parles-en à tes proches.">
+<div class="dots"></div><div class="ttl">INSCRIS<br>TON CONSENTEMENT</div><div class="reg" style="top:420px;animation-delay:.8s">REGISTRE<br>RAMQ</div><div class="reg" style="top:700px;animation-delay:1.8s;background:#ff48b0">OU REGISTRE<br>CHAMBRE DES NOTAIRES</div><div class="reg" style="top:1000px;animation-delay:3.6s;background:#fff;color:#1d3fcf;border:6px solid #1d3fcf">+ parles-en à tes proches 💬</div>
+</section>
+<section class="scene" id="s2"  data-vo="Un oui qui sauve des vies.">
+<div class="dots"></div><div class="heart" style="top:260px"><svg viewBox="0 0 100 100"><path class="b" d="M50 88 L12 50 A22 22 0 0 1 50 18 A22 22 0 0 1 88 50 Z"/><path class="a" d="M50 88 L12 50 A22 22 0 0 1 50 18 A22 22 0 0 1 88 50 Z"/></svg></div><div class="big" style="animation-delay:.2s">UN OUI QUI<br>SAUVE DES VIES</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="dots"></div><div class="ttl" style="top:220px;font-size:116px">ÉCRIS<br>« PROTÈGE »<br>EN COMMENTAIRE</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

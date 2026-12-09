@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Bourse — REER et bénéficiaire</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : écran de courtage — fond bleu nuit, chandeliers verts et rouges, bandeau défilant, Inter + JetBrains Mono */
+
+#stage{background:linear-gradient(#06101f,#0b1c35);font-family:Inter,sans-serif;color:#e8eef7}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.grid{position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 120px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/120px 100%}
+.tk{position:absolute;top:110px;left:0;right:0;height:90px;background:#0f2748;border-block:2px solid #1e3d6b;overflow:hidden;white-space:nowrap;font:600 46px/90px 'JetBrains Mono'}
+.tk div{display:inline-block;animation:tk 8s linear infinite}
+@keyframes tk{to{transform:translateX(-50%)}}
+.tk span{margin-right:60px}.u{color:#22d37a}.d{color:#ff4d5e}
+.chart{position:absolute;left:60px;right:60px;top:300px;height:700px}
+.c{position:absolute;bottom:0;width:56px;border-radius:6px;transform-origin:bottom;animation:grow .3s both}
+.c::before{content:"";position:absolute;left:26px;width:4px;top:-40px;bottom:-40px;background:inherit;opacity:.7}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+.ttl{position:absolute;top:240px;left:60px;right:60px;font:900 92px/1.02 Inter;letter-spacing:-.02em;animation:fd .4s both}
+.ttl em{font-style:normal;color:#22d37a}
+.q{position:absolute;top:1060px;left:60px;right:60px;font:900 120px/1 Inter;color:#ffd23f;animation:pp .35s both}
+.form{position:absolute;top:580px;left:60px;width:440px;height:520px;border-radius:24px;background:#13294a;border:3px solid #2a4f86;padding:36px;font:600 40px/1.4 Inter;animation:fd .4s both}
+.form .x{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 300px Inter;color:#ff4d5e;animation:pp .3s both}
+.test{position:absolute;top:580px;right:60px;width:440px;height:520px;border-radius:24px;background:#0f3a2a;border:3px solid #22d37a;padding:36px;font:600 40px/1.4 Inter;animation:fd .4s both}
+.test b{display:block;font:900 200px/1 Inter;color:#22d37a;text-align:center;margin-top:30px}
+.lbl{font:800 34px 'JetBrains Mono';color:#8fb3e8;margin-bottom:20px}
+.alert{position:absolute;top:520px;left:80px;right:80px;border:6px solid #ffd23f;border-radius:30px;padding:50px;text-align:center;font:900 96px/1.05 Inter;color:#ffd23f;animation:pp .35s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px 'JetBrains Mono';color:#6f8fbf}
+#cap{top:1440px}
+#cap .w{font:900 86px/1.05 Inter;color:#fff;letter-spacing:-.02em}
+#cap .w.on{color:#22d37a}
+.info{position:absolute;top:960px;left:60px;right:60px;background:#13294a;border:3px solid #22d37a;border-radius:24px;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#e8eef7;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="1.2" data-vo="Ton REER a un bénéficiaire ? Au Québec, pas forcément.">
+<div class="grid"></div><div class="tk"><div><span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span></div></div><div class="chart"><div class="c" style="left:0px;height:200px;background:#22d37a;animation-delay:0.05s"></div><div class="c" style="left:80px;height:260px;background:#22d37a;animation-delay:0.12s"></div><div class="c" style="left:160px;height:230px;background:#ff4d5e;animation-delay:0.19s"></div><div class="c" style="left:240px;height:330px;background:#22d37a;animation-delay:0.26s"></div><div class="c" style="left:320px;height:380px;background:#22d37a;animation-delay:0.33s"></div><div class="c" style="left:400px;height:340px;background:#ff4d5e;animation-delay:0.40s"></div><div class="c" style="left:480px;height:450px;background:#22d37a;animation-delay:0.47s"></div><div class="c" style="left:560px;height:520px;background:#22d37a;animation-delay:0.54s"></div><div class="c" style="left:640px;height:480px;background:#ff4d5e;animation-delay:0.61s"></div><div class="c" style="left:720px;height:600px;background:#22d37a;animation-delay:0.68s"></div><div class="c" style="left:800px;height:650px;background:#22d37a;animation-delay:0.75s"></div><div class="c" style="left:880px;height:700px;background:#22d37a;animation-delay:0.82s"></div></div><div class="q" style="animation-delay:1.2s">BÉNÉFICIAIRE : ???</div>
+</section>
+<section class="scene" id="s1"  data-vo="Pour la plupart des REER et CELI en banque, la désignation se fait par testament, pas par un formulaire.">
+<div class="grid"></div><div class="ttl">REER · CELI <em>en banque</em><br>au Québec</div><div class="form" style="animation-delay:1s"><div class="lbl">FORMULAIRE</div>Bénéficiaire :<br>__________<div class="x" style="animation-delay:2.4s">✕</div></div><div class="test" style="animation-delay:3.4s"><div class="lbl">TESTAMENT</div>Désignation<b>✓</b></div>
+</section>
+<section class="scene" id="s2"  data-vo="Sauf les produits d'assurance. Vérifie le tien.">
+<div class="grid"></div><div class="alert" style="animation-delay:.2s">SAUF<br>PRODUITS<br>D'ASSURANCE</div><div class="q" style="top:1100px;font-size:84px;text-align:center;animation-delay:1.4s">Vérifie le tien 🔎</div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="grid"></div><div class="ttl" style="text-align:center;font-size:120px;top:220px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

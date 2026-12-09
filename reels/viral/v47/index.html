@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Plan d'architecte — changer de régime</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : plan d'architecte bleu — grille blanche fine, traits techniques, cotes, tampon de révision, JetBrains Mono + Oswald */
+
+#stage{background:#0f4c9c;font-family:'JetBrains Mono',monospace;color:#eaf2ff}
+@keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.grid{position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(rgba(255,255,255,.22) 2px,transparent 2px) 0 0/200px 200px,linear-gradient(90deg,rgba(255,255,255,.22) 2px,transparent 2px) 0 0/200px 200px}
+svg{position:absolute;inset:0}
+.dr{fill:none;stroke:#fff;stroke-width:8;stroke-dasharray:4000;stroke-dashoffset:4000;animation:dr 1.6s ease-out both}
+.th{stroke-width:4;stroke-dasharray:14 10;animation:none;stroke-dashoffset:0;opacity:.7}
+@keyframes dr{to{stroke-dashoffset:0}}
+.ttl{position:absolute;top:120px;left:60px;right:60px;font:700 92px/1.02 Oswald;text-transform:uppercase;animation:fd .4s both}
+.ttl em{font-style:normal;color:#ffd84d}
+.lbl{position:absolute;font:700 40px 'JetBrains Mono';background:#0f4c9c;padding:6px 14px;border:3px solid #fff;animation:fd .3s both}
+.stamp{position:absolute;border:10px solid #ffd84d;color:#ffd84d;padding:20px 34px;font:700 76px/1.05 Oswald;text-transform:uppercase;transform:rotate(-8deg);animation:st .35s cubic-bezier(.2,1.8,.4,1) both;background:rgba(15,76,156,.85)}
+@keyframes st{from{transform:scale(2.4) rotate(-8deg);opacity:0}to{transform:rotate(-8deg);opacity:1}}
+.cart{position:absolute;right:50px;bottom:520px;width:520px;border:4px solid #fff;font:500 30px/1.5 'JetBrains Mono';background:#0f4c9c}
+.cart div{border-top:2px solid #fff;padding:6px 16px}.cart div:first-child{border:0;font-weight:800}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px 'JetBrains Mono';color:#a9c6ef}
+#cap{top:1460px}
+#cap .w{font:700 92px/1.02 Oswald;color:#fff;text-transform:uppercase}
+#cap .w.on{color:#ffd84d}
+.info{position:absolute;top:960px;left:60px;right:60px;border:4px solid #fff;padding:40px;text-align:center;font:700 46px/1.55 'JetBrains Mono';background:#0f4c9c;animation:pp .35s both 1.2s}
+.legal{color:#fff;bottom:120px}
+
+</style></head><body><div id="stage">
+
+<section class="scene" id="s0" data-impact="1.2" data-vo="Déjà mariés ? Votre régime n'est pas coulé dans le béton.">
+<div class="grid"></div><svg viewBox="0 0 1080 1920"><path class="dr" d="M200 1100 V650 L540 400 L880 650 V1100 Z M440 1100 V880 H640 V1100"/><path class="dr th" d="M140 1180 H940 M140 1160 V1200 M940 1160 V1200"/></svg>
+<div class="lbl" style="top:1210px;left:420px;animation-delay:1s">RÉGIME : ???</div><div class="ttl">Déjà mariés ?</div><div class="stamp" style="top:640px;left:240px;animation-delay:1.2s">PAS COULÉ<br>DANS LE BÉTON</div>
+</section>
+<section class="scene" id="s1"  data-vo="Vous pouvez changer de régime matrimonial pendant le mariage, par contrat de mariage notarié.">
+<div class="grid"></div><svg viewBox="0 0 1080 1920"><path class="dr" d="M200 1100 V650 L540 400 L880 650 V1100 Z" style="opacity:.35"/><path class="dr" d="M200 1100 V650 H880 V1100 Z M200 650 L540 450 L880 650" style="stroke:#ffd84d;animation-delay:1.4s"/></svg>
+<div class="ttl">Changer de régime<br><em>pendant le mariage</em></div><div class="lbl" style="top:1140px;left:120px;animation-delay:3s;border-color:#ffd84d;color:#ffd84d">✎ par contrat de mariage notarié</div>
+</section>
+<section class="scene" id="s2"  data-vo="Le plan peut changer.">
+<div class="grid"></div><div class="stamp" style="top:620px;left:150px;font-size:110px;animation-delay:.2s">LE PLAN<br>PEUT CHANGER</div><div class="cart"><div>RÉVISION</div><div>v2 · chez le notaire</div><div>approuvé : vous deux</div></div>
+</section>
+<section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+<div class="grid"></div><div class="ttl" style="top:220px;font-size:116px;text-align:center">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>
