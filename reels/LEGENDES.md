@@ -77,9 +77,9 @@ Ton père décède avec des dettes ? En principe, tu n'en réponds que jusqu'à 
 Tu pars au pays avec ton enfant sans l'autre parent ? Prépare une lettre de consentement, idéalement signée devant notaire. ✈️
 `#voyage #lettredeconsentement #enfants`
 
-**18 · L'ex dans le testament**
-Séparés depuis 3 ans… et ton ex est encore ton héritier ? Après une rupture : nouveau testament, nouveaux bénéficiaires, nouveau mandat. 🔄
-`#separation #testament #conjointsdefait`
+**18 · Conjoints de fait : la rupture**
+Conjoints de fait et séparés ? Contrairement au divorce, la rupture n'annule rien dans ton testament : ton ex peut encore tout recevoir. Nouveau testament, nouveaux bénéficiaires, nouveau mandat. 🔄
+`#conjointsdefait #separation #testament`
 
 **19 · Le liquidateur**
 Tu es nommé liquidateur ? Voici tes premières étapes, et pourquoi il ne faut pas improviser. 📋

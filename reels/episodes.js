@@ -267,19 +267,19 @@ const EPISODES = [
       vo:"Destination, dates, coordonnées, et une signature devant notaire pour qu'elle soit reconnue facilement." }
   ]},
 // ───────────── 18
-{ n:18, slug:"ex-dans-le-testament", topic:"Après une rupture",
-  hook:{ icon:"heartbreak", anim:"split", l1:"Séparés depuis 3 ans.", l2:"Ton ex hérite encore.", stamp:"OUPS", cue:"liquidateur",
-    vo:"Séparés depuis trois ans. Mais ton ex est toujours ton héritier, et ton liquidateur." },
+{ n:18, slug:"ex-dans-le-testament", topic:"Conjoints de fait : la rupture",
+  hook:{ icon:"heartbreak", anim:"split", l1:"Conjoints de fait, séparés.", l2:"Ton ex hérite encore.", stamp:"OUPS", cue:"liquidateur",
+    vo:"Conjoints de fait, séparés depuis trois ans. Mais ton ex est toujours ton héritier, et ton liquidateur." },
   scenes:[
-    { type:"myth", cap:"La rupture <em>n'efface rien</em>.",
-      myth:"« On s'est séparés, mon testament est annulé. »", stamp:"FAUX", cue:"rien",
-      real:"Entre conjoints de fait, <b>la rupture ne change pas ton testament</b>. Ton ex peut tout recevoir.", cueReal:"Ton ex",
-      vo:"Conjoints de fait ? La rupture ne change rien à ton testament. Ton ex peut tout recevoir." },
-    { type:"checks", cap:"Le jour même, <em>si possible</em>.", label:"APRÈS UNE RUPTURE",
+    { type:"myth", cap:"Le divorce, <em>oui</em>. La rupture, <em>non</em>.",
+      myth:"« On s'est séparés, mon testament ne vaut plus pour mon ex. »", stamp:"FAUX", cue:"rien",
+      real:"Mariés, le divorce annule les legs à l'ex. <b>Entre conjoints de fait, la rupture ne change rien</b> : ton ex peut tout recevoir.", cueReal:"Ton ex",
+      vo:"Mariés, le divorce annule ce que tu laissais à ton ex. Mais entre conjoints de fait, la rupture ne change rien. Ton ex peut tout recevoir." },
+    { type:"checks", cap:"Le jour même, <em>si possible</em>.", label:"CONJOINTS DE FAIT QUI SE SÉPARENT",
       items:[ {h:"Nouveau testament", p:"", cue:"testament,"},
               {h:"Nouveaux bénéficiaires", p:"Assurances et placements.", cue:"bénéficiaires"},
               {h:"Nouveau mandat de protection", p:"", cue:"mandat"} ],
-      vo:"Après une rupture : nouveau testament, nouveaux bénéficiaires, nouveau mandat de protection." }
+      vo:"Tu te sépares de ton conjoint de fait ? Nouveau testament, nouveaux bénéficiaires, nouveau mandat de protection." }
   ]},
 // ───────────── 19
 { n:19, slug:"liquidateur", topic:"Le liquidateur",
