@@ -61,7 +61,7 @@ svg{position:absolute;inset:0}
 ('','<div class="grid"></div><div class="ttl" style="top:220px;font-size:116px;text-align:center">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">'+INFO+'</div>'+LEGAL),
 ])
 # ---------- v48 vinyle
-page(48,"Vinyle — rente de conjoint survivant","platine vinyle — disque noir qui tourne, étiquette orange, bras de lecture, ambiance lounge violette, Monoton + Inter","""
+page(48,"Vinyle — modifier son testament","platine vinyle — disque noir qui tourne, étiquette orange, bras de lecture, ambiance lounge violette, Monoton + Inter","""
 #stage{background:radial-gradient(900px 1200px at 50% 40%,#3b1f5c,#120820 80%);font-family:Inter,sans-serif;color:#fff}
 """+PP+"""
 .deck{position:absolute;top:360px;left:60px;right:60px;height:820px;border-radius:40px;background:linear-gradient(#2a2a30,#17171b);box-shadow:0 40px 80px rgba(0,0,0,.6)}
@@ -75,7 +75,7 @@ page(48,"Vinyle — rente de conjoint survivant","platine vinyle — disque noir
 .ttl{position:absolute;top:110px;left:40px;right:40px;text-align:center;font:400 84px/1.15 Monoton;word-spacing:.35em;color:#ffb36b;text-shadow:0 0 20px #ff7a1a;animation:fd .5s both}
 .track{position:absolute;left:80px;right:80px;background:rgba(255,255,255,.08);border-left:10px solid #ff7a1a;padding:24px 34px;font:700 52px/1.2 Inter;animation:fd .4s both}
 .track small{display:block;font:500 36px Inter;color:#d6c3ef}
-.big{position:absolute;top:1240px;left:40px;right:40px;text-align:center;font:400 100px/1.1 Monoton;word-spacing:.35em;color:#ffb36b;text-shadow:0 0 20px #ff7a1a;animation:pp .4s both}
+.big{position:absolute;top:1150px;left:40px;right:40px;text-align:center;font:400 92px/1.1 Monoton;word-spacing:.35em;color:#ffb36b;text-shadow:0 0 20px #ff7a1a;animation:pp .4s both}
 #sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#b9a3d6}
 #cap{top:1440px}
 #cap .w{font:900 84px/1.05 Inter;color:#fff}
@@ -83,9 +83,9 @@ page(48,"Vinyle — rente de conjoint survivant","platine vinyle — disque noir
 .info{position:absolute;top:960px;left:60px;right:60px;background:#2a2a30;border:4px solid #ff7a1a;border-radius:24px;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
 .legal{color:#fff;bottom:120px}
 """,[
-('data-impact="0.8"','<div class="deck"><div class="rec"><div class="lab">FACE A<br>Conjoint<br>de fait</div></div><div class="arm"></div></div><div class="ttl" style="animation-delay:.9s">une rente ?</div>'),
-('','<div class="ttl">souvent oui</div><div class="track" style="top:420px;animation-delay:.5s">♪ 01 · Rente de conjoint survivant<small>Retraite Québec</small></div><div class="track" style="top:680px;animation-delay:2.4s">♪ 02 · 3 ans de vie commune<small>ou…</small></div><div class="track" style="top:940px;animation-delay:3.8s">♪ 03 · 1 an avec un enfant<small>👶🏾</small></div>'),
-('','<div class="deck" style="top:300px;height:820px"><div class="rec"><div class="lab">FAIS LA<br>DEMANDE</div></div><div class="arm" style="animation:none;transform:rotate(18deg)"></div></div><div class="big" style="animation-delay:.3s">fais la demande</div>'),
+('data-impact="0.8"','<div class="deck"><div class="rec"><div class="lab">TESTAMENT<br>version<br>2015</div></div><div class="arm"></div></div><div class="ttl" style="animation-delay:.9s">pas gravé<br>pour toujours</div>'),
+('','<div class="ttl">tant que tu es apte</div><div class="track" style="top:420px;animation-delay:.5s">♪ 01 · Le modifier<small>nouveau bébé, séparation…</small></div><div class="track" style="top:680px;animation-delay:2s">♪ 02 · En faire un nouveau<small>une nouvelle version</small></div><div class="track" style="top:940px;animation-delay:3.4s">♪ 03 · À tout moment<small>⏱️</small></div>'),
+('','<div class="deck" style="top:300px;height:820px"><div class="rec"><div class="lab">NOUVELLE<br>VERSION</div></div><div class="arm" style="animation:none;transform:rotate(18deg)"></div></div><div class="big" style="animation-delay:.3s">change de disque</div>'),
 ('','<div class="ttl" style="top:220px;font-size:96px">écris<br>« protège »<br>en commentaire</div><div class="info">'+INFO+'</div>'+LEGAL),
 ])
 # ---------- v49 bracelet de naissance

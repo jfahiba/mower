@@ -82,7 +82,7 @@ page(12,"Swipe — convention de vie commune","appli de rencontre (générique) 
 ('','''<div class="cta">Écris<br>« PROTÈGE »<br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div>'''+LEGAL),
 ],sig="Lexia Notaires")
 # ---------- v13 dominos
-dom="".join(f'<div class="d" style="left:{60+k*100}px;animation-delay:{0.15+k*0.11:.2f}s"><span>{t}</span></div>' for k,t in enumerate(["MAISON","BANQUE","IMPÔTS","DETTES","AUTO","COMPTES","BIENS","FAMILLE","CHICANE","?"]))
+dom="".join(f'<div class="d" style="left:{60+k*100}px;animation-delay:{0.15+k*0.11:.2f}s"><span>{t}</span></div>' for k,t in enumerate(["MAISON","PAPIERS","IMPÔTS","DETTES","AUTO","MEUBLES","BIENS","FAMILLE","CHICANE","?"]))
 page(13,"Dominos — liquidateur","dominos sur table de bois sombre — ivoire, noir, points rouges, chute en cascade, Archivo Black + Space Grotesk","""
 #stage{background:radial-gradient(900px 700px at 50% 40%,#5a3a24,#1d120b 75%);font-family:'Space Grotesk',sans-serif;color:#f4ecdf}
 .table{position:absolute;left:0;right:0;top:980px;height:30px;background:#3a2516;box-shadow:0 10px 30px #000}

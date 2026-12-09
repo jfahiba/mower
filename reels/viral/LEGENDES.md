@@ -254,17 +254,17 @@ Hashtags de base, larges et de niche, à combiner avec ceux de chaque vidéo :
 ---
 # Lot 3 (v31–v50) : voix prévues en janvier 2027
 
-## v31 — BD pop art (assurance-vie et ex)
-**Identité visuelle :** bande dessinée pop art, trame de points, BAM !.
-> BAM 💥 Tu t'es séparé… et ton ex touche ton assurance-vie ? Vérifie tes bénéficiaires AUJOURD'HUI. Écris PROTÈGE 👇
+## v31 — BD pop art (convention d'indivision)
+**Identité visuelle :** bande dessinée pop art, trame de points, CRAC !.
+> CRAC 💥 Vous avez acheté à deux, sans être mariés… et ça casse. Qui garde la maison ? Écris PROTÈGE 👇
 
-#assurancevie #conjointdefait #separation #beneficiaire #quebec
+#conjointdefait #achatmaison #couple #conventiondindivision #quebec
 
-## v32 — Bourse (REER et bénéficiaire)
-**Identité visuelle :** écran de courtage bleu nuit, chandeliers, bandeau défilant.
-> Ton REER a un bénéficiaire ? 📈 Au Québec… pas forcément. Écris PROTÈGE 👇
+## v32 — Boîte-cadeau (donation par acte notarié)
+**Identité visuelle :** boîte-cadeau rayée rouge et blanc, ruban doré, confettis.
+> Donner ta maison à ton enfant 🎁 … avec une simple lettre ? Elle ne vaudrait rien. Écris PROTÈGE 👇
 
-#reer #celi #beneficiaire #finances #testament
+#donation #maison #parents #enfants #notaire
 
 ## v33 — Blocs de construction (administrateur pour mineur)
 **Identité visuelle :** blocs en plastique couleurs primaires qui s'empilent.
@@ -278,11 +278,11 @@ Hashtags de base, larges et de niche, à combiner avec ceux de chaque vidéo :
 
 #residencefamiliale #maison #mariage #immobilier #droitquebecois
 
-## v35 — Guichet automatique (procuration ou mandat)
-**Identité visuelle :** écran de guichet bleu pixelisé, « opération refusée ».
-> J'ai une procuration à la banque, c'est assez ? 🏧 OPÉRATION REFUSÉE. Écris PROTÈGE 👇
+## v35 — Pancarte « À vendre » (premier achat)
+**Identité visuelle :** pelouse, maison en aplats, pancarte qui passe à « VENDU ».
+> Ta première maison au Québec 🏡 Ce que le notaire vérifie AVANT les clés. Écris PROTÈGE 👇
 
-#procuration #mandatdeprotection #banque #inaptitude #famille
+#premieremaison #achatmaison #immigrantquebec #notaire #immobilier
 
 ## v36 — Plan de métro (biens à l'étranger)
 **Identité visuelle :** plan de métro, lignes colorées, stations.
@@ -356,11 +356,11 @@ Hashtags de base, larges et de niche, à combiner avec ceux de chaque vidéo :
 
 #contratdemariage #regimematrimonial #mariage #couple #notaire
 
-## v48 — Vinyle (rente de conjoint survivant)
+## v48 — Vinyle (modifier son testament)
 **Identité visuelle :** platine vinyle, disque qui tourne, lounge violet.
-> Conjoint de fait 🎶 Ton conjoint décède… tu as droit à une rente ? Souvent oui. Écris PROTÈGE 👇
+> Ton testament n'est pas gravé pour toujours 🎶 Change de disque quand ta vie change. Écris PROTÈGE 👇
 
-#conjointdefait #retraitequebec #rente #veuvage #quebec
+#testament #miseajour #changementdevie #famille #notaire
 
 ## v49 — Bracelet de naissance (déclaration de naissance)
 **Identité visuelle :** maternité pastel, bracelet de bébé, formulaire.

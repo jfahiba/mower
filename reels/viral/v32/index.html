@@ -1,47 +1,48 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Bourse — REER et bénéficiaire</title>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Cadeau — donation par acte notarié</title>
 <link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
 <style>
-/* IDENTITÉ : écran de courtage — fond bleu nuit, chandeliers verts et rouges, bandeau défilant, Inter + JetBrains Mono */
+/* IDENTITÉ : boîte-cadeau — papier rayé rouge et blanc, gros ruban doré, couvercle qui saute, confettis, Fraunces + Inter */
 
-#stage{background:linear-gradient(#06101f,#0b1c35);font-family:Inter,sans-serif;color:#e8eef7}
+#stage{background:#fdf2e4;font-family:Inter,sans-serif;color:#3a1416}
 @keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
-.grid{position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 120px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/120px 100%}
-.tk{position:absolute;top:110px;left:0;right:0;height:90px;background:#0f2748;border-block:2px solid #1e3d6b;overflow:hidden;white-space:nowrap;font:600 46px/90px 'JetBrains Mono'}
-.tk div{display:inline-block;animation:tk 8s linear infinite}
-@keyframes tk{to{transform:translateX(-50%)}}
-.tk span{margin-right:60px}.u{color:#22d37a}.d{color:#ff4d5e}
-.chart{position:absolute;left:60px;right:60px;top:300px;height:700px}
-.c{position:absolute;bottom:0;width:56px;border-radius:6px;transform-origin:bottom;animation:grow .3s both}
-.c::before{content:"";position:absolute;left:26px;width:4px;top:-40px;bottom:-40px;background:inherit;opacity:.7}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-.ttl{position:absolute;top:240px;left:60px;right:60px;font:900 92px/1.02 Inter;letter-spacing:-.02em;animation:fd .4s both}
-.ttl em{font-style:normal;color:#22d37a}
-.q{position:absolute;top:1060px;left:60px;right:60px;font:900 120px/1 Inter;color:#ffd23f;animation:pp .35s both}
-.form{position:absolute;top:580px;left:60px;width:440px;height:520px;border-radius:24px;background:#13294a;border:3px solid #2a4f86;padding:36px;font:600 40px/1.4 Inter;animation:fd .4s both}
-.form .x{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 300px Inter;color:#ff4d5e;animation:pp .3s both}
-.test{position:absolute;top:580px;right:60px;width:440px;height:520px;border-radius:24px;background:#0f3a2a;border:3px solid #22d37a;padding:36px;font:600 40px/1.4 Inter;animation:fd .4s both}
-.test b{display:block;font:900 200px/1 Inter;color:#22d37a;text-align:center;margin-top:30px}
-.lbl{font:800 34px 'JetBrains Mono';color:#8fb3e8;margin-bottom:20px}
-.alert{position:absolute;top:520px;left:80px;right:80px;border:6px solid #ffd23f;border-radius:30px;padding:50px;text-align:center;font:900 96px/1.05 Inter;color:#ffd23f;animation:pp .35s both}
-#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px 'JetBrains Mono';color:#6f8fbf}
+.gift{position:absolute;top:840px;left:50%;margin-left:-300px;width:600px;height:500px;background:repeating-linear-gradient(45deg,#d7263d 0 40px,#fff 40px 80px);border-radius:16px;box-shadow:0 30px 50px rgba(58,20,22,.3);animation:pp .4s cubic-bezier(.2,1.6,.4,1) both}
+.gift::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:90px;margin-left:-45px;background:#f2b705}
+.lid{position:absolute;top:-110px;left:-30px;right:-30px;height:130px;background:repeating-linear-gradient(45deg,#b81d31 0 40px,#f5f5f5 40px 80px);border-radius:16px;box-shadow:0 10px 0 rgba(0,0,0,.1);animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.lid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:90px;margin-left:-45px;background:#f2b705}
+.lid::after{content:"🎀";position:absolute;top:-150px;left:50%;margin-left:-90px;font-size:180px}
+@keyframes pop{0%{transform:none}50%{transform:translateY(-260px) rotate(-14deg)}100%{transform:translateY(-200px) rotate(-10deg)}}
+.house{position:absolute;top:640px;left:0;right:0;text-align:center;font-size:220px;animation:fd .5s both}
+.conf i{position:absolute;width:24px;height:40px;animation:cf 1.4s ease-out both}
+@keyframes cf{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+.ttl{position:absolute;top:140px;left:60px;right:60px;text-align:center;font:900 88px/1.05 Fraunces;animation:fd .4s both}
+.ttl em{font-style:italic;color:#d7263d}
+.letter{position:absolute;top:1160px;left:200px;right:200px;background:#fff;border:4px dashed #b9a28a;padding:24px;text-align:center;font:400 54px Caveat;color:#7a6a5a;transform:rotate(-4deg);animation:fd .4s both}
+.x{position:absolute;top:1120px;left:0;right:0;text-align:center;font:900 200px/1 Inter;color:#d7263d;animation:pp .3s both}
+.acte{position:absolute;top:440px;left:120px;right:120px;background:#fff;border-radius:16px;box-shadow:0 30px 50px rgba(58,20,22,.2);padding:60px 50px;text-align:center;font:900 76px/1.1 Fraunces;animation:fd .4s both}
+.acte small{display:block;font:700 34px Inter;letter-spacing:.2em;color:#b9a28a;margin-bottom:24px}
+.seal{position:absolute;top:900px;left:50%;margin-left:-130px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#e0485a,#9e1626);display:flex;align-items:center;justify-content:center;font:900 54px/1 Inter;color:#fff;text-align:center;box-shadow:0 14px 24px rgba(0,0,0,.3);animation:st .35s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes st{from{transform:scale(2.4) rotate(-20deg);opacity:0}to{transform:rotate(-8deg);opacity:1}}
+.big{position:absolute;top:620px;left:60px;right:60px;text-align:center;font:900 140px/1 Fraunces;animation:pp .4s both}
+.big em{font-style:italic;color:#d7263d}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#9a7d6a}
 #cap{top:1440px}
-#cap .w{font:900 86px/1.05 Inter;color:#fff;letter-spacing:-.02em}
-#cap .w.on{color:#22d37a}
-.info{position:absolute;top:960px;left:60px;right:60px;background:#13294a;border:3px solid #22d37a;border-radius:24px;padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
-.legal{color:#e8eef7;bottom:120px}
+#cap .w{font:900 86px/1.05 Fraunces;color:#3a1416}
+#cap .w.on{color:#d7263d;font-style:italic}
+.info{position:absolute;top:940px;left:60px;right:60px;background:#fff;border-radius:24px;box-shadow:0 20px 40px rgba(58,20,22,.15);padding:40px;text-align:center;font:700 48px/1.55 Inter;animation:pp .35s both 1.2s}
+.legal{color:#3a1416;bottom:120px}
 
 </style></head><body><div id="stage">
 
-<section class="scene" id="s0" data-impact="1.2" data-vo="Ton REER a un bénéficiaire ? Au Québec, pas forcément.">
-<div class="grid"></div><div class="tk"><div><span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span> <span>REER <b class='u'>▲ 4,2 %</b></span> <span>CELI <b class='u'>▲ 2,8 %</b></span> <span>FERR <b class='d'>▼ 0,6 %</b></span> <span>CRI <b class='u'>▲ 1,1 %</b></span></div></div><div class="chart"><div class="c" style="left:0px;height:200px;background:#22d37a;animation-delay:0.05s"></div><div class="c" style="left:80px;height:260px;background:#22d37a;animation-delay:0.12s"></div><div class="c" style="left:160px;height:230px;background:#ff4d5e;animation-delay:0.19s"></div><div class="c" style="left:240px;height:330px;background:#22d37a;animation-delay:0.26s"></div><div class="c" style="left:320px;height:380px;background:#22d37a;animation-delay:0.33s"></div><div class="c" style="left:400px;height:340px;background:#ff4d5e;animation-delay:0.40s"></div><div class="c" style="left:480px;height:450px;background:#22d37a;animation-delay:0.47s"></div><div class="c" style="left:560px;height:520px;background:#22d37a;animation-delay:0.54s"></div><div class="c" style="left:640px;height:480px;background:#ff4d5e;animation-delay:0.61s"></div><div class="c" style="left:720px;height:600px;background:#22d37a;animation-delay:0.68s"></div><div class="c" style="left:800px;height:650px;background:#22d37a;animation-delay:0.75s"></div><div class="c" style="left:880px;height:700px;background:#22d37a;animation-delay:0.82s"></div></div><div class="q" style="animation-delay:1.2s">BÉNÉFICIAIRE : ???</div>
+<section class="scene" id="s0" data-impact="0.5" data-vo="Tu veux donner ta maison à ton enfant ? Pas avec une simple lettre.">
+<div class="house" style="animation-delay:.6s">🏡</div><div class="gift"><div class="lid" style="animation-delay:.4s"></div></div><div class="conf"><i style="left:480px;top:820px;background:#d7263d;--x:-300px;--y:-400px;animation-delay:.5s"></i><i style="left:540px;top:820px;background:#f2b705;--x:-100px;--y:-500px;animation-delay:.5s"></i><i style="left:560px;top:820px;background:#2e86ab;--x:150px;--y:-480px;animation-delay:.5s"></i><i style="left:600px;top:820px;background:#d7263d;--x:320px;--y:-360px;animation-delay:.5s"></i><i style="left:520px;top:820px;background:#f2b705;--x:260px;--y:-200px;animation-delay:.5s"></i><i style="left:500px;top:820px;background:#2e86ab;--x:-260px;--y:-180px;animation-delay:.5s"></i></div><div class="ttl" style="animation-delay:1s">Donner ta maison<br><em>à ton enfant ?</em></div>
 </section>
-<section class="scene" id="s1"  data-vo="Pour la plupart des REER et CELI en banque, la désignation se fait par testament, pas par un formulaire.">
-<div class="grid"></div><div class="ttl">REER · CELI <em>en banque</em><br>au Québec</div><div class="form" style="animation-delay:1s"><div class="lbl">FORMULAIRE</div>Bénéficiaire :<br>__________<div class="x" style="animation-delay:2.4s">✕</div></div><div class="test" style="animation-delay:3.4s"><div class="lbl">TESTAMENT</div>Désignation<b>✓</b></div>
+<section class="scene" id="s1"  data-vo="Au Québec, la donation d'un immeuble doit être faite par acte notarié.">
+<div class="acte" style="animation-delay:.3s"><small>AU QUÉBEC</small>Donation<br>d'un immeuble</div><div class="seal" style="animation-delay:2.2s">ACTE<br>NOTARIÉ</div><div class="letter" style="top:1250px;animation-delay:1.2s">simple lettre ✕</div>
 </section>
-<section class="scene" id="s2"  data-vo="Sauf les produits d'assurance. Vérifie le tien.">
-<div class="grid"></div><div class="alert" style="animation-delay:.2s">SAUF<br>PRODUITS<br>D'ASSURANCE</div><div class="q" style="top:1100px;font-size:84px;text-align:center;animation-delay:1.4s">Vérifie le tien 🔎</div>
+<section class="scene" id="s2"  data-vo="Sinon, elle ne vaut rien.">
+<div class="big" style="animation-delay:.2s">Sinon,<br><em>elle ne<br>vaut rien.</em></div>
 </section>
 <section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
-<div class="grid"></div><div class="ttl" style="text-align:center;font-size:120px;top:220px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+<div class="ttl" style="top:220px;font-size:116px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
 </section>
 </div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

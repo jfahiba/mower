@@ -1,40 +1,46 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Guichet — procuration vs mandat</title>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Pancarte — premier achat de maison</title>
 <link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
 <style>
-/* IDENTITÉ : écran de guichet automatique générique — boutons latéraux, écran bleu pixelisé, clavier, VT323 + Inter */
+/* IDENTITÉ : pancarte immobilière plantée dans la pelouse — « À VENDRE » qui bascule en « VENDU », ciel bleu, maison en aplats, Bebas Neue + Inter */
 
-#stage{background:linear-gradient(#5d6670,#2e343a);font-family:Inter,sans-serif;color:#fff}
+#stage{background:linear-gradient(#8fd3ff 0 62%,#5cbf5a 62%);font-family:Inter,sans-serif;color:#1b2a3a}
 @keyframes pp{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}@keyframes fd{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
-.atm{position:absolute;top:120px;left:50px;right:50px;bottom:470px;background:linear-gradient(#3a4148,#20252a);border-radius:40px;box-shadow:inset 0 4px 0 rgba(255,255,255,.15),0 30px 60px rgba(0,0,0,.5)}
-.scr{position:absolute;top:70px;left:130px;right:130px;height:900px;background:#0d3fa6;border:14px solid #111;border-radius:16px;box-shadow:inset 0 0 60px rgba(0,0,0,.5);padding:50px 40px;font:400 70px/1.1 VT323;overflow:hidden}
-.scr::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(rgba(0,0,0,.15) 0 3px,transparent 3px 6px)}
-.btn{position:absolute;width:80px;height:70px;background:#c9ced4;border-radius:10px;box-shadow:inset 0 -8px 0 #8b9198}
-.opt{display:flex;justify-content:space-between;background:#fff;color:#0d3fa6;padding:14px 24px;margin-top:34px;font:400 64px VT323;animation:fd .3s both}
-.opt.sel{background:#ffd23f}
-.hd{font:400 84px VT323;text-align:center;color:#ffd23f}
-.err{position:absolute;inset:0;background:#b3001b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:400 96px/1.05 VT323;animation:pp .3s steps(3) both}
-.slot{position:absolute;bottom:60px;left:200px;right:200px;height:40px;background:#111;border-radius:20px}
-.card{position:absolute;bottom:80px;left:50%;margin-left:-170px;width:340px;height:210px;border-radius:20px;background:linear-gradient(135deg,#ffd23f,#e09a00);animation:ins .6s both}
-@keyframes ins{from{transform:translateY(200px)}to{transform:none}}
-#sig{bottom:60px;left:0;right:0;text-align:center;font:600 28px Inter;color:#c9ced4}
-#cap{top:1490px}
-#cap .w{font:400 104px/1 VT323;color:#fff}
+.sun{position:absolute;top:120px;right:120px;width:180px;height:180px;border-radius:50%;background:#ffd23f;box-shadow:0 0 80px #ffd23f}
+.house{position:absolute;top:420px;left:520px;width:440px;height:360px;background:#f4ede1;box-shadow:0 20px 0 rgba(0,0,0,.08)}
+.house::before{content:"";position:absolute;top:-200px;left:-40px;right:-40px;height:200px;background:#c0392b;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.house::after{content:"";position:absolute;bottom:0;left:170px;width:100px;height:170px;background:#7a4a2a}
+.win{position:absolute;top:60px;width:90px;height:90px;background:#8fd3ff;border:8px solid #fff}
+.post{position:absolute;top:640px;left:200px;width:26px;height:560px;background:#7a4a2a}
+.sign{position:absolute;top:660px;left:70px;width:440px;height:280px;background:#fff;border:12px solid #d7263d;border-radius:16px;display:flex;align-items:center;justify-content:center;flex-direction:column;font:400 110px/1 'Bebas Neue';color:#d7263d;transform-origin:50% 0;box-shadow:0 20px 30px rgba(0,0,0,.2);animation:sw 1.6s ease-in-out infinite alternate}
+.sign small{font:700 30px Inter;color:#1b2a3a;letter-spacing:.1em}
+@keyframes sw{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.sold{position:absolute;top:720px;left:60px;width:460px;background:#1b2a3a;color:#ffd23f;text-align:center;font:400 110px/1.1 'Bebas Neue';transform:rotate(-12deg);animation:st .35s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes st{from{transform:scale(2.4) rotate(-12deg);opacity:0}to{transform:rotate(-12deg);opacity:1}}
+.ttl{position:absolute;top:120px;left:60px;right:300px;font:400 104px/1 'Bebas Neue';color:#1b2a3a;animation:fd .4s both}
+.ttl em{font-style:normal;color:#d7263d}
+.chk{position:absolute;left:60px;right:60px;background:#fff;border-radius:20px;padding:26px 34px;font:800 48px/1.2 Inter;box-shadow:0 12px 0 rgba(0,0,0,.12);animation:fd .4s both}
+.chk b{color:#2e9e4f;margin-right:16px}
+.big{position:absolute;top:520px;left:60px;right:60px;text-align:center;font:400 170px/1 'Bebas Neue';color:#1b2a3a;animation:pp .4s both}
+.big em{font-style:normal;color:#d7263d}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 28px Inter;color:#1b4a1a}
+#cap{top:1440px}
+#cap .w{font:400 104px/1 'Bebas Neue';color:#fff;text-shadow:0 6px 0 rgba(0,0,0,.35)}
 #cap .w.on{color:#ffd23f}
-.info{position:absolute;top:960px;left:60px;right:60px;background:#0d3fa6;border:8px solid #111;border-radius:20px;padding:40px;text-align:center;font:400 66px/1.3 VT323;animation:pp .35s both 1.2s}
-.legal{color:#fff;bottom:120px}
+.info{position:absolute;top:960px;left:60px;right:60px;background:#fff;border-radius:24px;padding:40px;text-align:center;font:700 48px/1.55 Inter;box-shadow:0 12px 0 rgba(0,0,0,.12);animation:pp .35s both 1.2s}
+.legal{color:#1b2a3a;bottom:120px}
 
 </style></head><body><div id="stage">
 
-<section class="scene" id="s0" data-impact="1.3" data-vo="J'ai une procuration à la banque. C'est assez ?">
-<div class="atm"><div class="btn" style="left:30px;top:300px"></div><div class="btn" style="right:30px;top:300px"></div><div class="btn" style="left:30px;top:430px"></div><div class="btn" style="right:30px;top:430px"></div><div class="btn" style="left:30px;top:560px"></div><div class="btn" style="right:30px;top:560px"></div><div class="btn" style="left:30px;top:690px"></div><div class="btn" style="right:30px;top:690px"></div><div class="scr"><div class="hd">BIENVENUE</div><div class="opt" style="animation-delay:.3s">PROCURATION <span>✓</span></div><div class="opt sel" style="animation-delay:.6s">C'EST ASSEZ ? <span>?</span></div><div class="err" style="animation-delay:1.3s">⚠<br>OPÉRATION<br>REFUSÉE</div></div></div>
+<section class="scene" id="s0" data-impact="1.3" data-vo="Ta première maison au Québec ? Le notaire passe avant les clés.">
+<div class="sun"></div><div class="house"><div class="win" style="left:50px"></div><div class="win" style="right:50px"></div></div><div class="post"></div><div class="sign">À VENDRE<small>PREMIÈRE MAISON</small></div><div class="sold" style="animation-delay:1.3s">VENDU !</div><div class="ttl">Ta première<br><em>maison ?</em></div>
 </section>
-<section class="scene" id="s1"  data-vo="Non. Si tu deviens inapte, elle peut ne plus suffire. Le mandat de protection, lui, est fait pour ça.">
-<div class="atm"><div class="scr"><div class="hd">SI TU DEVIENS INAPTE</div><div class="opt" style="animation-delay:.4s">PROCURATION <span style="color:#b3001b">✕</span></div><div class="opt" style="animation-delay:1.2s">PEUT NE PLUS <span></span></div><div class="opt" style="animation-delay:1.6s">SUFFIRE <span></span></div><div class="opt sel" style="animation-delay:3.2s">MANDAT DE <span></span></div><div class="opt sel" style="animation-delay:3.4s">PROTECTION <span>✓</span></div></div></div>
+<section class="scene" id="s1"  data-vo="Il vérifie que le vendeur est bien le propriétaire, qu'il n'y a pas de mauvaise surprise au registre foncier, puis il publie ton acte de vente.">
+<div class="sun"></div><div class="ttl" style="right:60px">Le notaire<br><em>vérifie avant les clés</em></div><div class="chk" style="top:520px;animation-delay:.8s"><b>✓</b>Le vendeur est bien le propriétaire</div><div class="chk" style="top:720px;animation-delay:2.6s"><b>✓</b>Pas de mauvaise surprise au registre foncier</div><div class="chk" style="top:980px;animation-delay:4.6s"><b>✓</b>Il publie ton acte de vente</div>
 </section>
-<section class="scene" id="s2"  data-vo="Les deux ont leur rôle.">
-<div class="atm"><div class="scr"><div class="hd" style="margin-top:200px;font-size:120px">LES DEUX<br>ONT LEUR<br>RÔLE</div></div><div class="slot"></div><div class="card" style="animation-delay:.3s"></div></div>
+<section class="scene" id="s2"  data-vo="Ta maison, bien à toi.">
+<div class="sun"></div><div class="big" style="animation-delay:.2s">Ta maison,<br><em>bien à toi</em> 🔑</div>
 </section>
 <section class="scene" id="s3" data-nocap  data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
-<div class="atm" style="bottom:1000px"><div class="scr" style="height:620px"><div class="hd" style="font-size:100px;margin-top:40px">ÉCRIS<br>« PROTÈGE »<br>EN COMMENTAIRE</div></div></div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
+<div class="sun"></div><div class="ttl" style="top:220px;right:60px;text-align:center;font-size:130px">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div><div class="info">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div><div class="legal">Information générale — ne remplace pas une consultation.</div>
 </section>
 </div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

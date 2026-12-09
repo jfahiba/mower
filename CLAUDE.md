@@ -10,3 +10,7 @@ Pour toute voix off de reel/vidéo de Carenne Ahiba ou Lexia Notaires, utiliser 
 - Palette brun/or, tutoiement, droit québécois, mention « Information générale — ne remplace pas une consultation ».
 - Moteur de reels : `reels/` (voir `reels/README.md`). Premier reel : `masterclass-oeuf/`.
 - Série 2 « reels viraux » (une identité visuelle par vidéo) : `reels/viral/` (voir `reels/viral/README.md`).
+
+## Règles de contenu (demande de la cliente)
+- Rester dans le champ de compétence de la notaire : testaments, successions, mandats, régimes matrimoniaux et union parentale, donations, immobilier (actes, titres), etc. **Ne pas parler de banque, d'assurance, de REER/CELI, de rentes ou de prestations gouvernementales.**
+- N'affirmer que ce qui est certain. Pas de seuils, de montants ni de délais incertains (ex. : pas de « 40 000 $ », pas de « 3 ans de vie commune »). Dans le doute, retirer le chiffre ou le sujet.
