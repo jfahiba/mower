@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Game over — testament</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : jeu vidéo 8-bit original — nuit violette, ville en pixels, écran CRT, Press Start 2P + VT323 */
+#stage{background:#1a0b2e;font-family:'Press Start 2P',monospace;color:#fff;image-rendering:pixelated}
+.sky{position:absolute;inset:0;background:linear-gradient(#12062a 0 20%,#1d0b3d 20% 40%,#2b1157 40% 60%,#3d1873 60% 75%,#552191 75%)}
+.stars{position:absolute;inset:0 0 40% 0;background-image:radial-gradient(#fff 3px,transparent 3.5px),radial-gradient(#ffd23f 3px,transparent 3.5px);background-size:130px 110px,210px 170px;background-position:0 0,60px 40px;animation:tw 1s steps(2) infinite}
+@keyframes tw{50%{opacity:.5}}
+.city{position:absolute;left:0;right:0;bottom:280px;height:420px;background:
+ linear-gradient(#0d0420,#0d0420) 0 120px/150px 300px no-repeat,linear-gradient(#0d0420,#0d0420) 160px 40px/120px 380px no-repeat,linear-gradient(#0d0420,#0d0420) 290px 180px/170px 240px no-repeat,
+ linear-gradient(#0d0420,#0d0420) 470px 80px/110px 340px no-repeat,linear-gradient(#0d0420,#0d0420) 590px 200px/190px 220px no-repeat,linear-gradient(#0d0420,#0d0420) 790px 20px/130px 400px no-repeat,linear-gradient(#0d0420,#0d0420) 930px 150px/150px 270px no-repeat}
+.ground{position:absolute;left:0;right:0;bottom:0;height:280px;background:linear-gradient(#3ddc84 0 40px,#1f9e57 40px 60px,transparent 60px),repeating-linear-gradient(90deg,#6b3e1f 0 60px,#7d4a26 60px 120px);}
+.crt{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 3px,transparent 3px 6px);box-shadow:inset 0 0 200px rgba(0,0,0,.85);z-index:40;pointer-events:none}
+.hud{position:absolute;top:110px;left:50px;right:50px;display:flex;justify-content:space-between;font-size:34px;line-height:1.6;z-index:10}
+.hud .h{color:#ff3b5c;font-size:48px;letter-spacing:6px}
+.shake{animation:sk .06s steps(2) 8 .15s}
+@keyframes sk{50%{transform:translate(14px,-10px)}}
+.go{position:absolute;top:420px;left:0;right:0;text-align:center;font-size:130px;line-height:1.15;color:#ff3b5c;text-shadow:10px 10px 0 #000;animation:gin .2s steps(2) 0s both,bk .5s steps(2) .6s infinite}
+@keyframes gin{from{transform:scale(1.7);opacity:1}to{transform:none;opacity:1}}
+@keyframes bk{50%{color:#fff}}
+.box{position:absolute;left:60px;right:60px;background:#000;border:10px solid #fff;box-shadow:0 0 0 10px #000,14px 14px 0 10px rgba(0,0,0,.5);padding:34px 44px;font:400 80px/1.05 VT323;letter-spacing:2px;animation:bx .25s steps(3) both}
+@keyframes bx{from{transform:scaleY(0)}to{transform:none}}
+.box .y{color:#ffd23f}.box .r{color:#ff3b5c}.box .g{color:#3ddc84}
+.tw{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;animation:tt 1s steps(20) both}
+@keyframes tt{from{max-width:0}to{max-width:1000px}}
+.items{position:absolute;top:1000px;left:0;right:0;height:200px}
+.items span{position:absolute;top:0;font-size:110px;animation:fly .8s steps(8) both}
+@keyframes fly{from{transform:translate(0,0)}to{transform:translate(var(--x),330px) scale(.4);opacity:.2}}
+.chest{position:absolute;top:1280px;left:50%;margin-left:-190px;width:380px;text-align:center;font:400 70px VT323;background:#ff3b5c;border:8px solid #000;padding:24px 0;box-shadow:10px 10px 0 #000;color:#fff}
+.bar{position:absolute;top:1000px;left:110px;right:110px;height:110px;border:10px solid #fff;background:#000;padding:10px}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(90deg,#3ddc84 0 50px,#000 50px 60px);animation:fill 1.6s steps(14) .3s both}
+@keyframes fill{from{width:0}to{width:100%}}
+.saved{position:absolute;top:1170px;left:0;right:0;text-align:center;font:400 110px/1 VT323;color:#3ddc84;text-shadow:6px 6px 0 #000;animation:gin .3s steps(3) 2s both}
+#sig{bottom:110px;left:0;right:0;text-align:center;font:400 22px 'Press Start 2P';color:#fff;z-index:41}
+#cap{top:1470px;z-index:45}
+#cap .w{font:400 96px/1.05 VT323;text-transform:uppercase;letter-spacing:2px;color:#fff;text-shadow:6px 6px 0 #000}
+#cap .w.on{color:#ffd23f}
+.legal{bottom:40px;font:400 34px VT323;color:#fff;z-index:41;opacity:1}
+</style></head><body><div id="stage">
+<div class="sky"></div><div class="stars"></div><div class="city"></div><div class="ground"></div>
+<div class="hud"><div>SCORE<br>000000</div><div style="text-align:right">VIES<br><span class="h">♡♡♡</span></div></div>
+<section class="scene shake" id="s0" data-impact="0.15" data-vo="Game over. Et ta partie n'est pas sauvegardée.">
+  <div class="go">GAME<br>OVER</div>
+  <div class="box" style="top:850px;animation-delay:1.3s"><span class="r">⚠ ATTENTION</span><br><span class="tw" style="animation-delay:1.6s">PARTIE NON</span><br><span class="tw" style="animation-delay:2.1s">SAUVEGARDÉE</span></div>
+</section>
+<section class="scene" id="s1" data-vo="Sans testament, c'est la loi qui décide qui reçoit tes biens.">
+  <div class="box" style="top:380px"><span class="y">LA LOI :</span><br><span class="tw" style="animation-delay:.3s">PAS DE TESTAMENT ?</span><br><span class="tw" style="animation-delay:1s">C'EST MOI QUI</span><br><span class="tw" style="animation-delay:1.6s">DÉCIDE.</span></div>
+  <div class="items"><span style="left:120px;--x:330px;animation-delay:2s">🏠</span><span style="left:470px;--x:0px;animation-delay:2.3s">💰</span><span style="left:820px;--x:-330px;animation-delay:2.6s">🚗</span></div>
+  <div class="chest">LA LOI</div>
+</section>
+<section class="scene" id="s2" data-vo="Ton testament, c'est ta sauvegarde.">
+  <div class="box" style="top:420px;text-align:center"><span class="g">TESTAMENT</span><br>= SAUVEGARDE</div>
+  <div class="bar"><i></i></div>
+  <div class="saved">✓ PARTIE<br>SAUVEGARDÉE</div>
+</section>
+<section class="scene" id="s3" data-nocap data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+  <div class="box" style="top:330px;text-align:center"><span class="y">CONTINUER ?</span><br><br>▶ ÉCRIS<br><span class="g">« PROTÈGE »</span><br>EN COMMENTAIRE</div>
+  <div class="box" style="top:1000px;font-size:66px;animation-delay:1s">LEXIA NOTAIRES<br>ME CARENNE AHIBA<br><span class="y">514-303-3272</span><br>INFO@LEXIANOTAIRES.CA</div>
+  <div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+<div class="crt"></div>
+</div><script>window.SIG='LEXIA NOTAIRES';</script><script src="../rt.js"></script></body></html>

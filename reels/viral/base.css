@@ -1,0 +1,11 @@
+/* Commun aux 10 reels viraux : scène 1080×1920, scènes empilées, sous-titres dynamiques, signature. */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.scene{position:absolute;inset:0;visibility:hidden}
+.scene.on{visibility:visible}
+.a{animation-fill-mode:both!important}
+#cap{position:absolute;left:60px;right:60px;top:1330px;text-align:center;z-index:50;pointer-events:none}
+#cap .w{display:inline-block;margin:0 .14em}
+#sig{position:absolute;z-index:60;pointer-events:none;white-space:nowrap}
+.legal{position:absolute;left:0;right:0;bottom:64px;text-align:center;font:500 30px Inter,sans-serif;opacity:.8}

@@ -9,3 +9,4 @@ Pour toute voix off de reel/vidéo de Carenne Ahiba ou Lexia Notaires, utiliser 
 - Notaire Carenne Ahiba · Lexia Notaires · 514-303-3272 · info@lexianotaires.ca
 - Palette brun/or, tutoiement, droit québécois, mention « Information générale — ne remplace pas une consultation ».
 - Moteur de reels : `reels/` (voir `reels/README.md`). Premier reel : `masterclass-oeuf/`.
+- Série 2 « reels viraux » (une identité visuelle par vidéo) : `reels/viral/` (voir `reels/viral/README.md`).

@@ -2,3 +2,6 @@ __pycache__/
 vo/*/seg*.wav
 vo/*/silent.mp4
 vo/*/mix.m4a
+viral/v*/seg*.wav
+viral/v*/silent.mp4
+viral/v*/mix.m4a

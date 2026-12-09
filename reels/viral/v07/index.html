@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>1/3 · 2/3 · 0 — dévolution légale</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : brutalisme suisse — papier écru, noir absolu, orange signal, chiffres géants, Archivo Black + Space Grotesk */
+#stage{background:#EDEAE2;font-family:'Space Grotesk',sans-serif;color:#0a0a0a}
+.full{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;animation:cut .01s steps(1) both}
+@keyframes cut{from{opacity:0}to{opacity:1}}
+.num{font:400 560px/.8 'Archivo Black';letter-spacing:-30px;animation:sl .35s cubic-bezier(.2,1.6,.4,1) both;animation-delay:inherit}
+@keyframes sl{from{transform:scale(1.8);filter:blur(10px)}to{transform:none;filter:none}}
+.tag{font:700 54px 'Space Grotesk';letter-spacing:.2em;text-transform:uppercase;margin-top:60px}
+.f1{background:#EDEAE2;color:#0a0a0a}.f2{background:#0a0a0a;color:#EDEAE2}.f3{background:#FF3B00;color:#0a0a0a}
+.f3 .num{font-size:900px}
+.rule{position:absolute;left:60px;right:60px;height:14px;background:#0a0a0a}
+.lbl{position:absolute;left:60px;right:60px;font:400 92px/.95 'Archivo Black';text-transform:uppercase;animation:up .35s cubic-bezier(.2,1.3,.4,1) both}
+@keyframes up{from{transform:translateY(80px);opacity:0}to{transform:none;opacity:1}}
+.split{position:absolute;top:620px;left:60px;right:60px;height:560px;display:flex;gap:14px}
+.split div{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;transform-origin:left;animation:gr .5s cubic-bezier(.2,1,.3,1) both}
+.split b{font:400 200px/.85 'Archivo Black';letter-spacing:-8px}
+.split span{font:700 46px 'Space Grotesk';letter-spacing:.12em;margin-top:16px}
+.a1{flex:1;background:#0a0a0a;color:#EDEAE2}.a2{flex:2;background:#FF3B00;color:#0a0a0a}
+@keyframes gr{from{transform:scaleX(0)}to{transform:none}}
+.zero{position:absolute;top:470px;left:0;right:0;text-align:center;font:400 900px/.8 'Archivo Black';color:#FF3B00;animation:zl .4s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes zl{from{opacity:0;transform:scale(1.8)}to{opacity:1;transform:none}}
+#sig{top:70px;left:60px;font:700 30px 'Space Grotesk';letter-spacing:.2em;text-transform:uppercase;mix-blend-mode:difference;color:#fff;z-index:60}
+#cap{top:1390px}
+#cap .w{font:400 84px/1 'Archivo Black';color:#0a0a0a;text-transform:uppercase;background:#EDEAE2;padding:10px 12px 4px;margin:6px 4px}
+#cap .w.on{background:#FF3B00}
+.cta-big{position:absolute;top:260px;left:60px;right:60px;font:400 128px/.92 'Archivo Black';text-transform:uppercase;animation:up .4s both .1s}
+.cta-big em{font-style:normal;color:#FF3B00}
+.grid{position:absolute;top:1000px;left:60px;right:60px;display:grid;grid-template-columns:1fr 1fr;border-top:14px solid #0a0a0a;animation:up .4s both 1s}
+.grid div{border-bottom:4px solid #0a0a0a;padding:26px 0;font:700 44px/1.2 'Space Grotesk'}
+.grid div:nth-child(odd){font-size:30px;letter-spacing:.2em;text-transform:uppercase;padding-top:36px}
+.legal{color:#0a0a0a;bottom:90px}
+</style></head><body><div id="stage">
+<section class="scene" id="s0" data-impact="0.2" data-vo="Un tiers. Deux tiers. Zéro.">
+  <div class="full f1" style="animation-delay:0s"><div class="num" style="animation-delay:0s">1/3</div><div class="tag">pour qui ?</div></div>
+  <div class="full f2" style="animation-delay:1.25s"><div class="num" style="animation-delay:1.25s">2/3</div><div class="tag">pour qui ?</div></div>
+  <div class="full f3" style="animation-delay:2.45s"><div class="num" style="animation-delay:2.45s">0</div></div>
+</section>
+<section class="scene" id="s1" data-vo="Marié avec enfants, sans testament : ton époux reçoit un tiers, tes enfants deux tiers.">
+  <div class="lbl" style="top:220px;animation-delay:.2s">Marié<br>+ enfants</div>
+  <div class="rule" style="top:430px"></div>
+  <div class="lbl" style="top:470px;font-size:56px;color:#FF3B00;animation-delay:1.1s">Sans testament</div>
+  <div class="split"><div class="a1" style="animation-delay:2.7s"><b>1/3</b><span>ÉPOUX</span></div><div class="a2" style="animation-delay:4.6s"><b>2/3</b><span>ENFANTS</span></div></div>
+</section>
+<section class="scene" id="s2" data-vo="Conjoint de fait ? Zéro.">
+  <div class="lbl" style="top:220px;animation-delay:.15s">Conjoint<br>de fait ?</div>
+  <div class="rule" style="top:430px"></div>
+  <div class="zero" style="animation-delay:1.15s">0</div>
+</section>
+<section class="scene" id="s3" data-nocap data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+  <div class="cta-big">Écris<br><em>«&nbsp;Protège&nbsp;»</em><br>en com&shy;mentaire</div>
+  <div class="grid"><div>Notaire</div><div>Me Carenne Ahiba</div><div>Étude</div><div>Lexia Notaires</div><div>Tél.</div><div>514-303-3272</div><div>Courriel</div><div>info@lexianotaires.ca</div></div>
+  <div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Lexia Notaires';</script><script src="../rt.js"></script></body></html>

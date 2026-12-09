@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Polaroid déchiré — famille recomposée</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : album de famille — liège, polaroids, ruban adhésif, marqueur rouge, Caveat + Permanent Marker, tons chauds */
+#stage{background:#b9875a;font-family:Caveat,cursive;color:#2b1d12}
+.cork{position:absolute;inset:0;background:radial-gradient(#a8784d 2px,transparent 2.5px) 0 0/22px 22px,radial-gradient(#c99a6c 2px,transparent 2.5px) 11px 11px/22px 22px,radial-gradient(1000px 900px at 50% 40%,#c8976a,#8a5d36)}
+.title{position:absolute;top:120px;left:50px;right:50px;text-align:center;font:400 96px/1.05 'Permanent Marker';color:#fff;text-shadow:0 6px 0 #5a3a20;transform:rotate(-2deg)}
+.pol{position:absolute;top:340px;left:50%;width:820px;margin-left:-410px;height:800px;background:#fbf8f1;padding:40px 40px 0;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.photo{height:590px;background:linear-gradient(#ffcf8a,#ff9c6b 55%,#7fbf7a 55%);position:relative;overflow:hidden}
+.sun{position:absolute;top:70px;right:90px;width:120px;height:120px;border-radius:50%;background:#fff3c4}
+.fam{position:absolute;bottom:80px;left:0;right:0;text-align:center;font-size:150px;letter-spacing:-10px}
+.capt{font:700 66px Caveat;text-align:center;padding-top:22px}
+.half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden}
+.half .pol{position:absolute;top:0;margin:0;left:0}
+.L{left:0;clip-path:polygon(0 0,100% 0,92% 8%,100% 16%,90% 25%,100% 34%,93% 43%,100% 52%,91% 61%,100% 70%,92% 79%,100% 88%,94% 100%,0 100%)}
+.R{right:0;clip-path:polygon(0 0,100% 0,100% 100%,-6% 100%,0 88%,-8% 79%,0 70%,-9% 61%,0 52%,-7% 43%,0 34%,-10% 25%,0 16%,-8% 8%)}
+.R .pol{left:-410px}
+.wrap{position:absolute;top:340px;left:50%;width:820px;height:800px;margin-left:-410px}
+.L{animation:tl .5s cubic-bezier(.3,1.4,.5,1) both}.R{animation:tr .5s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes tl{from{transform:none}to{transform:translate(-90px,40px) rotate(-9deg)}}
+@keyframes tr{from{transform:none}to{transform:translate(90px,60px) rotate(8deg)}}
+.drop{animation:dp .45s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes dp{from{transform:translateY(-1400px) rotate(14deg)}to{transform:none}}
+.lab{position:absolute;font:400 52px/1 'Permanent Marker';color:#fff;background:#2b1d12;padding:12px 20px;transform:rotate(-4deg);animation:pop .35s cubic-bezier(.2,1.8,.4,1) both}
+.zero{position:absolute;top:1220px;left:0;right:0;text-align:center;font:400 150px/1 'Permanent Marker';color:#d61f1f;transform:rotate(-6deg);animation:scr .5s cubic-bezier(.2,1.8,.4,1) both;text-shadow:0 4px 0 rgba(0,0,0,.2)}
+@keyframes scr{from{transform:scale(2.5) rotate(-20deg);opacity:0}to{transform:rotate(-6deg);opacity:1}}
+@keyframes pop{from{transform:scale(.2);opacity:0}to{opacity:1}}
+.note{position:absolute;left:90px;right:90px;background:#fff7b0;padding:40px 50px;font:700 70px/1.15 Caveat;box-shadow:0 20px 40px rgba(0,0,0,.35);animation:pin .4s cubic-bezier(.2,1.5,.4,1) both}
+.note::before{content:"";position:absolute;top:-26px;left:50%;margin-left:-26px;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff6b6b,#a10f0f);box-shadow:0 6px 8px rgba(0,0,0,.4)}
+.note em{font-style:normal;color:#d61f1f}
+@keyframes pin{from{transform:scale(1.4) rotate(6deg);opacity:0}to{transform:rotate(var(--r,-2deg));opacity:1}}
+.tape{position:absolute;width:300px;height:80px;background:rgba(255,255,230,.65);box-shadow:0 2px 6px rgba(0,0,0,.15);animation:tp .3s ease-out both}
+@keyframes tp{from{opacity:0;transform:scale(1.6) rotate(var(--r))}to{opacity:1;transform:rotate(var(--r))}}
+.heart{position:absolute;top:1190px;left:0;right:0;text-align:center;font:400 96px/1.1 'Permanent Marker';color:#d61f1f;transform:rotate(-3deg);animation:pop .4s both}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:700 44px Caveat;color:#fff}
+#cap{top:1440px}
+#cap .w{font:400 76px/1.15 'Permanent Marker';color:#fff;text-shadow:0 5px 0 #3a2414,0 0 20px rgba(0,0,0,.4)}
+#cap .w.on{color:#ffe14d}
+.legal{color:#fff;bottom:120px}
+</style></head><body><div id="stage">
+<div class="cork"></div>
+<section class="scene" id="s0" data-impact="0.55" data-vo="Tu les élèves depuis dix ans. Ils n'héritent de rien.">
+  <div class="title">10 ans à les élever…</div>
+  <div class="wrap drop">
+    <div class="half L" style="animation-delay:.55s"><div class="pol"><div class="photo"><div class="sun"></div><div class="fam">👩🏾👨🏾👧🏾👦🏾</div></div><div class="capt">Notre famille ♥</div></div></div>
+    <div class="half R" style="animation-delay:.55s"><div class="pol"><div class="photo"><div class="sun"></div><div class="fam">👩🏾👨🏾👧🏾👦🏾</div></div><div class="capt">Notre famille ♥</div></div></div>
+  </div>
+  <div class="zero" style="animation-delay:2.1s">Héritage : 0</div>
+</section>
+<section class="scene" id="s1" data-vo="Sans testament, les enfants de ton conjoint n'héritent pas de toi, sauf s'ils sont adoptés.">
+  <div class="title">Famille recomposée</div>
+  <div class="note" style="top:400px;--r:-2deg;animation-delay:.2s">Sans testament,<br>les enfants de ton conjoint<br><em>n'héritent pas de toi.</em></div>
+  <div class="note" style="top:880px;--r:3deg;animation-delay:3.4s;background:#c9f2d0">… sauf s'ils sont <em>adoptés</em>.</div>
+</section>
+<section class="scene" id="s2" data-vo="Nomme-les dans ton testament.">
+  <div class="title">La solution</div>
+  <div class="wrap">
+    <div class="pol" style="left:0;top:0;margin:0"><div class="photo"><div class="sun"></div><div class="fam">👩🏾👨🏾👧🏾👦🏾</div></div><div class="capt">Notre famille ♥</div></div>
+    <div class="tape" style="top:120px;left:260px;--r:84deg;animation-delay:.25s"></div>
+    <div class="tape" style="top:460px;left:270px;--r:96deg;animation-delay:.45s"></div>
+    <div class="tape" style="top:-30px;left:-60px;--r:-35deg;animation-delay:.65s"></div>
+  </div>
+  <div class="heart" style="animation-delay:.9s">Nomme-les dans<br>ton testament ♥</div>
+</section>
+<section class="scene" id="s3" data-nocap data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+  <div class="title">Protège ceux que tu aimes</div>
+  <div class="note" style="top:420px;--r:-2deg;animation-delay:.2s;font-size:84px;text-align:center">Écris<br><em>« PROTÈGE »</em><br>en commentaire</div>
+  <div class="note" style="top:940px;--r:2deg;animation-delay:1.2s;background:#fff;font-size:60px">Me Carenne Ahiba · Lexia Notaires<br>📞 514-303-3272<br>info@lexianotaires.ca</div>
+  <div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>

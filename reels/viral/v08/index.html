@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Recherche — protéger ma famille</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : moteur de recherche épuré (générique) — blanc, gris doux, bleu lien, vert validation, Inter */
+#stage{background:#fff;font-family:Inter,sans-serif;color:#1f1f1f}
+.logo{position:absolute;top:170px;left:0;right:0;text-align:center;font:800 64px Inter;letter-spacing:-.02em;color:#1f1f1f}
+.logo i{font-style:normal;color:#2f6fed}
+.sbar{position:absolute;top:300px;left:50px;right:50px;height:140px;border-radius:70px;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.14);border:2px solid #e6e6e6;display:flex;align-items:center;padding:0 40px;gap:22px;z-index:3;animation:sb .45s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes sb{from{transform:scale(.92);opacity:1}to{transform:none;opacity:1}}
+.sbar svg,.sg svg{flex:none}
+.q{font:500 41px Inter;white-space:nowrap;overflow:hidden;flex:1}
+.q::after{content:"";display:inline-block;width:4px;height:58px;background:#2f6fed;vertical-align:middle;margin-left:4px;animation:cur .8s steps(2) infinite}
+@keyframes cur{50%{opacity:0}}
+.drop{position:absolute;top:420px;left:50px;right:50px;background:#fff;border-radius:0 0 50px 50px;box-shadow:0 20px 40px rgba(0,0,0,.12);border:2px solid #e6e6e6;border-top:0;padding:40px 0 20px;animation:dd .25s ease-out both}
+@keyframes dd{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.sg{display:flex;align-items:center;gap:26px;padding:24px 40px;font:400 40px Inter;color:#333;white-space:nowrap}
+.sg b{font-weight:800}
+.sg.hl{background:#eef3fe;animation:hl .2s steps(1) both}
+@keyframes hl{from{background:#fff}to{background:#eef3fe}}
+.big{position:absolute;top:1010px;left:50px;right:50px;font:900 92px/1.02 Inter;letter-spacing:-.03em;animation:up .4s both}
+.big em{font-style:normal;color:#2f6fed}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.rhead{position:absolute;top:240px;left:50px;right:50px;font:500 38px Inter;color:#666}
+.res{position:absolute;top:320px;left:50px;right:50px;display:flex;flex-direction:column;gap:30px}
+.card{border:2px solid #e6e6e6;border-radius:36px;padding:34px 40px;display:flex;gap:34px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.06);animation:up .4s cubic-bezier(.2,1.3,.4,1) both}
+.card .n{flex:none;width:110px;height:110px;border-radius:50%;background:#2f6fed;color:#fff;font:900 60px Inter;display:flex;align-items:center;justify-content:center}
+.card b{display:block;font:800 58px/1.1 Inter}.card span{font:500 38px/1.3 Inter;color:#666}
+.chk{position:absolute;top:330px;left:50%;margin-left:-230px;width:460px;height:460px;border-radius:50%;background:#1aa260;display:flex;align-items:center;justify-content:center;animation:pop .45s cubic-bezier(.2,1.8,.4,1) both;box-shadow:0 30px 80px rgba(26,162,96,.4)}
+.chk svg path{stroke-dasharray:400;animation:dr .5s ease-out .35s both}
+@keyframes dr{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+@keyframes pop{from{transform:scale(.2)}to{transform:none}}
+.three{position:absolute;top:900px;left:0;right:0;text-align:center;font:900 110px/1.02 Inter;letter-spacing:-.03em;animation:up .4s both .6s}
+.three em{font-style:normal;color:#1aa260}
+#sig{bottom:70px;left:0;right:0;text-align:center;font:600 30px Inter;color:#888}
+#cap{top:1450px}
+#cap .w{font:900 78px/1.12 Inter;color:#1f1f1f;letter-spacing:-.02em}
+#cap .w.on{color:#2f6fed}
+.ad{position:absolute;top:300px;left:50px;right:50px;border:2px solid #e6e6e6;border-radius:40px;padding:50px;box-shadow:0 10px 40px rgba(0,0,0,.08);animation:up .45s both .1s}
+.ad .url{font:500 34px Inter;color:#1aa260}.ad h2{font:800 66px/1.1 Inter;color:#1a0dab;margin:14px 0 20px}
+.ad p{font:500 44px/1.5 Inter;color:#444}
+.ctab{position:absolute;top:1060px;left:50px;right:50px;background:#2f6fed;color:#fff;border-radius:40px;padding:50px;text-align:center;font:900 84px/1.05 Inter;animation:pop .45s cubic-bezier(.2,1.6,.4,1) both 1.4s}
+.legal{color:#555;bottom:140px}
+</style></head><body><div id="stage">
+<section class="scene" id="s0" data-impact="0.1" data-vo="Comment protéger ma famille au Québec ? Voici la réponse.">
+  <div class="logo">Cherche<i>.</i></div>
+  <div class="sbar"><svg width="64" height="64" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7" stroke="#888" stroke-width="2.5" fill="none"/><path d="M15 15l6 6" stroke="#888" stroke-width="2.5" stroke-linecap="round"/></svg><div class="q" id="q"></div></div>
+  <div class="drop" style="animation-delay:.05s">
+    <div class="sg" id="sg1"><svg width="40" height="40" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7" stroke="#aaa" stroke-width="2.5" fill="none"/><path d="M15 15l6 6" stroke="#aaa" stroke-width="2.5"/></svg><span>comment protéger ma famille <b>au québec</b></span></div>
+    <div class="sg"><svg width="40" height="40" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7" stroke="#aaa" stroke-width="2.5" fill="none"/><path d="M15 15l6 6" stroke="#aaa" stroke-width="2.5"/></svg><span>comment protéger ma famille <b>si je meurs</b></span></div>
+    <div class="sg"><svg width="40" height="40" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7" stroke="#aaa" stroke-width="2.5" fill="none"/><path d="M15 15l6 6" stroke="#aaa" stroke-width="2.5"/></svg><span>comment protéger ma famille <b>sans être marié</b></span></div>
+    <div class="sg"><svg width="40" height="40" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7" stroke="#aaa" stroke-width="2.5" fill="none"/><path d="M15 15l6 6" stroke="#aaa" stroke-width="2.5"/></svg><span>comment protéger ma famille <b>immigrant</b></span></div>
+  </div>
+  <div class="big" style="animation-delay:2.5s">Voici<br><em>la réponse.</em></div>
+</section>
+<section class="scene" id="s1" data-vo="Un testament. Un mandat de protection. Et des bénéficiaires à jour sur tes assurances.">
+  <div class="rhead">Environ 3 réponses essentielles</div>
+  <div class="res">
+    <div class="card" style="animation-delay:.3s"><div class="n">1</div><div><b>Un testament</b><span>Tu choisis qui reçoit quoi</span></div></div>
+    <div class="card" style="animation-delay:1.3s"><div class="n">2</div><div><b>Un mandat de protection</b><span>Si tu ne peux plus décider</span></div></div>
+    <div class="card" style="animation-delay:3.2s"><div class="n">3</div><div><b>Bénéficiaires à jour</b><span>Sur tes assurances</span></div></div>
+  </div>
+</section>
+<section class="scene" id="s2" data-vo="Trois gestes. Ta famille protégée.">
+  <div class="chk"><svg width="260" height="260" viewBox="0 0 100 100"><path d="M20 52 L42 72 L80 30" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="three">3 gestes.<br><em>Ta famille protégée.</em></div>
+</section>
+<section class="scene" id="s3" data-nocap data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+  <div class="ad"><div class="url">Lexia Notaires · Me Carenne Ahiba</div><h2>Testament, mandat de protection, famille</h2><p>📞 514-303-3272<br>✉️ info@lexianotaires.ca</p></div>
+  <div class="ctab">Écris « PROTÈGE » en commentaire</div>
+  <div class="legal">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>
+window.SIG='Lexia Notaires';
+const Q='comment protéger ma famille au québec';
+window.onFrame=(t,i,l)=>{ if(i!==0) return; const n=Math.max(27,Math.min(Q.length,27+Math.floor((l-0.9)*14)));
+  document.getElementById('q').textContent=Q.slice(0,n); document.getElementById('sg1').classList.toggle('hl',l>1.9); };
+</script><script src="../rt.js"></script></body></html>

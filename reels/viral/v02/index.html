@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Le reçu — conjoint de fait</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><script src="timing.js"></script>
+<style>
+/* IDENTITÉ : reçu de caisse thermique — anthracite, papier blanc, encre noire, tampon rouge, VT323 + IBM Plex Mono */
+#stage{background:radial-gradient(900px 900px at 50% 20%,#3b3f46,#16181c 75%);font-family:'IBM Plex Mono',monospace;color:#111}
+.slot{position:absolute;top:400px;left:120px;right:120px;height:64px;background:linear-gradient(#000,#2a2d33);border-radius:20px;box-shadow:0 10px 30px #000,inset 0 4px 0 #555;z-index:5}
+.slot::after{content:"";position:absolute;left:30px;right:30px;top:28px;height:8px;background:#000;border-radius:4px;box-shadow:0 0 20px #0f0 inset}
+.led{position:absolute;top:424px;right:150px;width:16px;height:16px;border-radius:50%;background:#3f6;box-shadow:0 0 20px #3f6;z-index:6;animation:bl .5s steps(2) infinite}
+@keyframes bl{50%{opacity:.2}}
+.clip{position:absolute;top:436px;left:130px;right:130px;height:1060px;overflow:hidden}
+.paper{position:absolute;top:0;left:0;right:0;background:#fbfaf6;padding:50px 50px 70px;box-shadow:0 30px 60px rgba(0,0,0,.6);
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 22px) no-repeat,conic-gradient(from 135deg at 50% 0,#000 90deg,#0000 0) bottom/44px 22px repeat-x}
+.print{animation:print var(--pd,2.4s) steps(var(--ps,22)) var(--pdl,0s) both}
+@keyframes print{from{transform:translateY(-100%)}to{transform:translateY(0)}}
+.h{font:400 70px/1 VT323;text-align:center;letter-spacing:.05em}
+.sub{font:500 30px/1.4 'IBM Plex Mono';text-align:center;color:#555}
+.hr{border-top:4px dashed #222;margin:26px 0}
+.row{display:flex;justify-content:space-between;font:700 44px/1.55 'IBM Plex Mono'}
+.row b{font-weight:700}
+.tot{display:flex;justify-content:space-between;font:400 92px/1 VT323;margin-top:10px}
+.bar{height:110px;margin-top:30px;background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 10px,#111 10px 12px,transparent 12px 20px,#111 20px 28px,transparent 28px 32px)}
+.stampR{position:absolute;font:400 110px/1 VT323;color:#D7261E;border:10px solid #D7261E;padding:14px 30px 4px;border-radius:14px;white-space:nowrap;font-size:84px;transform:rotate(-12deg);mix-blend-mode:multiply;opacity:.92;animation:stp .35s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes stp{from{transform:scale(3) rotate(-25deg);opacity:0}to{transform:scale(1) rotate(-12deg);opacity:.92}}
+.qhead{position:absolute;top:130px;left:40px;right:40px;text-align:center;font:700 72px/1.15 'IBM Plex Mono';color:#fff}
+#sig{bottom:60px;left:0;right:0;text-align:center;font:500 30px 'IBM Plex Mono';color:#bbb}
+#cap{top:1560px}
+#cap .w{font:400 92px/1.05 VT323;color:#fff;background:#111;padding:0 14px;margin:4px}
+#cap .w.on{background:#D7261E}
+.zoom{animation:zm 1s cubic-bezier(.2,.9,.2,1) .2s both}
+@keyframes zm{from{transform:scale(1)}to{transform:scale(1.06) translateY(-40px)}}
+.tear{animation:tear .6s cubic-bezier(.6,0,.8,.4) both}
+@keyframes tear{to{transform:translate(-1300px,300px) rotate(-35deg)}}
+.legal{color:#ddd}
+.giant{position:absolute;top:1250px;left:0;right:0;text-align:center;font:400 270px/1 VT323;color:#FF3B30;text-shadow:0 0 60px rgba(255,59,48,.6);animation:gi .5s cubic-bezier(.2,1.8,.4,1) .05s both,jit .12s steps(2) .6s 10}
+@keyframes gi{from{transform:scale(4);opacity:0}to{transform:none;opacity:1}}
+@keyframes jit{50%{transform:translateX(8px)}}
+</style></head><body><div id="stage">
+<div class="slot"></div><div class="led"></div>
+<section class="scene" id="s0" data-impact="0.2" data-vo="Dix ans ensemble. Voici ce que tu hérites.">
+  <div class="clip"><div class="paper print" style="--pd:1.5s;--ps:16">
+    <div class="h">*** SUCCESSION ***</div><div class="sub">CONJOINT DE FAIT · 10 ANS DE VIE COMMUNE<br>SANS TESTAMENT</div>
+    <div class="hr"></div>
+    <div class="row"><span>Sa part de maison</span><b>0,00 $</b></div>
+    <div class="row"><span>Son épargne</span><b>0,00 $</b></div>
+    <div class="row"><span>Son auto</span><b>0,00 $</b></div>
+    <div class="row"><span>Ses REER</span><b>0,00 $</b></div>
+    <div class="row"><span>Souvenirs</span><b>0,00 $</b></div>
+    <div class="hr"></div>
+    <div class="tot"><span>TOTAL REÇU</span><span>0,00 $</span></div>
+  </div></div>
+  <div class="giant">0,00 $</div>
+  <div class="qhead">10 ans ensemble.<br>Voici ce que tu hérites&nbsp;:</div>
+</section>
+<section class="scene" id="s1" data-vo="Conjoint de fait, sans testament : zéro dollar. Pas un sou de sa part.">
+  <div class="qhead">Conjoint de fait<br>sans testament</div>
+  <div class="clip"><div class="paper zoom">
+    <div class="h">*** SUCCESSION ***</div><div class="sub">CONJOINT DE FAIT · 10 ANS DE VIE COMMUNE<br>SANS TESTAMENT</div>
+    <div class="hr"></div>
+    <div class="row"><span>Sa part de maison</span><b>0,00 $</b></div>
+    <div class="row"><span>Son épargne</span><b>0,00 $</b></div>
+    <div class="row"><span>Son auto</span><b>0,00 $</b></div>
+    <div class="row"><span>Ses REER</span><b>0,00 $</b></div>
+    <div class="row"><span>Souvenirs</span><b>0,00 $</b></div>
+    <div class="hr"></div>
+    <div class="tot"><span>TOTAL REÇU</span><span>0,00 $</span></div>
+    <div class="stampR" style="top:330px;left:30px;animation-delay:2.2s">CONJOINT DE FAIT</div>
+  </div></div>
+</section>
+<section class="scene" id="s2" data-vo="Un testament change tout le reçu.">
+  <div class="qhead">Avec un testament&nbsp;:</div>
+  <div class="clip"><div class="paper tear" style="animation-delay:0s;z-index:2">
+    <div class="h">*** SUCCESSION ***</div><div class="sub">SANS TESTAMENT</div><div class="hr"></div><div class="tot"><span>TOTAL</span><span>0,00 $</span></div></div>
+    <div class="paper print" style="--pd:1.4s;--ps:14;--pdl:.25s">
+    <div class="h">*** NOUVEAU REÇU ***</div><div class="sub">AVEC TESTAMENT</div>
+    <div class="hr"></div>
+    <div class="row"><span>Ce que tu décides</span><b>✓</b></div>
+    <div class="row"><span>Pour qui tu veux</span><b>✓</b></div>
+    <div class="row"><span>Liquidateur choisi</span><b>✓</b></div>
+    <div class="hr"></div>
+    <div class="tot"><span>PROTÉGÉ</span><span>100 %</span></div>
+  </div></div>
+</section>
+<section class="scene" id="s3" data-nocap data-vo="La vie est fragile. Protège ceux que tu aimes : écris PROTÈGE en commentaire, ou appelle Lexia Notaires.">
+  <div class="qhead">À ton tour.</div>
+  <div class="clip"><div class="paper print" style="--pd:2s;--ps:20">
+    <div class="h">LEXIA NOTAIRES</div><div class="sub">Me Carenne Ahiba, notaire</div>
+    <div class="hr"></div>
+    <div class="h" style="font-size:100px">ÉCRIS<br>« PROTÈGE »</div><div class="sub" style="font-size:38px;color:#111">en commentaire</div>
+    <div class="hr"></div>
+    <div class="row"><span>Tél.</span><b>514-303-3272</b></div>
+    <div class="row" style="font-size:34px"><span>Courriel</span><b>info@lexianotaires.ca</b></div>
+    <div class="hr"></div>
+    <div class="sub">MERCI DE PROTÉGER CEUX QUE TU AIMES</div>
+    <div class="bar"></div>
+  </div></div>
+  <div class="legal" style="bottom:110px">Information générale — ne remplace pas une consultation.</div>
+</section>
+</div><script>window.SIG='Me Carenne Ahiba · Lexia Notaires';</script><script src="../rt.js"></script></body></html>
